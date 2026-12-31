@@ -23,7 +23,7 @@
               <a href="https://instagram.com/md_faisal_26?igshid=NzZlODBkYWE4Ng==" target="_blank" aria-label="Instagram">
                 <i class="fa-brands fa-instagram"></i>
               </a>
-              <a href="http://wa.me/917411242726" target="_blank" aria-label="WhatsApp">
+              <a href="https://wa.me/917411242726" target="_blank" aria-label="WhatsApp">
                 <i class="fa-brands fa-whatsapp"></i>
               </a>
               <a href="https://www.linkedin.com/in/mohammedfaisal26/" target="_blank" aria-label="LinkedIn">
@@ -47,7 +47,7 @@
               <a href="https://instagram.com/hassan.hmn?igshid=NzZlODBkYWE4Ng==" target="_blank" aria-label="Instagram">
                 <i class="fa-brands fa-instagram"></i>
               </a>
-              <a href="http://wa.me/917795077266" target="_blank" aria-label="WhatsApp">
+              <a href="https://wa.me/917795077266" target="_blank" aria-label="WhatsApp">
                 <i class="fa-brands fa-whatsapp"></i>
               </a>
               <a href="https://www.linkedin.com/in/hassan-mohammed-nabeel/" target="_blank" aria-label="LinkedIn">

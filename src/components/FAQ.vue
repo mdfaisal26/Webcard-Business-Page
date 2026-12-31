@@ -43,7 +43,7 @@ export default {
       activeFaq: 0,
       faqItems: [
         {
-          question: "What kind of invites can I create at WedCard?",
+          question: "What kind of invites can I create at Web Card?",
           answer: "We offer digital invitations for wedding, anniversary, engagement, birthday, housewarming, and baby shower, as well as baby birth announcements."
         },
         {

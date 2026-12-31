@@ -108,6 +108,7 @@
 import EasySteps from "./EasySteps.vue";
 import WhyWedCard from "./WhyWedCard.vue";
 import TestimonialsSection from "./TestimonialsSection.vue";
+import portfolioSamples from "../data/portfolioSamples";
 
 export default {
   name: "ContentPage",
@@ -119,56 +120,7 @@ export default {
   data() {
     return {
       showAllSamples: false,
-      portfolioSamples: [
-        {
-          name: "Royal Elegance",
-          category: "Wedding",
-          thumbnail: require("../assets/CarousalPics/1.jpg"),
-          link: "https://ranbir-weds-aliya.netlify.app/"
-        },
-        {
-          name: "Modern Romance",
-          category: "Wedding",
-          thumbnail: require("../assets/CarousalPics/2.jpg"),
-          link: "https://webcard-2.netlify.app/"
-        },
-        {
-          name: "Traditional Charm",
-          category: "Wedding",
-          thumbnail: require("../assets/CarousalPics/3.jpg"),
-          link: "https://meenaz-weds-nabeela.netlify.app/"
-        },
-        {
-          name: "Floral Dreams",
-          category: "Wedding",
-          thumbnail: require("../assets/CarousalPics/4.jpg"),
-          link: "https://ranbir-weds-aliya.netlify.app/"
-        },
-        {
-          name: "Golden Celebration",
-          category: "Engagement",
-          thumbnail: require("../assets/CarousalPics/5.jpg"),
-          link: "https://webcard-2.netlify.app/"
-        },
-        {
-          name: "Vintage Love",
-          category: "Anniversary",
-          thumbnail: require("../assets/CarousalPics/6.webp"),
-          link: "https://meenaz-weds-nabeela.netlify.app/"
-        },
-        {
-          name: "Eternal Bond",
-          category: "Wedding",
-          thumbnail: require("../assets/CarousalPics/7.webp"),
-          link: "https://ranbir-weds-aliya.netlify.app/"
-        },
-        {
-          name: "Blissful Union",
-          category: "Wedding",
-          thumbnail: require("../assets/CarousalPics/8.webp"),
-          link: "https://webcard-2.netlify.app/"
-        }
-      ]
+      portfolioSamples,
     };
   },
   computed: {
@@ -225,9 +177,9 @@ export default {
   bottom: 0;
   background: linear-gradient(
     135deg,
-    rgba(168, 118, 170, 0.5) 0%,
-    rgba(139, 71, 137, 0.54) 50%,
-    rgba(212, 175, 55, 0.44) 100%
+    rgba(90, 45, 95, 0.62) 0%,
+    rgba(100, 45, 100, 0.68) 50%,
+    rgba(120, 85, 25, 0.55) 100%
   );
   z-index: 1;
 }
@@ -288,7 +240,7 @@ export default {
 }
 
 .feature-badge {
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.35));
+  background: linear-gradient(145deg, rgba(70, 30, 75, 0.55), rgba(70, 30, 75, 0.42));
   backdrop-filter: blur(16px);
   border: 1.5px solid rgba(255, 255, 255, 0.65);
   padding: 14px 18px;

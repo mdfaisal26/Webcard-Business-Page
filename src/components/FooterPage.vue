@@ -9,10 +9,10 @@
           </h2>
           <p class="footer-tagline">Creating beautiful digital memories for your special celebrations</p>
           <div class="footer-quick-contact">
-            <a href="tel:7411242726" class="quick-contact-btn">
+            <a href="tel:+917411242726" class="quick-contact-btn">
               <i class="fa-solid fa-phone"></i> Call Us
             </a>
-            <a href="http://wa.me/917411242726" target="_blank" class="quick-contact-btn whatsapp-btn">
+            <a href="https://wa.me/917411242726?text=Hi!%20I%27m%20interested%20in%20creating%20a%20digital%20wedding%20invitation.%20Can%20you%20help%20me%20get%20started%3F" target="_blank" rel="noopener noreferrer" class="quick-contact-btn whatsapp-btn">
               <i class="fa-brands fa-whatsapp"></i> WhatsApp
             </a>
           </div>
@@ -29,9 +29,9 @@
                 <h4>Mohammed Faisal</h4>
                 <p class="member-role">Co-founder & CEO</p>
                 <div class="member-links">
-                  <a href="tel:7411242726" aria-label="Call Faisal"><i class="fa-solid fa-phone"></i></a>
+                  <a href="tel:+917411242726" aria-label="Call Faisal"><i class="fa-solid fa-phone"></i></a>
                   <a href="mailto:mdfaisal2699@gmail.com" aria-label="Email Faisal"><i class="fa-regular fa-envelope"></i></a>
-                  <a href="http://wa.me/917411242726" target="_blank" aria-label="WhatsApp Faisal"><i class="fa-brands fa-whatsapp"></i></a>
+                  <a href="https://wa.me/917411242726" target="_blank" aria-label="WhatsApp Faisal"><i class="fa-brands fa-whatsapp"></i></a>
                 </div>
               </div>
             </div>
@@ -44,9 +44,9 @@
                 <h4>Hassan Mohammed Nabeel</h4>
                 <p class="member-role">Co-founder & CTO</p>
                 <div class="member-links">
-                  <a href="tel:7795077266" aria-label="Call Hassan"><i class="fa-solid fa-phone"></i></a>
+                  <a href="tel:+917795077266" aria-label="Call Hassan"><i class="fa-solid fa-phone"></i></a>
                   <a href="mailto:hassaninbox17@gmail.com" aria-label="Email Hassan"><i class="fa-regular fa-envelope"></i></a>
-                  <a href="http://wa.me/917795077266" target="_blank" aria-label="WhatsApp Hassan"><i class="fa-brands fa-whatsapp"></i></a>
+                  <a href="https://wa.me/917795077266" target="_blank" aria-label="WhatsApp Hassan"><i class="fa-brands fa-whatsapp"></i></a>
                 </div>
               </div>
             </div>
