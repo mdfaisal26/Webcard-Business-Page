@@ -50,7 +50,7 @@ const portfolioSamples = [
     blurb: "A warm traditional design with events, gallery and maps",
     thumbnail: require("../assets/CarousalPics/4.jpg"),
     focal: "center 20%",
-    link: "https://meenaz-weds-nabeela.netlify.app/"
+    link: "https://webcard-traditional-charm.netlify.app/"
   }
 ];
 
