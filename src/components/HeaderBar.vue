@@ -73,7 +73,7 @@ export default {
 
 <style scoped>
 .emptyHeader {
-  height: 80px;
+  height: 76px;
   background: #2b0d16;
 }
 
@@ -104,7 +104,8 @@ export default {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px 40px;
+  height: 76px;
+  padding: 0 40px;
   max-width: 1400px;
   margin: 0 auto;
   transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease, border-color 0.3s ease;
@@ -255,8 +256,13 @@ export default {
 
 /* Responsive Design */
 @media only screen and (max-width: 1024px) {
+  .emptyHeader {
+    height: 64px;
+  }
+
   .nav .container {
-    padding: 15px 30px;
+    height: 64px;
+    padding: 0 30px;
   }
 
   .nav-menu {
@@ -276,12 +282,13 @@ export default {
 
 @media only screen and (max-width: 768px) {
   .emptyHeader {
-    height: 70px;
+    height: 64px;
   }
 
   .nav .container {
     flex-direction: row;
-    padding: 12px 15px;
+    height: 64px;
+    padding: 0 15px;
     gap: 0;
     justify-content: space-between;
     align-items: center;
@@ -319,7 +326,7 @@ export default {
   /* Mobile Menu */
   .nav-menu {
     position: fixed;
-    top: 70px;
+    top: 64px;
     left: 0;
     right: 0;
     background: linear-gradient(135deg, rgba(109, 18, 32, 0.98), rgba(156, 58, 74, 0.98));

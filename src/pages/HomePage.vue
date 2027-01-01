@@ -86,7 +86,7 @@ export default {
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+  scroll-padding-top: 104px; /* 64px header + 40px section strip */
 }
 
 body {

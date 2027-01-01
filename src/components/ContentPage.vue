@@ -1176,28 +1176,27 @@ export default {
   .jump-chips a { transition: none; }
 }
 
-/* Glossy sticky section bar (home only, appears after hero).
-   Slim floating pill: short, clean, subtle glass gloss. */
+/* Sticky section strip (home only, appears after hero).
+   Full-width strip attached directly under the fixed 64px header —
+   it slides down from behind the header, so it can never half-hide
+   or float over content like the earlier capsule did. */
 .section-bar {
   position: fixed;
-  top: 94px;
-  left: 50%;
-  transform: translate(-50%, -10px);
+  top: 64px;
+  left: 0;
+  right: 0;
+  height: 40px;
+  transform: translateY(-100%);
   z-index: 998;
   display: flex;
-  align-items: center;
-  gap: 1px;
-  padding: 3px;
-  border-radius: 999px;
+  align-items: stretch;
+  justify-content: center;
+  gap: 2px;
   background:
-    linear-gradient(180deg, rgba(255, 244, 214, 0.14) 0%, rgba(255, 255, 255, 0.02) 55%, rgba(0, 0, 0, 0.10) 100%),
-    rgba(43, 13, 22, 0.88);
-  -webkit-backdrop-filter: blur(12px) saturate(1.3);
-  backdrop-filter: blur(12px) saturate(1.3);
-  border: 1px solid rgba(212, 175, 55, 0.45);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 244, 214, 0.28),
-    0 10px 26px rgba(29, 10, 28, 0.32);
+    linear-gradient(180deg, rgba(255, 244, 214, 0.10) 0%, rgba(255, 255, 255, 0) 55%),
+    linear-gradient(90deg, #2b0d16 0%, #4a0d18 50%, #2b0d16 100%);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.45);
+  box-shadow: 0 8px 20px rgba(29, 10, 28, 0.28);
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
@@ -1207,42 +1206,37 @@ export default {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
-  transform: translate(-50%, 0);
+  transform: translateY(0);
 }
 .section-bar a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 32px;
-  padding: 5px 13px;
-  border-radius: 999px;
+  min-height: 40px;
+  padding: 0 16px;
   color: rgba(253, 246, 236, 0.85);
-  font-size: 12.5px;
+  font-size: 13px;
   font-weight: 600;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.03em;
   text-decoration: none;
   white-space: nowrap;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 .section-bar a:hover, .section-bar a:focus-visible {
   color: #fdf6ec;
-  background: rgba(212, 175, 55, 0.16);
+  background: rgba(212, 175, 55, 0.14);
 }
 .section-bar a.active {
   color: #f0d48a;
-  background: rgba(212, 175, 55, 0.22);
-  box-shadow: inset 0 1px 0 rgba(255, 244, 214, 0.25);
+  background: rgba(212, 175, 55, 0.16);
+  box-shadow: inset 0 -2px 0 #d4af37;
 }
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .section-bar { background: rgba(43, 13, 22, 0.96); }
-}
-/* Desktop already has the full header nav — bar would duplicate it and cover content */
+/* Desktop already has the full header nav — strip would duplicate it */
 @media (min-width: 1025px) {
   .section-bar { display: none; }
 }
 @media (max-width: 768px) {
-  .section-bar { top: 63px; max-width: calc(100vw - 20px); }
-  .section-bar a { padding: 5px 11px; font-size: 12.5px; }
+  .section-bar a { padding: 0 13px; font-size: 12.5px; }
   .samples-section { scroll-margin-top: 6px; }
 }
 @media (prefers-reduced-motion: reduce) {
