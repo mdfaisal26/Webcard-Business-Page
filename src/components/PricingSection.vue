@@ -245,8 +245,10 @@ export default {
   margin: 2px 0 0;
 }
 
-.plan-designs { font-size: 13.5px; line-height: 1.5; color: rgba(58,15,29,0.88); margin: 10px 0 4px; }
-.plan-designs span { color: #9a7414; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 11.5px; }
+.plan-designs { font-size: 13.5px; line-height: 1.5; color: rgba(253,246,236,0.9); margin: 10px 0 4px; }
+.plan-designs span { color: #f0d48a; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 11.5px; }
+.plan-featured .plan-designs { color: rgba(58,15,29,0.88); }
+.plan-featured .plan-designs span { color: #9a7414; }
 .plan-features {
   list-style: none;
   padding: 0;
