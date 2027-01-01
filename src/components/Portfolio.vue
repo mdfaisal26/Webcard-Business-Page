@@ -29,15 +29,15 @@
                 <p>{{ sample.couple }}</p>
               </div>
             </div>
+            <a class="btn-view-live" :href="sample.link" target="_blank" rel="noopener noreferrer" :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
+              <i class="fa-solid fa-eye" aria-hidden="true"></i> View Live Demo
+            </a>
           </div>
           <div class="portfolio-info-full">
             <span class="category-tag-full">{{ sample.tag }}</span>
             <h4>{{ sample.name }}</h4>
             <p class="sample-couple-full">{{ sample.couple }}</p>
             <p class="sample-blurb-full">{{ sample.blurb }}</p>
-            <a class="btn-view-live" :href="sample.link" target="_blank" rel="noopener noreferrer" :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
-              <i class="fa-solid fa-eye" aria-hidden="true"></i> View Live Demo
-            </a>
           </div>
         </article>
       </div>
@@ -242,14 +242,15 @@ export default {
   transition: opacity 0.4s ease;
 }
 
-.portfolio-card-full:hover .portfolio-overlay-full {
+.portfolio-card-full:hover .portfolio-overlay-full,
+.portfolio-card-full:focus-within .portfolio-overlay-full {
   opacity: 1;
 }
 
 .overlay-content-full {
   text-align: center;
   color: #fff;
-  padding: 25px;
+  padding: 25px 25px 76px;
   transform: translateY(20px);
   transition: transform 0.4s ease;
 }
@@ -272,25 +273,38 @@ export default {
 }
 
 .btn-view-live {
-  display: flex;
+  position: absolute;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  min-height: 48px;
-  margin-top: 14px;
-  padding: 12px 26px;
+  min-height: 44px;
+  padding: 10px 24px;
   background: #d4af37;
   color: #3a0f1d;
   text-decoration: none;
-  border-radius: 30px;
-  font-weight: 600;
-  font-size: 15px;
-  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid rgba(253, 246, 236, 0.65);
+  border-radius: 999px;
+  box-shadow: 0 10px 24px rgba(43, 13, 22, 0.45);
+  font-weight: 700;
+  font-size: 14px;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-view-live:hover {
   background: #f0d48a;
   color: #3a0f1d;
+  transform: translateX(-50%) translateY(-2px);
+}
+
+.btn-view-live:focus-visible {
+  outline: 3px solid #fdf6ec;
+  outline-offset: 3px;
 }
 
 

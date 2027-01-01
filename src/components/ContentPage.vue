@@ -57,15 +57,15 @@
                 <p>{{ sample.couple }}</p>
               </div>
             </div>
+            <a class="btn-view-sample" :href="sample.link" target="_blank" rel="noopener noreferrer" :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
+              <i class="fa-solid fa-external-link-alt" aria-hidden="true"></i> View Live Demo
+            </a>
           </div>
           <div class="portfolio-info">
             <span class="category-tag">{{ sample.tag }}</span>
             <h4>{{ sample.name }}</h4>
             <p class="sample-couple">{{ sample.couple }}</p>
             <p class="sample-blurb">{{ sample.blurb }}</p>
-            <a class="btn-view-sample" :href="sample.link" target="_blank" rel="noopener noreferrer" :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
-              <i class="fa-solid fa-external-link-alt" aria-hidden="true"></i> View Live Demo
-            </a>
           </div>
         </article>
       </div>
@@ -423,7 +423,7 @@ export default {
 .overlay-content {
   text-align: center;
   color: #fdf6ec;
-  padding: 24px 20px;
+  padding: 24px 20px 76px;
 }
 
 .overlay-content h3 {
@@ -440,25 +440,38 @@ export default {
 }
 
 .btn-view-sample {
-  display: flex;
+  position: absolute;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  min-height: 48px;
-  margin-top: 14px;
-  padding: 12px 26px;
+  min-height: 44px;
+  padding: 10px 24px;
   background: #d4af37;
   color: #3a0f1d;
   text-decoration: none;
+  border: 1px solid rgba(253, 246, 236, 0.65);
   border-radius: 999px;
+  box-shadow: 0 10px 24px rgba(43, 13, 22, 0.45);
   font-weight: 700;
   font-size: 14px;
+  white-space: nowrap;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .btn-view-sample:hover {
   background: #f0d48a;
   color: #3a0f1d;
+  transform: translateX(-50%) translateY(-2px);
+}
+
+.btn-view-sample:focus-visible {
+  outline: 3px solid #fdf6ec;
+  outline-offset: 3px;
 }
 
 .portfolio-info {
