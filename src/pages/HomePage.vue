@@ -44,29 +44,38 @@ export default {
 <style>
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
 
+/* Hallmark · genre: editorial · tone: cinematic wedding luxury
+   Palette (one system, site-wide): deep maroon / plum / gold / cream / warm ivory */
 :root {
-  --primary-color: #8b4789;
-  --plum-deep: #2a1028;
-  --maroon-deep: #4a1020;
-  --cream: #fffbf3;
+  --maroon: #6d1220;
+  --maroon-deep: #4a0d18;
+  --maroon-soft: #9c3a4a;
+  --plum-deep: #2b0d16;
+  --plum-black: #1d0a1c;
+  --gold: #d4af37;
+  --gold-light: #f0d48a;
+  --cream: #fdf6ec;
+  --ivory: #faf5ee;
+  --ink: #33231f;
+  --ink-soft: #6f5a52;
   --font-display: "Playfair Display", Georgia, serif;
   --font-body: "Montserrat", sans-serif;
-  --primary-light: #a876aa;
-  --accent-gold: #d4af37;
-  --accent-gold-light: #f4d03f;
-  --text-dark: #2c2c2c;
-  --text-light: #666;
-  --bg-light: #f9f9f9;
+
+  /* Legacy aliases mapped onto the palette */
+  --primary-color: var(--maroon);
+  --primary-light: var(--maroon-soft);
+  --accent-color: var(--maroon-soft);
+  --accent-gold: var(--gold);
+  --accent-gold-light: var(--gold-light);
+  --text-dark: var(--ink);
+  --text-light: var(--ink-soft);
+  --bg-light: var(--ivory);
   --white: #ffffff;
 
-  /* Fast, smooth animations */
-  --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-smooth: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-base: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-
-  /* Legacy support */
-  --accent-color: #a876aa;
-  --main-transition: all 0.2s ease-in-out;
+  --transition-fast: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+  --transition-smooth: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+  --transition-base: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+  --main-transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 * {

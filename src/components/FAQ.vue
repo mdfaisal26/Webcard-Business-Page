@@ -100,7 +100,7 @@ export default {
 <style scoped>
 /* FAQ Hero Section */
 .faq-hero {
-  background: linear-gradient(135deg, #8b4789 0%, #a876aa 50%, #d4af37 100%);
+  background: radial-gradient(ellipse 60% 60% at 50% 0%, rgba(156, 58, 74, 0.45), transparent 70%), linear-gradient(160deg, #3a0f1d 0%, #2b0d16 100%);
   padding: 100px 20px 80px;
   text-align: center;
   position: relative;
@@ -128,9 +128,10 @@ export default {
 }
 
 .faq-hero h1 {
-  font-size: 48px;
-  color: #fff;
-  font-weight: 700;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(32px, 5vw, 48px);
+  color: #fdf6ec;
+  font-weight: 600;
   margin-bottom: 20px;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
 }
@@ -145,7 +146,7 @@ export default {
 /* FAQ Section */
 .faq-section {
   padding: 80px 20px;
-  background: #f9f9f9;
+  background: #faf5ee;
 }
 
 .container {
@@ -165,11 +166,11 @@ export default {
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
-  transition: all 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease, border-color 0.3s ease;
 }
 
 .faq-card:hover {
-  box-shadow: 0 8px 30px rgba(139, 71, 137, 0.15);
+  box-shadow: 0 8px 30px rgba(109, 18, 32, 0.15);
 }
 
 .faq-question {
@@ -178,12 +179,12 @@ export default {
   align-items: center;
   padding: 25px 30px;
   cursor: pointer;
-  transition: all 0.15s ease;
-  background: linear-gradient(90deg, transparent 0%, rgba(139, 71, 137, 0.03) 100%);
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+  background: linear-gradient(90deg, transparent 0%, rgba(109, 18, 32, 0.03) 100%);
 }
 
 .faq-question:hover {
-  background: linear-gradient(90deg, rgba(139, 71, 137, 0.05) 0%, rgba(212, 175, 55, 0.05) 100%);
+  background: linear-gradient(90deg, rgba(109, 18, 32, 0.05) 0%, rgba(212, 175, 55, 0.05) 100%);
 }
 
 .faq-question:active {
@@ -192,7 +193,7 @@ export default {
 
 .faq-question h3 {
   font-size: 18px;
-  color: #2c2c2c;
+  color: #33231f;
   font-weight: 600;
   margin: 0;
   flex: 1;
@@ -201,7 +202,7 @@ export default {
 
 .faq-question i {
   font-size: 18px;
-  color: #8b4789;
+  color: #6d1220;
   transition: transform 0.2s ease;
   margin: 0;
 }
@@ -213,18 +214,18 @@ export default {
 
 .faq-answer p {
   font-size: 16px;
-  color: #666;
+  color: #6f5a52;
   line-height: 1.8;
   margin: 0;
 }
 
 /* Slide Fade Animation - FASTER */
 .slide-fade-enter-active {
-  transition: all 0.2s ease-out;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease, border-color 0.2s ease;
 }
 
 .slide-fade-leave-active {
-  transition: all 0.15s ease-in;
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
 }
 
 .slide-fade-enter-from {
@@ -241,20 +242,20 @@ export default {
 .faq-cta {
   text-align: center;
   padding: 50px 30px;
-  background: linear-gradient(135deg, rgba(139, 71, 137, 0.05), rgba(212, 175, 55, 0.05));
+  background: linear-gradient(135deg, rgba(109, 18, 32, 0.05), rgba(212, 175, 55, 0.05));
   border-radius: 20px;
 }
 
 .faq-cta h2 {
   font-size: 32px;
-  color: #2c2c2c;
+  color: #33231f;
   margin-bottom: 15px;
   font-weight: 700;
 }
 
 .faq-cta p {
   font-size: 18px;
-  color: #666;
+  color: #6f5a52;
   margin-bottom: 30px;
 }
 
@@ -269,7 +270,7 @@ export default {
   border-radius: 50px;
   font-size: 18px;
   font-weight: 600;
-  transition: all 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease, border-color 0.3s ease;
   box-shadow: 0 6px 25px rgba(37, 211, 102, 0.3);
 }
 

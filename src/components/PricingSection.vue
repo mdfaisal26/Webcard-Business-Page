@@ -119,7 +119,7 @@ export default {
 
 <style scoped>
 .pricing-section {
-  background: linear-gradient(180deg, #2a1028 0%, #3d1638 55%, #2a1028 100%);
+  background: linear-gradient(180deg, #2b0d16 0%, #431426 55%, #2b0d16 100%);
   color: #fdf6ec;
   padding: 88px 0 80px;
 }
@@ -165,7 +165,7 @@ export default {
 
 .plan-featured {
   background: #fffbf3;
-  color: #33122f;
+  color: #3a0f1d;
   border-color: #d4af37;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
 }
@@ -176,7 +176,7 @@ export default {
   left: 50%;
   transform: translateX(-50%);
   background: #d4af37;
-  color: #33122f;
+  color: #3a0f1d;
   font-size: 13px;
   font-weight: 700;
   padding: 5px 16px;
@@ -250,7 +250,7 @@ export default {
 }
 
 .plan-featured .plan-features i {
-  color: #8b4789;
+  color: #6d1220;
 }
 
 .plan-cta {

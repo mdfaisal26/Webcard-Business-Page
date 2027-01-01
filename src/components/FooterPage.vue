@@ -79,7 +79,7 @@ export default {
 }
 
 .footer-modern {
-  background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 50%, #1a1a1a 100%);
+  background: linear-gradient(180deg, #2b0d16 0%, #1d0a1c 100%);
   position: relative;
   overflow: hidden;
 }
@@ -91,7 +91,7 @@ export default {
   left: 0;
   right: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(139, 71, 137, 0.5), rgba(212, 175, 55, 0.5), transparent);
+  background: linear-gradient(90deg, transparent, rgba(109, 18, 32, 0.5), rgba(212, 175, 55, 0.5), transparent);
 }
 
 .container {
@@ -161,15 +161,15 @@ export default {
   border-radius: 30px;
   font-size: 14px;
   font-weight: 600;
-  transition: all 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease, border-color 0.2s ease;
   border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .quick-contact-btn:hover {
-  background: linear-gradient(135deg, #8b4789, #a876aa);
-  border-color: #8b4789;
+  background: linear-gradient(135deg, #6d1220, #9c3a4a);
+  border-color: #6d1220;
   transform: translateY(-2px);
-  box-shadow: 0 5px 15px rgba(139, 71, 137, 0.3);
+  box-shadow: 0 5px 15px rgba(109, 18, 32, 0.3);
 }
 
 .quick-contact-btn.whatsapp-btn:hover {
@@ -196,7 +196,7 @@ export default {
   font-weight: 600;
   margin: 0;
   padding-bottom: 15px;
-  border-bottom: 2px solid rgba(139, 71, 137, 0.3);
+  border-bottom: 2px solid rgba(109, 18, 32, 0.3);
 }
 
 .team-members {
@@ -213,12 +213,12 @@ export default {
   background: rgba(255, 255, 255, 0.03);
   border-radius: 12px;
   border: 1px solid rgba(255, 255, 255, 0.08);
-  transition: all 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease, border-color 0.2s ease;
 }
 
 .team-member:hover {
   background: rgba(255, 255, 255, 0.06);
-  border-color: rgba(139, 71, 137, 0.3);
+  border-color: rgba(109, 18, 32, 0.3);
 }
 
 .member-avatar {
@@ -229,7 +229,7 @@ export default {
   width: 55px;
   height: 55px;
   border-radius: 50%;
-  border: 2px solid #8b4789;
+  border: 2px solid #6d1220;
   object-fit: cover;
 }
 
@@ -262,18 +262,18 @@ export default {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(139, 71, 137, 0.2);
+  background: rgba(109, 18, 32, 0.2);
   border-radius: 50%;
   color: #fff;
   text-decoration: none;
-  transition: all 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease, border-color 0.2s ease;
   font-size: 14px;
 }
 
 .member-links a:hover {
-  background: linear-gradient(135deg, #8b4789, #d4af37);
+  background: linear-gradient(135deg, #6d1220, #d4af37);
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(139, 71, 137, 0.4);
+  box-shadow: 0 4px 12px rgba(109, 18, 32, 0.4);
 }
 
 .member-links i {

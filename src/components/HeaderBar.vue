@@ -74,7 +74,7 @@ export default {
 <style scoped>
 .emptyHeader {
   height: 80px;
-  background: #2a1028;
+  background: #2b0d16;
 }
 
 /* ========== Modern Navigation ========== */
@@ -83,14 +83,14 @@ export default {
   top: 0;
   left: 0;
   right: 0;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease, border-color 0.3s ease;
   background-color: transparent;
   z-index: 999;
   backdrop-filter: blur(0px);
 }
 
 .nav.bg-dark {
-  background: linear-gradient(135deg, rgba(42, 16, 40, 0.96) 0%, rgba(74, 16, 32, 0.94) 100%); border-bottom: 1px solid rgba(212, 175, 55, 0.45);
+  background: linear-gradient(135deg, rgba(43, 13, 22, 0.96) 0%, rgba(74, 16, 32, 0.94) 100%); border-bottom: 1px solid rgba(212, 175, 55, 0.45);
   backdrop-filter: blur(10px);
 }
 
@@ -107,7 +107,7 @@ export default {
   padding: 20px 40px;
   max-width: 1400px;
   margin: 0 auto;
-  transition: all 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease, border-color 0.3s ease;
 }
 
 /* Logo Styling */
@@ -124,7 +124,7 @@ export default {
   font-size: 24px !important;
   font-weight: 700;
   letter-spacing: 0.5px;
-  transition: all 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease, border-color 0.3s ease;
 }
 
 .logo-text {
@@ -138,7 +138,7 @@ export default {
 }
 
 .nav.active .headerTitle {
-  color: #8b4789;
+  color: #6d1220;
 }
 
 .nav.active .logo-icon {
@@ -171,7 +171,7 @@ export default {
   padding: 10px 18px;
   font-weight: 500;
   font-size: 15px;
-  transition: all 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease, border-color 0.3s ease;
   cursor: pointer;
   border-radius: 8px;
   letter-spacing: 0.3px;
@@ -183,12 +183,12 @@ export default {
 }
 
 .nav.active .nav-link {
-  color: #2c2c2c;
+  color: #33231f;
 }
 
 .nav.active .nav-link:hover {
-  background: rgba(139, 71, 137, 0.08);
-  color: #8b4789;
+  background: rgba(109, 18, 32, 0.08);
+  color: #6d1220;
 }
 
 /* CTA Button in Nav */
@@ -201,13 +201,13 @@ export default {
   align-items: center;
   gap: 8px;
   padding: 12px 24px;
-  background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
-  color: #2c2c2c;
+  background: #d4af37;
+  color: #33231f;
   text-decoration: none;
   border-radius: 30px;
   font-weight: 600;
   font-size: 14px;
-  transition: all 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease, border-color 0.3s ease;
   cursor: pointer;
   box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
 }
@@ -215,7 +215,7 @@ export default {
 .btn-nav-cta:hover {
   transform: translateY(-2px);
   box-shadow: 0 6px 25px rgba(212, 175, 55, 0.5);
-  background: linear-gradient(135deg, #f4d03f 0%, #d4af37 100%);
+  background: #f0d48a;
 }
 
 .btn-nav-cta i {
@@ -250,7 +250,7 @@ export default {
 }
 
 .nav.active .hamburger {
-  color: #8b4789;
+  color: #6d1220;
 }
 
 /* Responsive Design */
@@ -322,7 +322,7 @@ export default {
     top: 70px;
     left: 0;
     right: 0;
-    background: linear-gradient(135deg, rgba(139, 71, 137, 0.98), rgba(168, 118, 170, 0.98));
+    background: linear-gradient(135deg, rgba(109, 18, 32, 0.98), rgba(156, 58, 74, 0.98));
     backdrop-filter: blur(20px);
     flex-direction: column;
     padding: 0;
@@ -337,7 +337,7 @@ export default {
   }
 
   .nav.active .nav-menu {
-    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98), rgba(249, 249, 249, 0.98));
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98), rgba(250, 245, 238, 0.98));
   }
 
   .nav-menu.open {
@@ -363,12 +363,12 @@ export default {
   }
 
   .nav.active .nav-link {
-    color: #2c2c2c;
+    color: #33231f;
   }
 
   .nav.active .nav-link:hover {
-    background: rgba(139, 71, 137, 0.1);
-    color: #8b4789;
+    background: rgba(109, 18, 32, 0.1);
+    color: #6d1220;
   }
 
   .cta-nav {

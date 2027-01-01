@@ -14,7 +14,7 @@
       </p>
       <div class="hero-cta">
         <a
-          href="https://aliya-weds-ranbir.netlify.app/"
+          href="https://aarav-and-meera.netlify.app/"
           target="_blank"
           rel="noopener noreferrer"
           class="btn-primary-large"
@@ -41,9 +41,8 @@
 
   <FeatureShowcase />
 
-  <section class="container content">
-    <!-- Portfolio Section with Multiple Samples -->
-    <div id="portfolio" class="portfolio-section">
+  <section class="samples-section">
+    <div id="portfolio" class="portfolio-section container">
       <h2 class="section-title">Real invitations, live right now</h2>
       <p class="section-subtitle">Five real designs — tap any card and open exactly what your guests would see</p>
 
@@ -62,7 +61,9 @@
             </div>
           </div>
           <div class="portfolio-info">
+            <span class="category-tag">{{ sample.tag }}</span>
             <h4>{{ sample.name }}</h4>
+            <p class="sample-couple">{{ sample.couple }}</p>
             <p class="sample-blurb">{{ sample.blurb }}</p>
           </div>
         </div>
@@ -89,11 +90,8 @@
   <!-- Testimonials Section -->
   <TestimonialsSection />
 
-  <section class="container content">
-    <!-- Why Choose Us Section -->
-    <EasySteps />
-    <WhyWedCard />
-  </section>
+  <EasySteps />
+  <WhyWedCard />
 </template>
 
 <script>
@@ -163,7 +161,7 @@ export default {
   inset: 0;
   background:
     radial-gradient(ellipse 70% 55% at 50% 42%, rgba(212, 175, 55, 0.16), transparent 70%),
-    linear-gradient(180deg, rgba(29, 10, 28, 0.72) 0%, rgba(42, 16, 40, 0.66) 45%, rgba(29, 10, 28, 0.92) 100%);
+    linear-gradient(180deg, rgba(29, 10, 28, 0.74) 0%, rgba(74, 13, 24, 0.62) 45%, rgba(29, 10, 28, 0.94) 100%);
   z-index: 1;
 }
 
@@ -236,14 +234,14 @@ export default {
 
 .btn-primary-large {
   background: #d4af37;
-  color: #33122f;
+  color: #3a0f1d;
   box-shadow: 0 14px 40px rgba(0, 0, 0, 0.4);
 }
 
 .btn-primary-large:hover,
 .btn-primary-large:focus-visible {
   background: #e3c25c;
-  color: #33122f;
+  color: #3a0f1d;
 }
 
 .btn-secondary-large {
@@ -283,7 +281,7 @@ export default {
 
 .sample-blurb {
   font-size: 13.5px;
-  color: #666;
+  color: #6f5a52;
   margin: 4px 0 0;
   line-height: 1.45;
 }
@@ -316,210 +314,190 @@ export default {
 
 /* ========== Portfolio Section ========== */
 .container {
-  max-width: 1200px;
+  max-width: 1180px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 24px;
+}
+
+.samples-section {
+  background: linear-gradient(180deg, #fdf6ec 0%, #faf5ee 100%);
 }
 
 .portfolio-section {
-  padding: 80px 0;
+  padding: 84px 24px 72px;
 }
 
 .section-title {
   font-family: "Playfair Display", Georgia, serif;
-  font-size: 48px;
-  font-weight: 700;
+  font-size: clamp(30px, 4.6vw, 46px);
+  font-weight: 600;
   text-align: center;
-  margin-bottom: 15px;
-  color: #2c2c2c;
+  margin-bottom: 14px;
+  color: #3a0f1d;
   position: relative;
+  overflow-wrap: break-word;
 }
 
 .section-title::after {
   content: "";
   display: block;
-  width: 80px;
-  height: 4px;
-  background: linear-gradient(90deg, #8b4789, #d4af37);
-  margin: 20px auto 0;
+  width: 72px;
+  height: 3px;
+  background: linear-gradient(90deg, #6d1220, #d4af37);
+  margin: 18px auto 0;
   border-radius: 2px;
 }
 
 .section-subtitle {
   text-align: center;
-  font-size: 17px;
-  color: #666;
-  margin-bottom: 55px;
-  font-weight: 300;
-  line-height: 1.5;
+  font-size: 16.5px;
+  color: #6f5a52;
+  margin-bottom: 48px;
+  line-height: 1.55;
 }
 
 .portfolio-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 28px;
-  margin-bottom: 55px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 26px;
+  margin-bottom: 48px;
 }
 
 .portfolio-card {
-  border-radius: 15px;
+  grid-column: span 2;
+  border-radius: 18px;
   overflow: hidden;
-  background: #fff;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-  transition: all 0.3s ease;
+  background: #fffdf8;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  box-shadow: 0 10px 32px rgba(74, 13, 24, 0.10);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
+.portfolio-card:nth-child(4) { grid-column: 2 / span 2; }
+.portfolio-card:nth-child(5) { grid-column: 4 / span 2; }
+
 .portfolio-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 15px 40px rgba(139, 71, 137, 0.2);
+  transform: translateY(-6px);
+  box-shadow: 0 22px 48px rgba(74, 13, 24, 0.20);
 }
 
 .portfolio-image {
   position: relative;
   overflow: hidden;
-  height: 350px;
+  aspect-ratio: 4 / 4.4;
+  background: #2b0d16;
 }
 
 .portfolio-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
   transition: transform 0.5s ease;
 }
 
 .portfolio-card:hover .portfolio-image img {
-  transform: scale(1.1);
+  transform: scale(1.05);
 }
 
 .portfolio-overlay {
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(
-    135deg,
-    rgba(139, 71, 137, 0.95) 0%,
-    rgba(212, 175, 55, 0.9) 100%
-  );
+  inset: 0;
+  background: linear-gradient(180deg, rgba(43, 13, 22, 0.10) 30%, rgba(74, 13, 24, 0.88) 100%);
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
   opacity: 0;
-  transition: opacity 0.4s ease;
+  transition: opacity 0.3s ease;
 }
 
-.portfolio-card:hover .portfolio-overlay {
+.portfolio-card:hover .portfolio-overlay,
+.portfolio-card:focus-within .portfolio-overlay {
   opacity: 1;
 }
 
 .overlay-content {
   text-align: center;
-  color: #fff;
-  padding: 20px;
-  transform: translateY(20px);
-  transition: transform 0.4s ease;
-}
-
-.portfolio-card:hover .overlay-content {
-  transform: translateY(0);
+  color: #fdf6ec;
+  padding: 24px 20px;
 }
 
 .overlay-content h3 {
-  font-size: 28px;
-  margin-bottom: 10px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 24px;
+  margin-bottom: 4px;
   font-weight: 600;
 }
 
 .overlay-content p {
-  font-size: 16px;
-  margin-bottom: 20px;
-  opacity: 0.9;
+  font-size: 14.5px;
+  margin-bottom: 16px;
+  color: rgba(253, 246, 236, 0.88);
 }
 
 .btn-view-sample {
   display: inline-block;
-  padding: 12px 30px;
-  background: #fff;
-  color: #8b4789;
+  padding: 11px 26px;
+  background: #d4af37;
+  color: #3a0f1d;
   text-decoration: none;
-  border-radius: 30px;
-  font-weight: 600;
+  border-radius: 999px;
+  font-weight: 700;
   font-size: 14px;
-  transition: all 0.3s ease;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .btn-view-sample:hover {
-  background: #d4af37;
-  color: #fff;
-  transform: scale(1.05);
+  background: #f0d48a;
+  color: #3a0f1d;
 }
 
 .portfolio-info {
-  padding: 20px;
-}
-
-.portfolio-info h4 {
-  font-size: 20px;
-  color: #2c2c2c;
-  margin-bottom: 8px;
-  font-weight: 600;
+  padding: 18px 20px 20px;
+  border-top: 1px solid rgba(212, 175, 55, 0.35);
 }
 
 .category-tag {
   display: inline-block;
-  padding: 6px 15px;
-  background: linear-gradient(135deg, #8b4789, #a876aa);
-  color: #fff;
-  font-size: 12px;
-  border-radius: 20px;
-  font-weight: 500;
+  padding: 4px 12px;
+  background: rgba(109, 18, 32, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.6);
+  color: #6d1220;
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  font-weight: 700;
+  margin-bottom: 10px;
 }
 
-.view-more-section {
-  text-align: center;
-  margin: 40px 0;
-}
-
-.btn-view-more {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 14px 35px;
-  background: transparent;
-  color: #8b4789;
-  border: 2px solid #8b4789;
-  border-radius: 50px;
-  font-size: 16px;
+.portfolio-info h4 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 21px;
+  color: #3a0f1d;
+  margin-bottom: 2px;
   font-weight: 600;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  font-family: "Montserrat", sans-serif;
 }
 
-.btn-view-more:hover {
-  background: #8b4789;
-  color: #fff;
-  transform: translateY(-3px);
-  box-shadow: 0 8px 25px rgba(139, 71, 137, 0.3);
-}
-
-.btn-view-more i {
-  font-size: 18px;
+.sample-couple {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #9c3a4a;
   margin: 0;
 }
 
 .portfolio-cta {
   text-align: center;
   padding: 50px 35px;
-  background: linear-gradient(135deg, rgba(139, 71, 137, 0.05) 0%, rgba(212, 175, 55, 0.05) 100%);
+  background: linear-gradient(135deg, #3a0f1d 0%, #6d1220 100%); border: 1px solid rgba(212, 175, 55, 0.5);
   border-radius: 20px;
   margin-top: 40px;
 }
 
 .cta-content h2 {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 28px;
-  color: #2c2c2c;
+  color: #fdf6ec;
   margin-bottom: 15px;
   font-weight: 700;
   display: flex;
@@ -530,14 +508,14 @@ export default {
 }
 
 .cta-content h2 i {
-  color: #8b4789;
+  color: #6d1220;
   font-size: 28px;
   margin: 0;
 }
 
 .cta-content p {
-  font-size: 18px;
-  color: #666;
+  font-size: 17px;
+  color: rgba(253, 246, 236, 0.85);
   margin-bottom: 28px;
   font-weight: 400;
 }
@@ -547,20 +525,20 @@ export default {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  padding: 16px 40px;
-  background: linear-gradient(135deg, #8b4789 0%, #a876aa 100%);
-  color: #fff;
+  padding: 15px 36px;
+  background: #d4af37;
+  color: #3a0f1d;
   text-decoration: none;
-  border-radius: 50px;
-  font-weight: 600;
-  font-size: 17px;
-  transition: all 0.2s ease;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 16px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
   cursor: pointer;
 }
 
 .btn-secondary:hover {
   transform: translateY(-3px);
-  box-shadow: 0 10px 30px rgba(139, 71, 137, 0.4);
+  background: #f0d48a;
 }
 
 .btn-secondary i {
@@ -585,10 +563,10 @@ export default {
     background: linear-gradient(
       180deg,
       rgba(0, 0, 0, 0.05) 0%,
-      rgba(139, 71, 137, 0.2) 25%,
-      rgba(139, 71, 137, 0.35) 50%,
-      rgba(139, 71, 137, 0.45) 75%,
-      rgba(139, 71, 137, 0.55) 100%
+      rgba(109, 18, 32, 0.2) 25%,
+      rgba(109, 18, 32, 0.35) 50%,
+      rgba(109, 18, 32, 0.45) 75%,
+      rgba(109, 18, 32, 0.55) 100%
     );
   }
 
@@ -657,10 +635,10 @@ export default {
     font-weight: 700;
     justify-content: center;
     text-align: center;
-    background: linear-gradient(135deg, #b888ba 0%, #a876aa 50%, #8b4789 100%) !important;
+    background: linear-gradient(135deg, #b45a6b 0%, #9c3a4a 50%, #6d1220 100%) !important;
     color: #fff !important;
     box-shadow:
-      0 10px 35px rgba(168, 118, 170, 0.55),
+      0 10px 35px rgba(156, 58, 74, 0.55),
       0 4px 14px rgba(0, 0, 0, 0.3);
     border-radius: 50px;
     border: 1px solid rgba(255, 255, 255, 0.2);
@@ -668,9 +646,9 @@ export default {
   }
 
   .btn-primary-large:hover {
-    background: linear-gradient(135deg, #c898ca 0%, #b888ba 50%, #9b5799 100%) !important;
+    background: linear-gradient(135deg, #c97f8f 0%, #b45a6b 50%, #7f1d2e 100%) !important;
     box-shadow:
-      0 14px 45px rgba(168, 118, 170, 0.65),
+      0 14px 45px rgba(156, 58, 74, 0.65),
       0 6px 16px rgba(0, 0, 0, 0.35);
   }
 
@@ -695,7 +673,7 @@ export default {
 
   .btn-secondary-large:hover {
     background: rgba(255, 255, 255, 0.95) !important;
-    color: #8b4789 !important;
+    color: #6d1220 !important;
     border-color: rgba(255, 255, 255, 0.95) !important;
   }
 
@@ -750,22 +728,24 @@ export default {
     margin-bottom: 40px;
   }
 
+  .portfolio-section {
+    padding: 60px 20px 56px;
+  }
+
   .portfolio-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
     margin-bottom: 40px;
   }
 
-  .portfolio-card:nth-child(n+5) {
-    display: none;
-  }
-
-  .showAllSamples .portfolio-card:nth-child(n+5) {
-    display: block;
+  .portfolio-card,
+  .portfolio-card:nth-child(4),
+  .portfolio-card:nth-child(5) {
+    grid-column: auto;
   }
 
   .portfolio-image {
-    height: 280px;
+    aspect-ratio: 4 / 3.6;
   }
 
   .portfolio-cta {
@@ -875,16 +855,22 @@ export default {
   }
 
   .portfolio-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .portfolio-card,
+  .portfolio-card:nth-child(4),
+  .portfolio-card:nth-child(5) {
+    grid-column: auto;
   }
 }
 
 /* Hero final overrides (win over legacy responsive rules above) */
-.hero .btn-primary-large { background: #d4af37 !important; color: #33122f !important; border: none !important; max-width: 340px; font-size: 16px; }
+.hero .btn-primary-large { background: #d4af37 !important; color: #3a0f1d !important; border: none !important; max-width: 340px; font-size: 16px; }
 .hero .btn-secondary-large { background: #25a35a !important; color: #fff !important; border: none !important; max-width: 340px; font-size: 16px; }
 .hero .hero-subtitle { background: none; border: none; backdrop-filter: none; padding: 0; }
 @media (max-width: 768px) {
-  .hero-overlay { background: linear-gradient(180deg, rgba(29,10,28,0.78) 0%, rgba(42,16,40,0.72) 45%, rgba(29,10,28,0.94) 100%); }
+  .hero-overlay { background: linear-gradient(180deg, rgba(29,10,28,0.78) 0%, rgba(43,13,22,0.72) 45%, rgba(29,10,28,0.94) 100%); }
   .hero .hero-title { font-size: clamp(38px, 11vw, 48px); white-space: normal; margin-bottom: 18px; }
   .hero .hero-subtitle { font-size: 16.5px; margin-bottom: 30px; }
 }

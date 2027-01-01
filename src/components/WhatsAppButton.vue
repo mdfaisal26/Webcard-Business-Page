@@ -38,7 +38,7 @@ export default {
   border-radius: 50%;
   box-shadow: 0 5px 25px rgba(37, 211, 102, 0.4);
   text-decoration: none;
-  transition: all 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease, border-color 0.3s ease;
 }
 
 .whatsapp-button:hover {
@@ -54,7 +54,7 @@ export default {
 .tooltip-text {
   position: absolute;
   left: 64px;
-  background: #2c2c2c;
+  background: #33231f;
   color: #fff;
   padding: 10px 16px;
   border-radius: 8px;
@@ -62,7 +62,7 @@ export default {
   white-space: nowrap;
   opacity: 0;
   visibility: hidden;
-  transition: all 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease, border-color 0.3s ease;
   font-weight: 500;
 }
 
@@ -72,7 +72,7 @@ export default {
   left: -8px;
   top: 50%;
   transform: translateY(-50%);
-  border-right: 8px solid #2c2c2c;
+  border-right: 8px solid #33231f;
   border-top: 8px solid transparent;
   border-bottom: 8px solid transparent;
 }

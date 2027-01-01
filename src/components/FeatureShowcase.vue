@@ -18,7 +18,7 @@
         </ul>
         <div class="showcase-ctas">
           <a
-            href="https://aliya-weds-ranbir.netlify.app/"
+            href="https://aarav-and-meera.netlify.app/"
             target="_blank"
             rel="noopener noreferrer"
             class="btn-demo"
@@ -41,17 +41,18 @@
         <figure class="phone">
           <div class="phone-screen">
             <img
-              src="https://aliya-weds-ranbir.netlify.app/images/aliaranbir/hero-828.webp"
-              alt="Royal Plum Cinematic invitation cover photo of Aliya and Ranbir, shown as guests see it on their phone"
+              src="https://aarav-and-meera.netlify.app/assets/hero-web.webp"
+              alt="Royal Maroon Cinematic invitation cover photo of Aarav and Meera in maroon and gold, shown as guests see it on their phone"
               loading="lazy"
-              width="828"
-              height="1035"
+              width="720"
+              height="1260"
             />
             <span class="phone-notch" aria-hidden="true"></span>
             <span class="phone-screen-shade" aria-hidden="true"></span>
             <span class="phone-screen-text">
               <span class="phone-screen-kicker">The wedding of</span>
-              <span class="phone-screen-names">Aliya &amp; Ranbir</span>
+              <span class="phone-screen-names">Aarav &amp; Meera</span>
+              <span class="phone-screen-date">14 · 02 · 2027</span>
               <span class="phone-screen-tap"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> Tap to open</span>
             </span>
           </div>
@@ -118,7 +119,7 @@ export default {
 
 <style scoped>
 .showcase {
-  background: linear-gradient(165deg, #2a1028 0%, #1d0a1c 55%, #24102a 100%);
+  background: radial-gradient(ellipse 60% 50% at 78% 45%, rgba(156, 58, 74, 0.35), transparent 70%), linear-gradient(165deg, #3a0f1d 0%, #2b0d16 55%, #1d0a1c 100%);
   color: #fdf6ec;
   padding: 88px 0;
   overflow: clip;
@@ -215,13 +216,13 @@ export default {
 
 .btn-demo {
   background: #d4af37;
-  color: #33122f;
+  color: #3a0f1d;
 }
 
 .btn-demo:hover,
 .btn-demo:focus-visible {
   background: #e3c25c;
-  color: #33122f;
+  color: #3a0f1d;
 }
 
 .btn-wa {
@@ -252,57 +253,57 @@ export default {
   width: 78%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(212, 175, 55, 0.32), transparent 68%);
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.38) 0%, rgba(156, 58, 74, 0.35) 45%, transparent 70%);
   filter: blur(10px);
 }
 
 .phone {
   position: relative;
-  width: min(320px, 82vw);
+  width: min(310px, 82vw);
   margin: 0;
-  background: #12060f;
-  border: 1px solid rgba(212, 175, 55, 0.55);
-  border-radius: 40px;
-  padding: 12px;
-  box-shadow: 0 40px 90px rgba(0, 0, 0, 0.65);
+  background: linear-gradient(160deg, #2b0d16, #12060f);
+  border: 1px solid rgba(212, 175, 55, 0.65);
+  border-radius: 44px;
+  padding: 11px;
+  box-shadow: 0 40px 90px rgba(0, 0, 0, 0.65), 0 0 0 4px rgba(212, 175, 55, 0.12), 0 18px 50px rgba(109, 18, 32, 0.45);
   transform: rotate(-2deg);
 }
 
 .phone-screen {
   position: relative;
-  border-radius: 30px;
+  border-radius: 34px;
   overflow: hidden;
-  aspect-ratio: 9 / 16;
-  background: linear-gradient(180deg, #3d1738 0%, #2a1028 70%, #1d0a1c 100%);
+  aspect-ratio: 9 / 17;
+  background: #2b0d16;
 }
 
 .phone-screen img {
   position: absolute;
-  top: 16px;
-  left: 0;
+  inset: 0;
   display: block;
   width: 100%;
-  height: 74%;
+  height: 100%;
   object-fit: cover;
-  object-position: center 8%;
+  object-position: center 36%;
 }
 
 .phone-notch {
   position: absolute;
-  top: 12px;
-  left: 16px;
-  width: 11px;
-  height: 11px;
-  border-radius: 50%;
-  background: rgba(10, 4, 10, 0.9);
-  box-shadow: inset 0 0 2px rgba(255, 255, 255, 0.5);
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 78px;
+  height: 21px;
+  border-radius: 999px;
+  background: rgba(10, 4, 10, 0.88);
+  box-shadow: inset 0 0 2px rgba(255, 255, 255, 0.35);
 }
 
 .phone-screen-shade {
   position: absolute;
   inset: auto 0 0 0;
-  height: 42%;
-  background: linear-gradient(180deg, transparent, rgba(29, 10, 28, 0.78) 55%, #1d0a1c 88%);
+  height: 46%;
+  background: linear-gradient(180deg, transparent, rgba(43, 13, 22, 0.55) 52%, rgba(29, 10, 28, 0.94) 92%);
 }
 
 .phone-screen-text {
@@ -314,7 +315,7 @@ export default {
   flex-direction: column;
   align-items: center;
   gap: 6px;
-  padding: 0 18px 22px;
+  padding: 0 18px 24px;
   text-align: center;
 }
 
@@ -333,15 +334,22 @@ export default {
   text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
 }
 
+.phone-screen-date {
+  font-size: 12.5px;
+  letter-spacing: 2.5px;
+  color: rgba(253, 246, 236, 0.88);
+}
+
 .phone-screen-tap {
-  margin-top: 8px;
+  margin-top: 10px;
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  padding: 9px 18px;
+  padding: 10px 20px;
   border-radius: 999px;
-  border: 1px solid rgba(240, 212, 138, 0.75);
-  background: rgba(24, 6, 22, 0.45);
+  border: 1px solid rgba(240, 212, 138, 0.9);
+  background: rgba(109, 18, 32, 0.55);
+  backdrop-filter: blur(4px);
   color: #fdf6ec;
   font-size: 13px;
   font-weight: 600;
@@ -382,9 +390,16 @@ export default {
   }
 
   .phone {
-    width: min(280px, 78vw);
-    transform: none;
-  }
+  position: relative;
+  width: min(310px, 82vw);
+  margin: 0;
+  background: linear-gradient(160deg, #2b0d16, #12060f);
+  border: 1px solid rgba(212, 175, 55, 0.65);
+  border-radius: 44px;
+  padding: 11px;
+  box-shadow: 0 40px 90px rgba(0, 0, 0, 0.65), 0 0 0 4px rgba(212, 175, 55, 0.12), 0 18px 50px rgba(109, 18, 32, 0.45);
+  transform: rotate(-2deg);
+}
 }
 
 @media (max-width: 560px) {

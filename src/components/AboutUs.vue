@@ -80,7 +80,7 @@ export default {
 <style scoped>
 /* About Hero Section */
 .about-hero {
-  background: linear-gradient(135deg, #8b4789 0%, #a876aa 50%, #d4af37 100%);
+  background: radial-gradient(ellipse 60% 60% at 50% 0%, rgba(156, 58, 74, 0.45), transparent 70%), linear-gradient(160deg, #3a0f1d 0%, #2b0d16 100%);
   padding: 100px 20px 80px;
   text-align: center;
   position: relative;
@@ -108,9 +108,10 @@ export default {
 }
 
 .about-hero h1 {
-  font-size: 48px;
-  color: #fff;
-  font-weight: 700;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(32px, 5vw, 48px);
+  color: #fdf6ec;
+  font-weight: 600;
   margin-bottom: 20px;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
 }
@@ -145,7 +146,7 @@ export default {
   display: flex;
   gap: 35px;
   align-items: center;
-  background: linear-gradient(135deg, #f9f9f9 0%, #fff 100%);
+  background: linear-gradient(180deg, #faf5ee 0%, #fdf6ec 100%);
   padding: 35px;
   border-radius: 20px;
   box-shadow: 0 5px 30px rgba(0, 0, 0, 0.08);
@@ -153,7 +154,7 @@ export default {
 }
 
 .team-card:hover {
-  box-shadow: 0 10px 40px rgba(139, 71, 137, 0.15);
+  box-shadow: 0 10px 40px rgba(109, 18, 32, 0.15);
 }
 
 .team-image-wrapper {
@@ -166,9 +167,9 @@ export default {
   border-radius: 50%;
   overflow: hidden;
   border: 5px solid transparent;
-  background: linear-gradient(135deg, #8b4789, #d4af37);
+  background: linear-gradient(135deg, #6d1220, #d4af37);
   padding: 5px;
-  box-shadow: 0 8px 25px rgba(139, 71, 137, 0.3);
+  box-shadow: 0 8px 25px rgba(109, 18, 32, 0.3);
 }
 
 .team-image img {
@@ -184,21 +185,21 @@ export default {
 
 .team-content h2 {
   font-size: 28px;
-  color: #2c2c2c;
+  color: #33231f;
   margin-bottom: 8px;
   font-weight: 700;
 }
 
 .role {
   font-size: 17px;
-  color: #8b4789;
+  color: #6d1220;
   font-weight: 600;
   margin-bottom: 14px;
 }
 
 .bio {
   font-size: 15px;
-  color: #666;
+  color: #6f5a52;
   line-height: 1.7;
   margin-bottom: 18px;
 }
@@ -212,20 +213,20 @@ export default {
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #8b4789, #a876aa);
+  background: linear-gradient(135deg, #6d1220, #9c3a4a);
   color: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
   text-decoration: none;
-  transition: all 0.2s ease;
-  box-shadow: 0 4px 15px rgba(139, 71, 137, 0.2);
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease, border-color 0.2s ease;
+  box-shadow: 0 4px 15px rgba(109, 18, 32, 0.2);
 }
 
 .social-links a:hover {
   transform: translateY(-5px);
-  box-shadow: 0 8px 25px rgba(139, 71, 137, 0.4);
-  background: linear-gradient(135deg, #d4af37, #f4d03f);
+  box-shadow: 0 8px 25px rgba(109, 18, 32, 0.4);
+  background: #d4af37;
 }
 
 .social-links i {
@@ -237,21 +238,21 @@ export default {
 .our-story {
   text-align: center;
   padding: 45px 35px;
-  background: linear-gradient(135deg, rgba(139, 71, 137, 0.05), rgba(212, 175, 55, 0.05));
+  background: linear-gradient(135deg, rgba(109, 18, 32, 0.05), rgba(212, 175, 55, 0.05));
   border-radius: 20px;
   margin-top: 15px;
 }
 
 .our-story h2 {
   font-size: 32px;
-  color: #2c2c2c;
+  color: #33231f;
   margin-bottom: 20px;
   font-weight: 700;
 }
 
 .our-story p {
   font-size: 17px;
-  color: #666;
+  color: #6f5a52;
   line-height: 1.7;
   max-width: 900px;
   margin: 0 auto;

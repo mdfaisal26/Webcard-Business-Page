@@ -42,21 +42,21 @@ export default {
   width: 50px;
   height: 50px;
   cursor: pointer;
-  background: linear-gradient(135deg, #8b4789 0%, #a876aa 100%);
+  background: linear-gradient(135deg, #6d1220 0%, #9c3a4a 100%);
   color: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  box-shadow: 0 5px 20px rgba(139, 71, 137, 0.4);
+  box-shadow: 0 5px 20px rgba(109, 18, 32, 0.4);
   z-index: 999;
-  transition: all 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease, border-color 0.2s ease;
   opacity: 0.95;
 }
 
 #scrollToTopButton:hover {
   transform: translateY(-3px) scale(1.05);
-  box-shadow: 0 8px 30px rgba(139, 71, 137, 0.6);
+  box-shadow: 0 8px 30px rgba(109, 18, 32, 0.6);
   opacity: 1;
 }
 

@@ -101,277 +101,194 @@ export default {
 
 <style scoped>
 .why-webcard-section {
-  padding: 80px 0;
-  background: #fff;
+  padding: 84px 0 76px;
+  background: radial-gradient(ellipse 55% 45% at 50% 0%, rgba(156, 58, 74, 0.30), transparent 70%), linear-gradient(180deg, #3a0f1d 0%, #2b0d16 100%);
+  color: #fdf6ec;
+  overflow-x: clip;
 }
 
 .container {
-  max-width: 1200px;
+  max-width: 1140px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 24px;
+  box-sizing: border-box;
 }
 
 .section-title {
-  font-size: 48px;
-  font-weight: 700;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(30px, 4.6vw, 46px);
+  font-weight: 600;
   text-align: center;
-  margin-bottom: 15px;
-  color: #2c2c2c;
+  margin-bottom: 14px;
+  color: #fdf6ec;
+  overflow-wrap: break-word;
 }
 
 .section-title::after {
   content: "";
   display: block;
-  width: 80px;
-  height: 4px;
-  background: linear-gradient(90deg, #8b4789, #d4af37);
-  margin: 20px auto 0;
+  width: 72px;
+  height: 3px;
+  background: linear-gradient(90deg, #d4af37, #f0d48a);
+  margin: 18px auto 0;
   border-radius: 2px;
 }
 
 .section-subtitle {
   text-align: center;
-  font-size: 17px;
-  color: #666;
-  margin-bottom: 55px;
-  font-weight: 300;
-  line-height: 1.5;
+  font-size: 16.5px;
+  color: rgba(253, 246, 236, 0.82);
+  margin-bottom: 48px;
+  line-height: 1.55;
 }
 
 .benefits-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 25px;
-  margin-bottom: 55px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 44px;
 }
 
 .benefit-card {
-  background: linear-gradient(135deg, #f9f9f9 0%, #fff 100%);
-  padding: 25px;
-  border-radius: 12px;
-  border-left: 4px solid #8b4789;
-  transition: all 0.2s ease;
-  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+  background: rgba(253, 246, 236, 0.05);
+  padding: 28px 24px;
+  border-radius: 18px;
+  border: 1px solid rgba(212, 175, 55, 0.32);
+  min-width: 0;
+  transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
 }
 
 .benefit-card:hover {
-  transform: translateX(10px);
-  box-shadow: 0 8px 30px rgba(139, 71, 137, 0.15);
-  border-left-color: #d4af37;
+  transform: translateY(-5px);
+  background: rgba(253, 246, 236, 0.08);
+  border-color: rgba(212, 175, 55, 0.6);
 }
 
 .benefit-icon {
-  width: 52px;
-  height: 52px;
-  background: linear-gradient(135deg, #8b4789 0%, #a876aa 100%);
-  border-radius: 10px;
+  width: 54px;
+  height: 54px;
+  background: linear-gradient(135deg, #6d1220, #9c3a4a);
+  border: 1px solid rgba(212, 175, 55, 0.65);
+  border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 16px;
-  box-shadow: 0 4px 15px rgba(139, 71, 137, 0.2);
+  margin-bottom: 18px;
 }
 
 .benefit-icon i {
-  font-size: 23px;
-  color: #fff;
+  font-size: 22px;
+  color: #f0d48a;
   margin: 0;
 }
 
 .benefit-card h3 {
-  font-size: 18px;
-  color: #2c2c2c;
-  margin-bottom: 10px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 20px;
+  color: #fdf6ec;
+  margin-bottom: 9px;
   font-weight: 600;
 }
 
 .benefit-card p {
-  font-size: 14px;
-  color: #666;
-  line-height: 1.7;
+  font-size: 14.5px;
+  color: rgba(253, 246, 236, 0.78);
+  line-height: 1.65;
   margin: 0;
 }
 
 .highlight-section {
-  background: linear-gradient(135deg, #8b4789 0%, #a876aa 50%, #d4af37 100%);
-  padding: 40px 32px;
+  background: linear-gradient(135deg, rgba(109, 18, 32, 0.65), rgba(74, 13, 24, 0.65));
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  padding: 40px 36px;
   border-radius: 18px;
-  margin-bottom: 60px;
-  position: relative;
-  overflow: hidden;
-}
-
-.highlight-section::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 200px;
-  height: 200px;
-  background: rgba(255, 255, 255, 0.05);
-  border-radius: 50%;
-  transform: translate(50%, -50%);
+  margin-bottom: 44px;
 }
 
 .highlight-content {
-  position: relative;
-  z-index: 1;
-  color: #fff;
+  color: #fdf6ec;
   text-align: center;
 }
 
 .highlight-content h3 {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 26px;
-  margin-bottom: 16px;
+  margin-bottom: 14px;
   font-weight: 600;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 12px;
+  flex-wrap: wrap;
 }
 
-.highlight-content h3 i {
-  color: #d4af37;
-  font-size: 26px;
-  margin: 0;
-}
+.highlight-content h3 i { color: #f0d48a; font-size: 24px; margin: 0; }
 
 .highlight-content p {
-  font-size: 16px;
+  font-size: 15.5px;
   line-height: 1.7;
-  opacity: 0.95;
-  max-width: 900px;
+  color: rgba(253, 246, 236, 0.88);
+  max-width: 860px;
   margin: 0 auto;
 }
 
-.highlight-content p strong {
-  color: #d4af37;
-  font-weight: 700;
-}
+.highlight-content p strong { color: #f0d48a; font-weight: 700; }
 
 .faq-cta {
   text-align: center;
-  padding: 38px 20px;
-  background: linear-gradient(135deg, rgba(139, 71, 137, 0.03) 0%, rgba(212, 175, 55, 0.03) 100%);
-  border-radius: 15px;
 }
 
 .faq-cta p {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 22px;
-  color: #2c2c2c;
+  color: #fdf6ec;
   margin-bottom: 18px;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .btn-faq {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 10px;
-  padding: 14px 32px;
-  background: transparent;
-  color: #8b4789;
-  border: 2px solid #8b4789;
-  border-radius: 50px;
+  min-height: 52px;
+  padding: 14px 34px;
+  background: #d4af37;
+  color: #3a0f1d;
+  border: none;
+  border-radius: 999px;
   text-decoration: none;
-  font-weight: 600;
+  font-weight: 700;
   font-size: 16px;
-  transition: all 0.2s ease;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  box-sizing: border-box;
 }
 
-.btn-faq:hover {
-  background: #8b4789;
-  color: #fff;
-  transform: translateY(-3px);
-  box-shadow: 0 8px 25px rgba(139, 71, 137, 0.3);
+.btn-faq:hover { background: #f0d48a; color: #3a0f1d; }
+.btn-faq:active { transform: scale(0.98); }
+.btn-faq i { font-size: 18px; margin: 0; }
+
+@media only screen and (max-width: 960px) {
+  .benefits-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-.btn-faq:hover,
-a:hover {
-  color: #fff;
-}
-
-.btn-faq i {
-  font-size: 18px;
-  margin: 0;
-}
-
-@media only screen and (max-width: 768px) {
-  .why-webcard-section {
-    padding: 60px 0;
-  }
-
-  .section-title {
-    font-size: 32px;
-  }
-
-  .section-subtitle {
-    font-size: 15px;
-    margin-bottom: 40px;
-  }
-
-  .benefits-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
-    margin-bottom: 40px;
-  }
-
+@media only screen and (max-width: 640px) {
+  .why-webcard-section { padding: 60px 0 56px; }
+  .container { padding: 0 20px; }
+  .section-subtitle { margin-bottom: 36px; font-size: 15.5px; }
+  .benefits-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-bottom: 36px; }
   .benefit-card {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr);
+    column-gap: 16px;
     padding: 20px;
   }
-
-  .benefit-card:hover {
-    transform: translateY(-5px);
-  }
-
-  .benefit-icon {
-    width: 48px;
-    height: 48px;
-  }
-
-  .benefit-icon i {
-    font-size: 21px;
-  }
-
-  .benefit-card h3 {
-    font-size: 17px;
-  }
-
-  .benefit-card p {
-    font-size: 13px;
-  }
-
-  .highlight-section {
-    padding: 28px 18px;
-  }
-
-  .highlight-content h3 {
-    font-size: 20px;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-
-  .highlight-content h3 i {
-    font-size: 20px;
-  }
-
-  .highlight-content p {
-    font-size: 14px;
-    line-height: 1.6;
-  }
-
-  .faq-cta {
-    padding: 32px 18px;
-  }
-
-  .faq-cta p {
-    font-size: 19px;
-  }
-
-  .btn-faq {
-    width: 100%;
-    max-width: 300px;
-    justify-content: center;
-  }
+  .benefit-icon { grid-row: 1 / span 2; width: 52px; height: 52px; margin: 0; }
+  .benefit-card h3 { font-size: 18px; margin-bottom: 4px; }
+  .benefit-card p { font-size: 13.5px; }
+  .highlight-section { padding: 30px 22px; margin-bottom: 36px; }
+  .highlight-content h3 { font-size: 21px; }
+  .highlight-content p { font-size: 14.5px; }
+  .btn-faq { width: 100%; max-width: 320px; }
 }
 </style>

@@ -100,7 +100,7 @@ export default {
 <style scoped>
 .testimonials-section {
   padding: 64px 0;
-  background: linear-gradient(135deg, #f9f4f0 0%, #fff 50%, #f0f4f9 100%);
+  background: linear-gradient(180deg, #fdf6ec 0%, #faf5ee 100%);
 }
 
 .container {
@@ -110,11 +110,12 @@ export default {
 }
 
 .section-title {
-  font-size: 36px;
-  font-weight: 700;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 600;
   text-align: center;
   margin-bottom: 15px;
-  color: #2c2c2c;
+  color: #3a0f1d;
 }
 
 .section-title::after {
@@ -122,7 +123,7 @@ export default {
   display: block;
   width: 80px;
   height: 4px;
-  background: linear-gradient(90deg, #8b4789, #d4af37);
+  background: linear-gradient(90deg, #6d1220, #d4af37);
   margin: 20px auto 0;
   border-radius: 2px;
 }
@@ -130,7 +131,7 @@ export default {
 .section-subtitle {
   text-align: center;
   font-size: 17px;
-  color: #666;
+  color: #6f5a52;
   margin-bottom: 36px;
   font-weight: 300;
   line-height: 1.5;
@@ -145,18 +146,18 @@ export default {
 }
 
 .testimonial-card {
-  background: #fff;
+  background: #fffdf8;
   padding: 18px 18px 16px;
-  border-radius: 14px;
-  border: 1px solid rgba(139, 71, 137, 0.12);
+  border-radius: 16px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
   position: relative;
-  transition: all 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease, border-color 0.2s ease;
 }
 
 .testimonial-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 35px rgba(139, 71, 137, 0.15);
+  box-shadow: 0 12px 35px rgba(109, 18, 32, 0.15);
 }
 
 .quote-icon {
@@ -164,7 +165,7 @@ export default {
   top: 12px;
   right: 14px;
   font-size: 26px;
-  color: rgba(139, 71, 137, 0.1);
+  color: rgba(109, 18, 32, 0.1);
 }
 
 .quote-icon i {
@@ -197,7 +198,7 @@ export default {
 
 .author-info h4 {
   font-size: 15px;
-  color: #2c2c2c;
+  color: #33231f;
   margin-bottom: 2px;
   font-weight: 600;
 }
@@ -220,21 +221,21 @@ export default {
   gap: 10px;
   padding: 14px 35px;
   background: transparent;
-  color: #8b4789;
-  border: 2px solid #8b4789;
+  color: #6d1220;
+  border: 2px solid #6d1220;
   border-radius: 50px;
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease, border-color 0.3s ease;
   font-family: "Montserrat", sans-serif;
 }
 
 .btn-view-more-testimonials:hover {
-  background: #8b4789;
+  background: #6d1220;
   color: #fff;
   transform: translateY(-3px);
-  box-shadow: 0 8px 25px rgba(139, 71, 137, 0.3);
+  box-shadow: 0 8px 25px rgba(109, 18, 32, 0.3);
 }
 
 .btn-view-more-testimonials i {
@@ -250,10 +251,10 @@ export default {
   max-width: 1060px;
   margin: 0 auto;
   padding: 30px 18px;
-  background: linear-gradient(160deg, #2a1028 0%, #3d1738 100%);
+  background: linear-gradient(160deg, #2b0d16 0%, #431426 100%);
   border: 1px solid rgba(212, 175, 55, 0.45);
   border-radius: 20px;
-  box-shadow: 0 24px 50px rgba(42, 16, 40, 0.28);
+  box-shadow: 0 24px 50px rgba(43, 13, 22, 0.28);
   text-align: center;
 }
 
@@ -281,7 +282,7 @@ export default {
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: all 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease, border-color 0.2s ease;
 }
 
 .stat-item:hover .stat-icon {
