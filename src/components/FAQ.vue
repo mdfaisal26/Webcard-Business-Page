@@ -47,6 +47,10 @@ export default {
           answer: "Essential is ₹1,499, Signature is ₹2,999 (launch price, regularly ₹4,999) and Royal is ₹5,999. One payment, no per-guest charges. Add-ons if you need them: your own .com domain ₹1,299, urgent 24-hour delivery ₹799, an extra function ₹299, and a matching video invite ₹999."
         },
         {
+          question: "Which design comes in which plan?",
+          answer: "Essential (₹1,499) includes Traditional Charm and Cream & Brown Classic. Signature (₹2,999 launch) includes Royal Plum Cinematic and Classic Royal — the full cinematic experience with music, three languages and scratch reveal. Royal (₹5,999) includes our flagship Royal Maroon Cinematic or a fully custom design made only for you. Love the Royal Maroon look but prefer the Signature price? Royal Plum gives you the same cinematic tap-to-open feel in Signature."
+        },
+        {
           question: "When and how do I pay?",
           answer: "A booking token of ₹499 starts your design, and it is adjusted in your final price. You then see your full design as a watermarked, time-limited preview (RSVP, sharing and QR stay off in the preview). Once you approve it and pay the balance by UPI, we unlock your clean live link, the QR code for your printed card, and RSVP — so you see your preview before full payment."
         },

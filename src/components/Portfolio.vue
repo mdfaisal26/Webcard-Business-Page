@@ -29,6 +29,7 @@
                 <p>{{ sample.couple }}</p>
               </div>
             </div>
+            <span class="plan-badge">{{ sample.plan }}</span>
             <span class="tap-hint-full" aria-hidden="true">Tap to view</span>
             <a class="btn-view-live" :href="sample.link" target="_blank" rel="noopener noreferrer" @click.stop :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
               <i class="fa-solid fa-eye" aria-hidden="true"></i> View Live Demo
@@ -348,6 +349,18 @@ export default {
   outline-offset: 3px;
 }
 
+
+
+.plan-badge {
+  position: absolute; top: 12px; left: 12px; z-index: 2;
+  padding: 5px 12px; border-radius: 999px;
+  background: linear-gradient(135deg, #f0d48a, #d4af37);
+  color: #3a0f1d; font-size: 11.5px; font-weight: 800;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  border: 1px solid rgba(253, 246, 236, 0.7);
+  box-shadow: 0 6px 16px rgba(43, 13, 22, 0.4);
+  pointer-events: none;
+}
 
 .portfolio-info-full {
   padding: 18px 20px 20px;

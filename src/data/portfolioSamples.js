@@ -4,6 +4,7 @@
 const portfolioSamples = [
   {
     name: "Royal Maroon Cinematic",
+    plan: "Royal",
     couple: "Aarav & Meera",
     category: "Wedding",
     tag: "Most loved",
@@ -14,6 +15,7 @@ const portfolioSamples = [
   },
   {
     name: "Royal Plum Cinematic",
+    plan: "Signature",
     couple: "Aliya & Ranbir",
     category: "Wedding",
     tag: "Cinematic",
@@ -24,6 +26,7 @@ const portfolioSamples = [
   },
   {
     name: "Classic Royal",
+    plan: "Signature",
     couple: "Ranbir & Aliya",
     category: "Wedding",
     tag: "Classic",
@@ -34,6 +37,7 @@ const portfolioSamples = [
   },
   {
     name: "Cream & Brown Classic",
+    plan: "Essential",
     couple: "Web Card sample",
     category: "Wedding",
     tag: "Classic",
@@ -44,6 +48,7 @@ const portfolioSamples = [
   },
   {
     name: "Traditional Charm",
+    plan: "Essential",
     couple: "Meenaz & Nabeela",
     category: "Wedding",
     tag: "Traditional",

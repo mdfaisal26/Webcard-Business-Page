@@ -20,6 +20,7 @@
             <span class="plan-amount">₹{{ plan.price }}</span>
           </p>
           <p v-if="plan.note" class="plan-note">{{ plan.note }}</p>
+          <p class="plan-designs"><span>Designs included:</span> {{ plan.designs }}</p>
           <ul class="plan-features">
             <li v-for="feature in plan.features" :key="feature">
               <i class="fa-solid fa-check" aria-hidden="true"></i>
@@ -78,6 +79,7 @@ export default {
           name: "Essential",
           price: "1,499",
           forWhom: "A beautiful invitation, ready to share",
+          designs: "Traditional Charm · Cream & Brown Classic",
           whatsapp: planLink("Essential", "1,499"),
           features: [
             "Choose from our live designs",
@@ -96,6 +98,7 @@ export default {
           note: "Launch price",
           featured: true,
           forWhom: "The full Web Card experience guests remember",
+          designs: "Royal Plum Cinematic · Classic Royal",
           whatsapp: planLink("Signature", "2,999"),
           features: [
             "Everything in Essential",
@@ -112,6 +115,7 @@ export default {
           name: "Royal",
           price: "5,999",
           forWhom: "A cinematic design made only for you",
+          designs: "Royal Maroon Cinematic or fully custom",
           whatsapp: planLink("Royal", "5,999"),
           features: [
             "Everything in Signature",
@@ -238,6 +242,8 @@ export default {
   margin: 2px 0 0;
 }
 
+.plan-designs { font-size: 13.5px; line-height: 1.5; color: rgba(253,246,236,0.92); margin: 10px 0 4px; }
+.plan-designs span { color: #f0d48a; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 11.5px; }
 .plan-features {
   list-style: none;
   padding: 0;
