@@ -38,9 +38,18 @@
         </article>
       </div>
 
+      <div class="domain-addon">
+        <p class="domain-addon-label">Premium add-on</p>
+        <h3 class="domain-addon-title">Your names, your .com</h3>
+        <p class="domain-addon-copy">
+          Want your own website address? Add a custom domain like
+          <strong class="domain-example">aaravwedsmeera.com</strong><br />
+          Guests type your names and land straight on your invitation.
+        </p>
+        <p class="domain-addon-price">₹1,299</p>
+        <p class="domain-addon-note">first year · subject to availability</p>
+      </div>
       <p class="pricing-addons">
-        <strong>Your names, your .com — ₹1,299</strong> (first year · subject to availability)<br />
-        Want your own website address? Add a custom domain like aaravwedsmeera.com — guests type your names and land straight on your invitation.<br />
         More add-ons: urgent 24-hour delivery ₹799 · extra function ₹299 · matching video invite ₹999<br />
         Need your invitation live longer? Extend anytime for a small fee.
       </p>
@@ -294,18 +303,78 @@ export default {
   transform: scale(0.98);
 }
 
-.pricing-addons {
+.domain-addon {
+  max-width: 640px;
+  margin: 44px auto 0;
   text-align: center;
-  margin: 40px auto 0;
+  background: rgba(255, 251, 243, 0.06);
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  border-radius: 20px;
+  padding: 28px 24px 24px;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.35);
+}
+
+.domain-addon-label {
+  margin: 0 0 10px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #f0d48a;
+}
+
+.domain-addon-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 27px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.domain-addon-copy {
+  margin: 0 auto 18px;
+  max-width: 480px;
   font-size: 15px;
+  line-height: 1.65;
   color: rgba(253, 246, 236, 0.85);
 }
 
-.pricing-addons strong { color: #f0d48a; font-size: 16px; }
+.domain-example {
+  color: #f0d48a;
+  font-weight: 700;
+  font-size: 16.5px;
+  white-space: nowrap;
+}
+
+.domain-addon-price {
+  display: inline-block;
+  margin: 0;
+  background: #d4af37;
+  color: #3a0f1d;
+  font-size: 17px;
+  font-weight: 700;
+  padding: 6px 20px;
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+}
+
+.domain-addon-note {
+  margin: 9px 0 0;
+  font-size: 12.5px;
+  color: rgba(253, 246, 236, 0.62);
+  white-space: nowrap;
+}
+
+.pricing-addons {
+  text-align: center;
+  margin: 26px auto 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: rgba(253, 246, 236, 0.85);
+}
 
 .pricing-payment {
   text-align: center;
-  margin: 12px auto 0;
+  margin: 22px auto 0;
   font-size: 15px;
   color: #f0d48a;
   font-weight: 500;
