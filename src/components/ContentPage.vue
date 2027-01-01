@@ -9,9 +9,10 @@
       </h1>
       <p class="hero-subtitle">
         A tap-to-open digital wedding invitation with your photo, soft music,
-        English / ಕನ್ನಡ / हिंदी, countdown, venue maps and RSVP straight to your WhatsApp —
-        designed remotely for couples anywhere in India.
+        maps and RSVP on WhatsApp — in English, ಕನ್ನಡ and हिंदी, made for
+        couples across India.
       </p>
+      <p class="hero-usp">Your names, your website — one QR scan from your printed card.</p>
       <div class="hero-cta">
         <a
           href="https://aarav-and-meera.netlify.app/"
@@ -873,6 +874,32 @@ export default {
 @media (max-width: 768px) {
   .hero-overlay { background: linear-gradient(180deg, rgba(29,10,28,0.78) 0%, rgba(43,13,22,0.72) 45%, rgba(29,10,28,0.94) 100%); }
   .hero .hero-title { font-size: clamp(38px, 11vw, 48px); white-space: normal; margin-bottom: 18px; }
-  .hero .hero-subtitle { font-size: 16.5px; margin-bottom: 30px; }
+  .hero .hero-subtitle { font-size: 16.5px; margin-bottom: 14px; }
+}
+/* Hero USP line + tidy badges */
+.hero .hero-subtitle { margin-bottom: 14px; }
+.hero-usp {
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-size: clamp(16px, 2.2vw, 19px);
+  color: #f0d48a;
+  margin: 0 auto 30px;
+  max-width: 560px;
+  line-height: 1.5;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
+}
+.hero-badges li { display: inline-flex; align-items: center; }
+@media (max-width: 768px) {
+  .hero .hero-content { padding-bottom: 108px; }
+  .hero .hero-badges {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 14px;
+    width: 100%;
+    max-width: 360px;
+    font-size: 13.5px;
+    text-align: center;
+  }
+  .hero .hero-badges li { justify-content: center; line-height: 1.35; }
 }
 </style>
