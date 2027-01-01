@@ -20,7 +20,7 @@
       </div>
 
       <div class="portfolio-grid-full">
-        <article class="portfolio-card-full" v-for="(sample, index) in filteredSamples" :key="index">
+        <article class="portfolio-card-full" :class="{ revealed: revealedSample === sample.name }" :aria-expanded="revealedSample === sample.name ? 'true' : 'false'" @click="toggleReveal(sample.name)" v-for="(sample, index) in filteredSamples" :key="index">
           <div class="portfolio-image-full">
             <img :src="sample.thumbnail" :style="{ objectPosition: sample.focal || 'center' }" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" decoding="async" width="640" height="736" />
             <div class="portfolio-overlay-full">
@@ -29,7 +29,8 @@
                 <p>{{ sample.couple }}</p>
               </div>
             </div>
-            <a class="btn-view-live" :href="sample.link" target="_blank" rel="noopener noreferrer" :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
+            <span class="tap-hint-full" aria-hidden="true">Tap to view</span>
+            <a class="btn-view-live" :href="sample.link" target="_blank" rel="noopener noreferrer" @click.stop :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
               <i class="fa-solid fa-eye" aria-hidden="true"></i> View Live Demo
             </a>
           </div>
@@ -68,6 +69,7 @@ export default {
       selectedCategory: "All",
       categories: ["All", ...new Set(portfolioSamples.map(s => s.category))],
       portfolioSamples,
+      revealedSample: null,
     };
   },
   computed: {
@@ -80,6 +82,9 @@ export default {
     }
   },
   methods: {
+    toggleReveal(name) {
+      this.revealedSample = this.revealedSample === name ? null : name;
+    },
     scrollToContact() {
       setTimeout(() => {
         const footer = document.getElementById("footerContainer");
@@ -243,7 +248,8 @@ export default {
 }
 
 .portfolio-card-full:hover .portfolio-overlay-full,
-.portfolio-card-full:focus-within .portfolio-overlay-full {
+.portfolio-card-full:focus-within .portfolio-overlay-full,
+.portfolio-card-full.revealed .portfolio-overlay-full {
   opacity: 1;
 }
 
@@ -255,7 +261,8 @@ export default {
   transition: transform 0.4s ease;
 }
 
-.portfolio-card-full:hover .overlay-content-full {
+.portfolio-card-full:hover .overlay-content-full,
+.portfolio-card-full.revealed .overlay-content-full {
   transform: translateY(0);
 }
 
@@ -276,7 +283,6 @@ export default {
   position: absolute;
   left: 50%;
   bottom: 16px;
-  transform: translateX(-50%);
   z-index: 2;
   display: inline-flex;
   align-items: center;
@@ -293,8 +299,43 @@ export default {
   font-weight: 700;
   font-size: 14px;
   white-space: nowrap;
-  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateX(-50%) translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
+
+.portfolio-card-full { cursor: pointer; }
+
+.portfolio-card-full.revealed .btn-view-live,
+.portfolio-card-full:hover .btn-view-live,
+.portfolio-card-full:focus-within .btn-view-live {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+.tap-hint-full {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(43, 13, 22, 0.62);
+  color: #fdf6ec;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.portfolio-card-full.revealed .tap-hint-full,
+.portfolio-card-full:hover .tap-hint-full,
+.portfolio-card-full:focus-within .tap-hint-full { opacity: 0; }
 
 .btn-view-live:hover {
   background: #f0d48a;

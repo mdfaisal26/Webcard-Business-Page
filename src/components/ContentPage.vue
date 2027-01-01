@@ -48,7 +48,7 @@
       <p class="section-subtitle">Five real designs — open a live demo and see exactly what your guests would see</p>
 
       <div :class="['portfolio-grid', { 'showAllSamples': showAllSamples }]">
-        <article class="portfolio-card" v-for="(sample, index) in displayedSamples" :key="index">
+        <article class="portfolio-card" :class="{ revealed: revealedSample === sample.name }" :aria-expanded="revealedSample === sample.name ? 'true' : 'false'" @click="toggleReveal(sample.name)" v-for="(sample, index) in displayedSamples" :key="index">
           <div class="portfolio-image">
             <img :src="sample.thumbnail" :style="{ objectPosition: sample.focal || 'center' }" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" decoding="async" width="640" height="736" />
             <div class="portfolio-overlay">
@@ -57,7 +57,8 @@
                 <p>{{ sample.couple }}</p>
               </div>
             </div>
-            <a class="btn-view-sample" :href="sample.link" target="_blank" rel="noopener noreferrer" :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
+            <span class="tap-hint" aria-hidden="true">Tap to view</span>
+            <a class="btn-view-sample" :href="sample.link" target="_blank" rel="noopener noreferrer" @click.stop :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
               <i class="fa-solid fa-external-link-alt" aria-hidden="true"></i> View Live Demo
             </a>
           </div>
@@ -115,6 +116,7 @@ export default {
   data() {
     return {
       portfolioSamples,
+      revealedSample: null,
     };
   },
   computed: {
@@ -123,6 +125,9 @@ export default {
     }
   },
   methods: {
+    toggleReveal(name) {
+      this.revealedSample = this.revealedSample === name ? null : name;
+    },
     scrollToContact() {
       const footer = document.getElementById("footerContainer");
       if (footer) {
@@ -416,7 +421,8 @@ export default {
 }
 
 .portfolio-card:hover .portfolio-overlay,
-.portfolio-card:focus-within .portfolio-overlay {
+.portfolio-card:focus-within .portfolio-overlay,
+.portfolio-card.revealed .portfolio-overlay {
   opacity: 1;
 }
 
@@ -443,7 +449,6 @@ export default {
   position: absolute;
   left: 50%;
   bottom: 16px;
-  transform: translateX(-50%);
   z-index: 2;
   display: inline-flex;
   align-items: center;
@@ -460,8 +465,43 @@ export default {
   font-weight: 700;
   font-size: 14px;
   white-space: nowrap;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateX(-50%) translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease, background-color 0.2s ease;
 }
+
+.portfolio-card { cursor: pointer; }
+
+.portfolio-card.revealed .btn-view-sample,
+.portfolio-card:hover .btn-view-sample,
+.portfolio-card:focus-within .btn-view-sample {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+.tap-hint {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(43, 13, 22, 0.62);
+  color: #fdf6ec;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.portfolio-card.revealed .tap-hint,
+.portfolio-card:hover .tap-hint,
+.portfolio-card:focus-within .tap-hint { opacity: 0; }
 
 .btn-view-sample:hover {
   background: #f0d48a;
