@@ -30,7 +30,7 @@
                 <p class="member-role">Co-founder & Creative Director</p>
                 <div class="member-links">
                   <a href="tel:+917411242726" aria-label="Call Faisal"><i class="fa-solid fa-phone"></i></a>
-                  <a href="https://wa.me/917411242726" target="_blank" aria-label="WhatsApp Faisal"><i class="fa-brands fa-whatsapp"></i></a>
+                  <a href="https://wa.me/917411242726" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Faisal"><i class="fa-brands fa-whatsapp"></i></a>
                 </div>
               </div>
             </div>
@@ -44,7 +44,7 @@
                 <p class="member-role">Co-founder & Lead Developer</p>
                 <div class="member-links">
                   <a href="tel:+917795077266" aria-label="Call Hassan"><i class="fa-solid fa-phone"></i></a>
-                  <a href="https://wa.me/917795077266" target="_blank" aria-label="WhatsApp Hassan"><i class="fa-brands fa-whatsapp"></i></a>
+                  <a href="https://wa.me/917795077266" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Hassan"><i class="fa-brands fa-whatsapp"></i></a>
                 </div>
               </div>
             </div>

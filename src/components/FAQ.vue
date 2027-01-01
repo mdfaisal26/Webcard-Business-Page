@@ -26,7 +26,7 @@
         <div class="faq-cta">
           <h2>Still have questions?</h2>
           <p>We're here to help! Reach out to us anytime.</p>
-          <a href="https://wa.me/917411242726?text=Hi!%20I%20have%20a%20question%20about%20Web%20Card" target="_blank" class="btn-contact">
+          <a href="https://wa.me/917411242726?text=Hi!%20I%20have%20a%20question%20about%20Web%20Card" target="_blank" rel="noopener noreferrer" class="btn-contact">
             <i class="fa-brands fa-whatsapp"></i> Chat with Us
           </a>
         </div>
@@ -114,7 +114,7 @@ export default {
   left: 0;
   right: 0;
   bottom: 0;
-  background: url("../assets/Wed-bg.jpg");
+  background: url("../assets/Wed-bg.webp");
   background-size: cover;
   background-position: center;
   opacity: 0.1;
