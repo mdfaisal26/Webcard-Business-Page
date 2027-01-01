@@ -20,7 +20,7 @@
           rel="noopener noreferrer"
           class="btn-primary-large"
         >
-          <i class="fa-solid fa-play" aria-hidden="true"></i> View live demo
+          <i class="fa-solid fa-play" aria-hidden="true"></i><span class="cta-label-full">View live demo</span><span class="cta-label-short">Live demo</span>
         </a>
         <a
           href="https://wa.me/917411242726?text=Hi!%20I%27m%20interested%20in%20a%20digital%20wedding%20invitation.%20Please%20share%20the%20designs%20and%20prices."
@@ -28,7 +28,7 @@
           rel="noopener noreferrer"
           class="btn-secondary-large"
         >
-          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span class="cta-label-full">Chat on WhatsApp</span><span class="cta-label-short">WhatsApp</span>
         </a>
       </div>
       <ul class="hero-badges">
@@ -901,5 +901,29 @@ export default {
     text-align: center;
   }
   .hero .hero-badges li { justify-content: center; line-height: 1.35; }
+}
+
+/* Single-row hero CTAs (all widths); short labels on mobile */
+.cta-label-short { display: none; }
+.hero .hero-cta { flex-direction: row; flex-wrap: nowrap; }
+@media (max-width: 768px) {
+  .cta-label-full { display: none; }
+  .cta-label-short { display: inline; }
+  .hero .hero-cta {
+    gap: 10px;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto 26px;
+  }
+  .hero .hero-cta .btn-primary-large,
+  .hero .hero-cta .btn-secondary-large {
+    flex: 1 1 0;
+    width: auto;
+    max-width: none;
+    min-height: 52px;
+    padding: 14px 10px;
+    font-size: 15px;
+    white-space: nowrap;
+  }
 }
 </style>

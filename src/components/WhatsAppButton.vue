@@ -1,5 +1,5 @@
 <template>
-  <div class="whatsapp-container">
+  <div class="whatsapp-container" :class="{ 'is-hidden': !visible }">
     <a
       href="https://wa.me/917411242726?text=Hi!%20I'm%20interested%20in%20creating%20a%20digital%20invitation%20for%20my%20special%20event.%20Can%20you%20help%20me?"
       class="whatsapp-button" aria-label="Chat with Web Card on WhatsApp"
@@ -14,7 +14,50 @@
 
 <script>
 export default {
-  name: "WhatsAppButton"
+  name: "WhatsAppButton",
+  data() {
+    return {
+      // Start hidden; mounted() shows it immediately on pages without a
+      // hero, and keeps it hidden while the home hero (which already has a
+      // big WhatsApp CTA) is on screen so it never covers the hero badges.
+      visible: false,
+      heroObserver: null
+    };
+  },
+  mounted() {
+    this.setupHeroObserver();
+  },
+  beforeUnmount() {
+    this.teardownHeroObserver();
+  },
+  watch: {
+    $route() {
+      this.$nextTick(this.setupHeroObserver);
+    }
+  },
+  methods: {
+    setupHeroObserver() {
+      this.teardownHeroObserver();
+      const hero = document.querySelector(".hero");
+      if (!hero || !("IntersectionObserver" in window)) {
+        this.visible = true;
+        return;
+      }
+      this.heroObserver = new IntersectionObserver(
+        (entries) => {
+          this.visible = !entries[0].isIntersecting;
+        },
+        { threshold: 0 }
+      );
+      this.heroObserver.observe(hero);
+    },
+    teardownHeroObserver() {
+      if (this.heroObserver) {
+        this.heroObserver.disconnect();
+        this.heroObserver = null;
+      }
+    }
+  }
 };
 </script>
 
@@ -24,6 +67,17 @@ export default {
   bottom: calc(18px + env(safe-area-inset-bottom));
   left: 18px;
   z-index: 1000;
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  visibility: visible;
+  transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s ease;
+}
+
+.whatsapp-container.is-hidden {
+  opacity: 0;
+  transform: translateY(14px) scale(0.9);
+  visibility: hidden;
+  pointer-events: none;
 }
 
 .whatsapp-button {
