@@ -38,13 +38,13 @@ const portfolioSamples = [
   {
     name: "Cream & Brown Classic",
     plan: "Essential",
-    couple: "Web Card sample",
+    couple: "Ishita & Aditya",
     category: "Wedding",
     tag: "Classic",
-    blurb: "A clean, photo-led card design for a traditional celebration",
-    thumbnail: require("../assets/CarousalPics/3.jpg"),
+    blurb: "Ivory and antique-gold elegance with music, three languages and QR",
+    thumbnail: "https://ishita-weds-aditya.netlify.app/images/cream/hero.jpg",
     focal: "center 25%",
-    link: "https://webcard-2.netlify.app/"
+    link: "https://ishita-weds-aditya.netlify.app/"
   },
   {
     name: "Traditional Charm",
