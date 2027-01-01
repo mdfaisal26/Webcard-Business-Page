@@ -44,7 +44,7 @@
         <h3 class="domain-addon-title">Your names, your .com</h3>
         <p class="domain-addon-copy">
           Want your own website address? Add a custom domain like
-          <strong class="domain-example">aaravwedsmeera.com</strong><br />
+          <strong class="domain-example">vihaanwedsnaina.com</strong><br />
           Guests type your names and land straight on your invitation.
         </p>
         <p class="domain-addon-price">₹1,299</p>

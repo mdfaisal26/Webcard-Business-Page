@@ -56,7 +56,7 @@ export default {
         },
         {
           question: "Can we get our own .com website address?",
-          answer: "Yes — add a custom domain like aaravwedsmeera.com for ₹1,299 for the first year, so guests type your names and land straight on your invitation. It is subject to availability: if your exact names are taken, we will suggest close alternatives before you pay for it. After the first year you can renew at the then-current price, or simply continue on your name-first link."
+          answer: "Yes — add a custom domain like vihaanwedsnaina.com for ₹1,299 for the first year, so guests type your names and land straight on your invitation. It is subject to availability: if your exact names are taken, we will suggest close alternatives before you pay for it. After the first year you can renew at the then-current price, or simply continue on your name-first link."
         },
         {
           question: "How does the QR code on our printed card work?",
