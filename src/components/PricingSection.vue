@@ -137,7 +137,7 @@ export default {
   background: linear-gradient(180deg, #2b0d16 0%, #431426 55%, #2b0d16 100%);
   color: #fdf6ec;
   padding: 56px 0 48px;
-  scroll-margin-top: 138px;
+  scroll-margin-top: 6px;
 }
 
 .pricing-section .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
@@ -242,8 +242,8 @@ export default {
   margin: 2px 0 0;
 }
 
-.plan-designs { font-size: 13.5px; line-height: 1.5; color: rgba(253,246,236,0.92); margin: 10px 0 4px; }
-.plan-designs span { color: #f0d48a; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 11.5px; }
+.plan-designs { font-size: 13.5px; line-height: 1.5; color: rgba(58,15,29,0.88); margin: 10px 0 4px; }
+.plan-designs span { color: #9a7414; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 11.5px; }
 .plan-features {
   list-style: none;
   padding: 0;
@@ -411,5 +411,5 @@ export default {
     transition: none;
   }
 }
-@media (max-width: 768px) { .pricing-section { scroll-margin-top: 124px; } }
+@media (max-width: 768px) { .pricing-section { scroll-margin-top: 6px; } }
 </style>

@@ -36,7 +36,7 @@
         </div>
       </div>
 
-      <a class="phone-wrap" href="https://aarav-and-meera.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the Royal Maroon Cinematic live demo in a new tab">
+      <div class="phone-wrap" aria-hidden="false">
         <div class="phone-glow"></div>
         <figure class="phone">
           <div class="phone-screen">
@@ -60,7 +60,7 @@
             <span class="phone-caption-sub">Music · ಕನ್ನಡ · हिंदी · English · RSVP</span>
           </figcaption>
         </figure>
-      </a>
+      </div>
     </div>
   </section>
 </template>
@@ -72,19 +72,14 @@ export default {
     return {
       features: [
         {
-          icon: "fa-solid fa-qrcode",
-          title: "QR for printed cards",
-          text: "Print the QR on your traditional card — one scan opens your full wedding, not just the location"
-        },
-        {
-          icon: "fa-solid fa-globe",
-          title: "Your names, your .com",
-          text: "Guests type your names and land straight on your invitation (premium add-on)"
-        },
-        {
           icon: "fa-solid fa-hand-pointer",
-          title: "Tap-to-open cinematic cover",
-          text: "Your best photo fills the screen with your names in gold, and soft wedding music begins"
+          title: "Tap-to-open cover",
+          text: "Your best photo fills the screen, with your names in gold"
+        },
+        {
+          icon: "fa-solid fa-music",
+          title: "Soft wedding music",
+          text: "A gentle piano track starts as the invitation opens"
         },
         {
           icon: "fa-solid fa-language",
@@ -107,6 +102,11 @@ export default {
           text: "Pre-wedding photos and your journey, beautifully laid out"
         },
         {
+          icon: "fa-solid fa-qrcode",
+          title: "QR for printed cards",
+          text: "Print the QR on your traditional card, guests scan and open"
+        },
+        {
           icon: "fa-solid fa-envelope-open-text",
           title: "RSVP to your WhatsApp",
           text: "Replies land directly in your WhatsApp, no app to check"
@@ -119,17 +119,17 @@ export default {
 
 <style scoped>
 .showcase {
+  scroll-margin-top: 6px;
   background: radial-gradient(ellipse 60% 50% at 78% 45%, rgba(156, 58, 74, 0.35), transparent 70%), linear-gradient(165deg, #3a0f1d 0%, #2b0d16 55%, #1d0a1c 100%);
   color: #fdf6ec;
-  padding: 56px 0;
+  padding: 88px 0;
   overflow: clip;
-  scroll-margin-top: 138px;
 }
 
 .showcase-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: 44px;
+  gap: 56px;
   align-items: center;
   max-width: 1140px;
   margin: 0 auto;
@@ -149,17 +149,17 @@ export default {
   font-size: 17.5px;
   line-height: 1.65;
   color: rgba(253, 246, 236, 0.85);
-  margin: 0 0 20px;
+  margin: 0 0 36px;
   max-width: 520px;
 }
 
 .feature-list {
   list-style: none;
   padding: 0;
-  margin: 0 0 24px;
+  margin: 0 0 40px;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px 22px;
+  gap: 22px 28px;
 }
 
 .feature-list li {
@@ -244,7 +244,6 @@ export default {
 }
 
 .phone-wrap {
-  text-decoration: none;
   position: relative;
   display: grid;
   place-items: center;
@@ -379,12 +378,12 @@ export default {
 
 @media (max-width: 900px) {
   .showcase {
-    padding: 40px 0 42px;
+    padding: 64px 0 72px;
   }
 
   .showcase-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 24px;
+    gap: 44px;
   }
 
   .phone-wrap {
@@ -393,7 +392,7 @@ export default {
 
   .phone {
   position: relative;
-  width: min(262px, 74vw);
+  width: min(310px, 82vw);
   margin: 0;
   background: linear-gradient(160deg, #2b0d16, #12060f);
   border: 1px solid rgba(212, 175, 55, 0.65);
@@ -407,7 +406,7 @@ export default {
 @media (max-width: 560px) {
   .feature-list {
     grid-template-columns: minmax(0, 1fr);
-    gap: 12px;
+    gap: 18px;
   }
 
   .showcase-ctas a {
@@ -422,5 +421,4 @@ export default {
     transition: none;
   }
 }
-@media (max-width: 768px) { .showcase, .pricing-section { scroll-margin-top: 124px; } }
 </style>
