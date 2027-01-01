@@ -44,42 +44,46 @@ export default {
       faqItems: [
         {
           question: "How much does a Web Card invitation cost?",
-          answer: "Essential is ₹1,499, Signature is ₹2,999 (launch price, regularly ₹4,999) and Royal is ₹5,999. One payment, no per-guest charges. Add-ons if you need them: your own .com domain with your names (like aaravwedsmeera.com) ₹1,299 for the first year, subject to availability, urgent 24-hour delivery ₹799, an extra function ₹299, and a matching video invite ₹999."
+          answer: "Essential is ₹1,499, Signature is ₹2,999 (launch price, regularly ₹4,999) and Royal is ₹5,999. One payment, no per-guest charges. Add-ons if you need them: your own .com domain ₹1,299, urgent 24-hour delivery ₹799, an extra function ₹299, and a matching video invite ₹999."
         },
         {
           question: "When and how do I pay?",
-          answer: "A small booking token of ₹499 starts your design, and it is adjusted in your final price. You then see your full design as a watermarked, time-limited preview (RSVP, sharing and QR stay off in the preview). Once you approve it and pay the balance by UPI, we unlock your final clean live link, the QR code for your printed card, and RSVP. So you see your preview before full payment — and we only craft designs for serious bookings."
+          answer: "A booking token of ₹499 starts your design, and it is adjusted in your final price. You then see your full design as a watermarked, time-limited preview (RSVP, sharing and QR stay off in the preview). Once you approve it and pay the balance by UPI, we unlock your clean live link, the QR code for your printed card, and RSVP — so you see your preview before full payment."
         },
         {
-          question: "What do you need from me to start?",
-          answer: "Just message us on WhatsApp with your names, event dates and venues, and 8–15 favourite photos. We will guide you step by step — most couples finish sharing details in one chat."
+          question: "Can we get our own .com website address?",
+          answer: "Yes — add a custom domain like aaravwedsmeera.com for ₹1,299 for the first year, so guests type your names and land straight on your invitation. It is subject to availability: if your exact names are taken, we will suggest close alternatives before you pay for it. After the first year you can renew at the then-current price, or simply continue on your name-first link."
         },
         {
-          question: "How long does it take?",
-          answer: "24–48 hours from when we receive your details and photos. Need it faster? Urgent 24-hour delivery is available as an add-on, and the Royal plan includes priority delivery."
+          question: "How does the QR code on our printed card work?",
+          answer: "We give you a QR code to print on your traditional paper card — your family still visits and hands over the card as always. One scan opens your full wedding: the couple, your story, every function, venue maps and RSVP, not just the location. Tradition stays, digital comes with it."
         },
         {
-          question: "Can I make changes after seeing the preview?",
-          answer: "Yes — two free revision rounds are included in every plan, so names, dates, photos and colours can be corrected before anything goes to your guests."
+          question: "What do you need from us, and how long does it take?",
+          answer: "Just message us on WhatsApp with your names, event dates and venues, a family contact number, and your favourite photos. Your invitation is typically ready in 24–48 hours from when we receive your details; urgent 24-hour delivery is available as an add-on."
         },
         {
-          question: "Which languages can my invitation be in?",
-          answer: "Signature and Royal invitations switch between English, ಕನ್ನಡ and हिंदी with one tap — every word changes, so elders can read it comfortably in their language."
+          question: "Can we make changes after seeing the preview?",
+          answer: "Yes — two free revision rounds are included in every plan, so names, dates, venues, photos and colours can be corrected before anything goes to your guests. Please check spellings and timings carefully in the preview, as a full redesign after approval may be charged."
         },
         {
-          question: "How do guests RSVP?",
-          answer: "Guests tap the RSVP button, fill in their name and who is coming, and the reply lands directly in your WhatsApp. No app, no dashboard to check."
+          question: "Which languages can our invitation be in?",
+          answer: "Signature and Royal invitations switch between English, ಕನ್ನಡ and हिंदी with one tap — every word changes, so elders can read it comfortably in their own language."
         },
         {
-          question: "How do I share it with guests?",
-          answer: "You get one clean link to forward on WhatsApp, plus a QR code you can print on your traditional card. Guests scan or tap — nothing to install."
+          question: "We don't want to show our photos. Is that okay?",
+          answer: "Completely okay. Photos are optional — we can design elegant no-face invitations with illustrated bride-and-groom artwork and your names as the hero, which many families prefer. Tell us on WhatsApp and we will share suitable styles."
         },
         {
-          question: "How long does my invitation stay live?",
+          question: "How do guests open it and RSVP? Do they need an app?",
+          answer: "No app and nothing to install — your invitation opens in the browser on any smartphone, from the link you forward on WhatsApp or the QR on your printed card. Guests tap RSVP, fill in their name and who is coming, and the reply lands directly in your family's WhatsApp."
+        },
+        {
+          question: "How long does our invitation stay live?",
           answer: "Essential stays live till 2 months after your event, Signature for 6 months, and Royal for a full year — so family can revisit your photos and story long after the day. Need it live longer? You can extend anytime for a small fee, just message us on WhatsApp."
         },
         {
-          question: "I am not in your city. Can you still make my invitation?",
+          question: "We are not in your city. Can you still make our invitation?",
           answer: "Yes — we work fully remotely with couples across India. Everything happens on WhatsApp: you share your details and photos, we send your design preview, and your invitation link and QR code are delivered online. Your location does not matter."
         },
         {
