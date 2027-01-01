@@ -7,6 +7,7 @@ const portfolioSamples = [
     category: "Wedding",
     blurb: "Tap-to-open cover, music, three languages and WhatsApp RSVP",
     thumbnail: "https://aliya-weds-ranbir.netlify.app/og-image.jpg",
+    focal: "center 30%",
     link: "https://aliya-weds-ranbir.netlify.app/"
   },
   {
@@ -15,6 +16,7 @@ const portfolioSamples = [
     category: "Wedding",
     blurb: "Maroon and gold cinematic cover with scratch reveal and countdown",
     thumbnail: "https://aarav-and-meera.netlify.app/og-image.jpg",
+    focal: "center 30%",
     link: "https://aarav-and-meera.netlify.app/"
   },
   {
@@ -23,6 +25,7 @@ const portfolioSamples = [
     category: "Wedding",
     blurb: "Our original full-feature invitation, coded line by line",
     thumbnail: require("../assets/CarousalPics/2.jpg"),
+    focal: "center 12%",
     link: "https://ranbir-weds-aliya.netlify.app/"
   },
   {
@@ -31,6 +34,7 @@ const portfolioSamples = [
     category: "Wedding",
     blurb: "A clean, photo-led card design for a traditional celebration",
     thumbnail: require("../assets/CarousalPics/3.jpg"),
+    focal: "center 25%",
     link: "https://webcard-2.netlify.app/"
   },
   {
@@ -39,6 +43,7 @@ const portfolioSamples = [
     category: "Wedding",
     blurb: "A warm traditional design with events, gallery and maps",
     thumbnail: require("../assets/CarousalPics/4.jpg"),
+    focal: "center 20%",
     link: "https://meenaz-weds-nabeela.netlify.app/"
   }
 ];

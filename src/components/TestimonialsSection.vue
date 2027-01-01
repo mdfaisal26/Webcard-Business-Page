@@ -66,25 +66,25 @@ export default {
           name: "Sneha & Karthik",
           location: "Bangalore",
           event: "Engagement",
-          text: "The team understood our vision perfectly. They created a beautiful invitation that perfectly blended traditional Indian elements with modern design. Our families were impressed!"
+          text: "Traditional Indian elements with a modern design — our families were impressed!"
         },
         {
           name: "Priya & Rohan",
           location: "Mysore",
           event: "Wedding",
-          text: "We wanted something unique for our big day, and Web Card delivered beyond our expectations! The QR code feature made it so easy for our guests to RSVP. Absolutely loved the design and quick turnaround!"
+          text: "Beyond our expectations! The QR code made RSVP so easy for our guests."
         },
         {
           name: "Ananya & Vikram",
           location: "Mumbai",
           event: "Wedding",
-          text: "Going digital was the best decision! Not only did we save money, but we also got a stunning invitation that our guests could keep forever. The eco-friendly aspect was a bonus. Highly recommend!"
+          text: "Going digital saved money and gave us an invitation guests could keep forever."
         },
         {
           name: "Meera & Arjun",
           location: "Hyderabad",
           event: "Wedding",
-          text: "From the initial consultation to the final product, everything was seamless. The customization options were endless, and we got exactly what we wanted. Thank you for making our special day even more special!"
+          text: "Everything was seamless — we got exactly what we wanted for our special day."
         }
       ]
     };
@@ -322,32 +322,60 @@ export default {
 
 @media only screen and (max-width: 768px) {
   .testimonials-section {
-    padding: 60px 0;
+    padding: 52px 0 112px;
   }
 
   .section-title {
-    font-size: 32px;
+    font-size: 29px;
   }
 
   .section-subtitle {
-    font-size: 15px;
-    margin-bottom: 40px;
+    font-size: 14.5px;
+    margin-bottom: 26px;
   }
 
   .testimonials-grid {
-    grid-template-columns: 1fr;
-    gap: 12px;
-    margin-bottom: 28px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 24px;
   }
 
   .testimonial-card {
-    padding: 16px;
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  .quote-icon {
+    display: none;
+  }
+
+  .stars {
+    margin-bottom: 6px;
+  }
+
+  .stars i {
+    font-size: 10px;
+    margin-right: 2px;
+  }
+
+  .testimonial-text {
+    font-size: 12.5px;
+    line-height: 1.45;
+    margin-bottom: 8px;
+  }
+
+  .author-info h4 {
+    font-size: 13px;
+  }
+
+  .author-info p {
+    font-size: 11.5px;
   }
 
   .stats-section {
     grid-template-columns: repeat(2, 1fr);
-    gap: 22px 0;
-    padding: 26px 10px;
+    gap: 20px 0;
+    padding: 22px 8px;
   }
 
   .stat-icon {

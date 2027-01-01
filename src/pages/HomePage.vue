@@ -81,6 +81,7 @@ html {
 }
 
 body {
+  background: #1d0a1c;
   font-family: "Montserrat", sans-serif;
   color: var(--text-dark);
   line-height: 1.6;

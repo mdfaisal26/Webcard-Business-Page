@@ -118,9 +118,7 @@ export default {
 
 <style scoped>
 .showcase {
-  background:
-    radial-gradient(ellipse 60% 50% at 85% 40%, rgba(139, 71, 137, 0.35), transparent 70%),
-    linear-gradient(180deg, #1d0a1c 0%, #2a1028 100%);
+  background: linear-gradient(165deg, #2a1028 0%, #1d0a1c 55%, #24102a 100%);
   color: #fdf6ec;
   padding: 88px 0;
   overflow: clip;
@@ -274,34 +272,37 @@ export default {
   position: relative;
   border-radius: 30px;
   overflow: hidden;
-  aspect-ratio: 9 / 18.5;
-  background: #2a1028;
+  aspect-ratio: 9 / 16;
+  background: linear-gradient(180deg, #3d1738 0%, #2a1028 70%, #1d0a1c 100%);
 }
 
 .phone-screen img {
+  position: absolute;
+  top: 16px;
+  left: 0;
   display: block;
   width: 100%;
-  height: 100%;
+  height: 74%;
   object-fit: cover;
-  object-position: center 16%;
+  object-position: center 8%;
 }
 
 .phone-notch {
   position: absolute;
-  top: 10px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 84px;
-  height: 22px;
-  border-radius: 999px;
-  background: rgba(10, 4, 10, 0.88);
+  top: 12px;
+  left: 16px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: rgba(10, 4, 10, 0.9);
+  box-shadow: inset 0 0 2px rgba(255, 255, 255, 0.5);
 }
 
 .phone-screen-shade {
   position: absolute;
   inset: auto 0 0 0;
-  height: 52%;
-  background: linear-gradient(180deg, transparent, rgba(24, 6, 22, 0.88) 78%);
+  height: 42%;
+  background: linear-gradient(180deg, transparent, rgba(29, 10, 28, 0.78) 55%, #1d0a1c 88%);
 }
 
 .phone-screen-text {
@@ -313,7 +314,7 @@ export default {
   flex-direction: column;
   align-items: center;
   gap: 6px;
-  padding: 0 18px 26px;
+  padding: 0 18px 22px;
   text-align: center;
 }
 

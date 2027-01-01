@@ -50,7 +50,7 @@
       <div :class="['portfolio-grid', { 'showAllSamples': showAllSamples }]">
         <div class="portfolio-card" v-for="(sample, index) in displayedSamples" :key="index">
           <div class="portfolio-image">
-            <img :src="sample.thumbnail" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" />
+            <img :src="sample.thumbnail" :style="{ objectPosition: sample.focal || 'center' }" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" />
             <div class="portfolio-overlay">
               <div class="overlay-content">
                 <h3>{{ sample.name }}</h3>

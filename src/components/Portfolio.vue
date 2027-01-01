@@ -22,7 +22,7 @@
       <div class="portfolio-grid-full">
         <div class="portfolio-card-full" v-for="(sample, index) in filteredSamples" :key="index">
           <div class="portfolio-image-full">
-            <img :src="sample.thumbnail" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" />
+            <img :src="sample.thumbnail" :style="{ objectPosition: sample.focal || 'center' }" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" />
             <div class="portfolio-overlay-full">
               <div class="overlay-content-full">
                 <h3>{{ sample.name }}</h3>
