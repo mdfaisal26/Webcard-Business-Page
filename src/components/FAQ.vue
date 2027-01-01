@@ -76,7 +76,11 @@ export default {
         },
         {
           question: "How long does my invitation stay live?",
-          answer: "Essential stays live till 1 month after your event, Signature for 6 months, and Royal for a full year — so family can revisit your photos and story long after the day."
+          answer: "Essential stays live till 2 months after your event, Signature for 6 months, and Royal for a full year — so family can revisit your photos and story long after the day. Need it live longer? You can extend anytime for a small fee, just message us on WhatsApp."
+        },
+        {
+          question: "I am not in your city. Can you still make my invitation?",
+          answer: "Yes — we work fully remotely with couples across India. Everything happens on WhatsApp: you share your details and photos, we send your design preview, and your invitation link and QR code are delivered online. Your location does not matter."
         },
         {
           question: "Can you design for engagement, birthday or housewarming?",

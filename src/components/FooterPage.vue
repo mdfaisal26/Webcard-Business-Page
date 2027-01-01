@@ -7,7 +7,7 @@
             <span>Web Card</span>
             <i class="fa-solid fa-heart"></i>
           </h2>
-          <p class="footer-tagline">Digital wedding invitations from ₹1,499 — designed in Bengaluru, delivered in 24–48 hours</p>
+          <p class="footer-tagline">Digital wedding invitations designed remotely for couples across India, delivered in 24–48 hours</p>
           <div class="footer-quick-contact">
             <a href="tel:+917411242726" class="quick-contact-btn">
               <i class="fa-solid fa-phone"></i> Call Us

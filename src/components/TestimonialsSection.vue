@@ -47,8 +47,8 @@
         </div>
         <div class="stat-item">
           <div class="stat-icon"><i class="fa-solid fa-location-dot"></i></div>
-          <h3>Bengaluru</h3>
-          <p>Real people on WhatsApp, not a call centre</p>
+          <h3>Across India</h3>
+          <p>Fully remote — order from anywhere, real people on WhatsApp</p>
         </div>
       </div>
     </div>
@@ -99,7 +99,7 @@ export default {
 
 <style scoped>
 .testimonials-section {
-  padding: 80px 0;
+  padding: 64px 0;
   background: linear-gradient(135deg, #f9f4f0 0%, #fff 50%, #f0f4f9 100%);
 }
 
@@ -110,7 +110,7 @@ export default {
 }
 
 .section-title {
-  font-size: 48px;
+  font-size: 36px;
   font-weight: 700;
   text-align: center;
   margin-bottom: 15px;
@@ -131,7 +131,7 @@ export default {
   text-align: center;
   font-size: 17px;
   color: #666;
-  margin-bottom: 55px;
+  margin-bottom: 36px;
   font-weight: 300;
   line-height: 1.5;
 }
@@ -139,29 +139,31 @@ export default {
 .testimonials-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 25px;
-  margin-bottom: 55px;
+  gap: 16px;
+  max-width: 1060px;
+  margin: 0 auto 36px;
 }
 
 .testimonial-card {
   background: #fff;
-  padding: 28px;
-  border-radius: 12px;
+  padding: 18px 18px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(139, 71, 137, 0.12);
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
   position: relative;
   transition: all 0.2s ease;
 }
 
 .testimonial-card:hover {
-  transform: translateY(-8px);
+  transform: translateY(-4px);
   box-shadow: 0 12px 35px rgba(139, 71, 137, 0.15);
 }
 
 .quote-icon {
   position: absolute;
-  top: 20px;
-  right: 20px;
-  font-size: 40px;
+  top: 12px;
+  right: 14px;
+  font-size: 26px;
   color: rgba(139, 71, 137, 0.1);
 }
 
@@ -170,20 +172,20 @@ export default {
 }
 
 .stars {
-  margin-bottom: 20px;
+  margin-bottom: 10px;
 }
 
 .stars i {
   color: #d4af37;
-  font-size: 16px;
+  font-size: 12px;
   margin-right: 3px;
 }
 
 .testimonial-text {
-  font-size: 14px;
-  line-height: 1.7;
+  font-size: 13.5px;
+  line-height: 1.55;
   color: #555;
-  margin-bottom: 22px;
+  margin-bottom: 12px;
   font-style: italic;
 }
 
@@ -194,14 +196,14 @@ export default {
 }
 
 .author-info h4 {
-  font-size: 18px;
+  font-size: 15px;
   color: #2c2c2c;
-  margin-bottom: 5px;
+  margin-bottom: 2px;
   font-weight: 600;
 }
 
 .author-info p {
-  font-size: 14px;
+  font-size: 12.5px;
   color: #888;
   margin: 0;
 }
@@ -244,16 +246,25 @@ export default {
 .stats-section {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 30px;
-  padding: 50px 35px;
-  background: linear-gradient(135deg, #8b4789 0%, #a876aa 100%);
+  gap: 0;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 30px 18px;
+  background: linear-gradient(160deg, #2a1028 0%, #3d1738 100%);
+  border: 1px solid rgba(212, 175, 55, 0.45);
   border-radius: 20px;
+  box-shadow: 0 24px 50px rgba(42, 16, 40, 0.28);
   text-align: center;
 }
 
 .stat-item {
   color: #fff;
+  padding: 6px 20px;
   transition: transform 0.2s ease;
+}
+
+.stat-item + .stat-item {
+  border-left: 1px solid rgba(212, 175, 55, 0.28);
 }
 
 .stat-item:hover {
@@ -261,11 +272,12 @@ export default {
 }
 
 .stat-icon {
-  width: 60px;
-  height: 60px;
-  margin: 0 auto 15px;
-  background: rgba(255, 255, 255, 0.2);
-  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  margin: 0 auto 12px;
+  background: rgba(212, 175, 55, 0.16);
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  border-radius: 13px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -278,23 +290,27 @@ export default {
 }
 
 .stat-icon i {
-  font-size: 28px;
+  font-size: 19px;
   color: #d4af37;
   margin: 0;
 }
 
 .stat-item h3 {
-  font-size: 42px;
-  font-weight: 700;
-  margin-bottom: 8px;
-  color: #d4af37;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  margin-bottom: 5px;
+  color: #f0d48a;
 }
 
 .stat-item p {
-  font-size: 15px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgba(253, 246, 236, 0.82);
   font-weight: 400;
   margin: 0;
-  opacity: 0.95;
+  opacity: 1;
 }
 
 /* Responsive */
@@ -320,31 +336,35 @@ export default {
 
   .testimonials-grid {
     grid-template-columns: 1fr;
-    gap: 18px;
-    margin-bottom: 40px;
+    gap: 12px;
+    margin-bottom: 28px;
   }
 
   .testimonial-card {
-    padding: 22px;
+    padding: 16px;
   }
 
   .stats-section {
     grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-    padding: 35px 20px;
+    gap: 22px 0;
+    padding: 26px 10px;
   }
 
   .stat-icon {
-    width: 50px;
-    height: 50px;
+    width: 42px;
+    height: 42px;
   }
 
   .stat-icon i {
-    font-size: 24px;
+    font-size: 17px;
   }
 
   .stat-item h3 {
-    font-size: 32px;
+    font-size: 19px;
+  }
+
+  .stat-item:nth-child(3) {
+    border-left: none;
   }
 
   .stat-item p {

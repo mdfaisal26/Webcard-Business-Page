@@ -39,16 +39,24 @@
       <div class="phone-wrap" aria-hidden="false">
         <div class="phone-glow"></div>
         <figure class="phone">
-          <img
-            src="https://aliya-weds-ranbir.netlify.app/og-image.jpg"
-            alt="Royal Plum Cinematic invitation cover for Aliya and Ranbir, shown as guests see it on their phone"
-            loading="lazy"
-            width="1200"
-            height="630"
-          />
+          <div class="phone-screen">
+            <img
+              src="https://aliya-weds-ranbir.netlify.app/images/aliaranbir/hero-828.webp"
+              alt="Royal Plum Cinematic invitation cover photo of Aliya and Ranbir, shown as guests see it on their phone"
+              loading="lazy"
+              width="828"
+              height="1035"
+            />
+            <span class="phone-notch" aria-hidden="true"></span>
+            <span class="phone-screen-shade" aria-hidden="true"></span>
+            <span class="phone-screen-text">
+              <span class="phone-screen-kicker">The wedding of</span>
+              <span class="phone-screen-names">Aliya &amp; Ranbir</span>
+              <span class="phone-screen-tap"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> Tap to open</span>
+            </span>
+          </div>
           <figcaption class="phone-caption">
-            <span class="phone-caption-names">Aliya &amp; Ranbir</span>
-            <span class="phone-caption-sub">Tap to open · music · ಕನ್ನಡ · हिंदी · English</span>
+            <span class="phone-caption-sub">Music · ಕನ್ನಡ · हिंदी · English · RSVP</span>
           </figcaption>
         </figure>
       </div>
@@ -262,17 +270,85 @@ export default {
   transform: rotate(-2deg);
 }
 
-.phone img {
+.phone-screen {
+  position: relative;
+  border-radius: 30px;
+  overflow: hidden;
+  aspect-ratio: 9 / 18.5;
+  background: #2a1028;
+}
+
+.phone-screen img {
   display: block;
   width: 100%;
-  aspect-ratio: 9 / 15;
+  height: 100%;
   object-fit: cover;
-  object-position: center;
-  border-radius: 30px;
+  object-position: center 16%;
+}
+
+.phone-notch {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 84px;
+  height: 22px;
+  border-radius: 999px;
+  background: rgba(10, 4, 10, 0.88);
+}
+
+.phone-screen-shade {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 52%;
+  background: linear-gradient(180deg, transparent, rgba(24, 6, 22, 0.88) 78%);
+}
+
+.phone-screen-text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 0 18px 26px;
+  text-align: center;
+}
+
+.phone-screen-kicker {
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgba(253, 246, 236, 0.85);
+}
+
+.phone-screen-names {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 30px;
+  line-height: 1.15;
+  color: #f0d48a;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
+}
+
+.phone-screen-tap {
+  margin-top: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(240, 212, 138, 0.75);
+  background: rgba(24, 6, 22, 0.45);
+  color: #fdf6ec;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
 }
 
 .phone-caption {
-  padding: 16px 8px 8px;
+  padding: 13px 8px 6px;
   text-align: center;
 }
 

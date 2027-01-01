@@ -39,7 +39,8 @@
       </div>
 
       <p class="pricing-addons">
-        Add-ons: urgent 24-hour delivery ₹799 · extra function ₹299 · matching video invite ₹999
+        Add-ons: urgent 24-hour delivery ₹799 · extra function ₹299 · matching video invite ₹999<br />
+        Need your invitation live longer? Extend anytime for a small fee.
       </p>
       <p class="pricing-payment">
         <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>
@@ -74,7 +75,7 @@ export default {
             "Live countdown to the big day",
             "QR code for printed cards",
             "Share on WhatsApp in one tap",
-            "Live till 1 month after your event"
+            "Live till 2 months after your event"
           ]
         },
         {

@@ -3,13 +3,14 @@
   <div class="hero">
     <div class="hero-overlay"></div>
     <div class="hero-content">
-      <p class="hero-kicker">Web Card · Bengaluru</p>
+      <p class="hero-kicker">Web Card · Across India</p>
       <h1 class="hero-title">
-        Digital wedding invitations<br />from <span class="hero-price">₹1,499</span>
+        Your story,<br /><span class="hero-price">beautifully told</span>
       </h1>
       <p class="hero-subtitle">
-        A tap-to-open invitation with your photo, soft music, English / ಕನ್ನಡ / हिंदी,
-        countdown, venue maps and RSVP straight to your WhatsApp.
+        A tap-to-open digital wedding invitation with your photo, soft music,
+        English / ಕನ್ನಡ / हिंदी, countdown, venue maps and RSVP straight to your WhatsApp —
+        designed remotely for couples anywhere in India.
       </p>
       <div class="hero-cta">
         <a
