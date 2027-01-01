@@ -49,12 +49,12 @@
       <div :class="['portfolio-grid', { 'showAllSamples': showAllSamples }]">
         <div class="portfolio-card" v-for="(sample, index) in displayedSamples" :key="index">
           <div class="portfolio-image">
-            <img :src="sample.thumbnail" :style="{ objectPosition: sample.focal || 'center' }" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" />
+            <img :src="sample.thumbnail" :style="{ objectPosition: sample.focal || 'center' }" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" decoding="async" width="640" height="736" />
             <div class="portfolio-overlay">
               <div class="overlay-content">
                 <h3>{{ sample.name }}</h3>
                 <p>{{ sample.couple }}</p>
-                <a :href="sample.link" target="_blank" class="btn-view-sample">
+                <a :href="sample.link" target="_blank" rel="noopener noreferrer" class="btn-view-sample">
                   <i class="fa-solid fa-external-link-alt"></i> View Live Demo
                 </a>
               </div>
@@ -144,7 +144,7 @@ export default {
 /* ========== Cinematic Hero ========== */
 .hero {
   position: relative;
-  background-image: url("../assets/Wed-bg.jpg");
+  background-image: url("../assets/Wed-bg.webp");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center 30%;
@@ -549,6 +549,7 @@ export default {
 /* ========== Responsive Design ========== */
 @media only screen and (max-width: 768px) {
   .hero {
+    background-image: url("../assets/Wed-bg-mobile.webp");
     min-height: 100vh;
     height: auto;
     background-attachment: scroll;

@@ -20,13 +20,13 @@
             <p class="role">Co-founder & Creative Director</p>
             <p class="bio">Faisal designs and hand-codes every Web Card invitation himself — the covers, the music, the little details guests remember. When you message us, you talk to the person building your invitation.</p>
             <div class="social-links">
-              <a href="https://instagram.com/md_faisal_26?igshid=NzZlODBkYWE4Ng==" target="_blank" aria-label="Instagram">
+              <a href="https://instagram.com/md_faisal_26?igshid=NzZlODBkYWE4Ng==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                 <i class="fa-brands fa-instagram"></i>
               </a>
-              <a href="https://wa.me/917411242726" target="_blank" aria-label="WhatsApp">
+              <a href="https://wa.me/917411242726" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
                 <i class="fa-brands fa-whatsapp"></i>
               </a>
-              <a href="https://www.linkedin.com/in/mohammedfaisal26/" target="_blank" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/in/mohammedfaisal26/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                 <i class="fa-brands fa-linkedin"></i>
               </a>
             </div>
@@ -44,13 +44,13 @@
             <p class="role">Co-founder & Lead Developer</p>
             <p class="bio">Hassan builds the technology behind Web Card, making sure every invitation loads fast on any phone and every button, map and RSVP works exactly as your guests expect.</p>
             <div class="social-links">
-              <a href="https://instagram.com/hassan.hmn?igshid=NzZlODBkYWE4Ng==" target="_blank" aria-label="Instagram">
+              <a href="https://instagram.com/hassan.hmn?igshid=NzZlODBkYWE4Ng==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                 <i class="fa-brands fa-instagram"></i>
               </a>
-              <a href="https://wa.me/917795077266" target="_blank" aria-label="WhatsApp">
+              <a href="https://wa.me/917795077266" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
                 <i class="fa-brands fa-whatsapp"></i>
               </a>
-              <a href="https://www.linkedin.com/in/hassan-mohammed-nabeel/" target="_blank" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/in/hassan-mohammed-nabeel/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                 <i class="fa-brands fa-linkedin"></i>
               </a>
             </div>
@@ -94,7 +94,7 @@ export default {
   left: 0;
   right: 0;
   bottom: 0;
-  background: url("../assets/Wed-bg.jpg");
+  background: url("../assets/Wed-bg.webp");
   background-size: cover;
   background-position: center;
   opacity: 0.1;

@@ -3,12 +3,12 @@
     <div class="bg-dark emptyHeader"></div>
     <div class="nav bg-dark">
       <div class="container">
-        <h1 class="logo">
+        <p class="logo">
           <a class="headerTitle" href="/">
             <span class="logo-text">Web Card</span>
             <i class="fa-solid fa-heart logo-icon"></i>
           </a>
-        </h1>
+        </p>
         <button class="hamburger" @click="toggleMenu" aria-label="Toggle menu">
           <i :class="menuOpen ? 'fa-solid fa-times' : 'fa-solid fa-bars'"></i>
         </button>

@@ -22,12 +22,12 @@
       <div class="portfolio-grid-full">
         <div class="portfolio-card-full" v-for="(sample, index) in filteredSamples" :key="index">
           <div class="portfolio-image-full">
-            <img :src="sample.thumbnail" :style="{ objectPosition: sample.focal || 'center' }" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" />
+            <img :src="sample.thumbnail" :style="{ objectPosition: sample.focal || 'center' }" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" decoding="async" width="640" height="736" />
             <div class="portfolio-overlay-full">
               <div class="overlay-content-full">
                 <h3>{{ sample.name }}</h3>
                 <p>{{ sample.couple }}</p>
-                <a :href="sample.link" target="_blank" class="btn-view-live">
+                <a :href="sample.link" target="_blank" rel="noopener noreferrer" class="btn-view-live">
                   <i class="fa-solid fa-eye"></i> View Live Demo
                 </a>
               </div>
@@ -110,7 +110,7 @@ export default {
   left: 0;
   right: 0;
   bottom: 0;
-  background: url("../assets/Wed-bg.jpg");
+  background: url("../assets/Wed-bg.webp");
   background-size: cover;
   background-position: center;
   opacity: 0.1;
