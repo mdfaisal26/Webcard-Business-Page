@@ -37,12 +37,18 @@
         <li><i class="fa-solid fa-qrcode" aria-hidden="true"></i> QR for printed cards</li>
         <li><i class="fa-solid fa-eye" aria-hidden="true"></i> See your preview before full payment</li>
       </ul>
+      <nav class="jump-chips" aria-label="Jump to section">
+        <a href="#designs" @click.prevent="jumpTo('designs')">Designs</a>
+        <a href="#features" @click.prevent="jumpTo('features')">Features</a>
+        <a href="#pricing" @click.prevent="jumpTo('pricing')">Pricing</a>
+        <router-link to="/FAQ">FAQ</router-link>
+      </nav>
     </div>
   </div>
 
   <FeatureShowcase />
 
-  <section class="samples-section">
+  <section id="designs" class="samples-section">
     <div id="portfolio" class="portfolio-section container">
       <h2 class="section-title">Real invitations, live right now</h2>
       <p class="section-subtitle">Five real designs — open a live demo and see exactly what your guests would see</p>
@@ -154,6 +160,10 @@ export default {
     }
   },
   methods: {
+    jumpTo(id) {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    },
     toggleReveal(name) {
       this.revealedSample = this.revealedSample === name ? null : name;
     },
@@ -204,7 +214,7 @@ export default {
   position: relative;
   z-index: 2;
   max-width: 920px;
-  padding: 120px 24px 72px;
+  padding: 104px 24px 52px;
 }
 
 .hero-kicker {
@@ -356,10 +366,11 @@ export default {
 
 .samples-section {
   background: linear-gradient(180deg, #fdf6ec 0%, #faf5ee 100%);
+  scroll-margin-top: 76px;
 }
 
 .portfolio-section {
-  padding: 84px 24px 72px;
+  padding: 64px 24px 52px;
 }
 
 .section-title {
@@ -387,15 +398,15 @@ export default {
   text-align: center;
   font-size: 16.5px;
   color: #6f5a52;
-  margin-bottom: 48px;
+  margin-bottom: 34px;
   line-height: 1.55;
 }
 
 .portfolio-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 26px;
-  margin-bottom: 48px;
+  gap: 22px;
+  margin-bottom: 34px;
 }
 
 .portfolio-card {
@@ -422,7 +433,7 @@ export default {
 .portfolio-image {
   position: relative;
   overflow: hidden;
-  aspect-ratio: 4 / 4.6;
+  aspect-ratio: 4 / 4.2;
   background: #2b0d16;
 }
 
@@ -544,7 +555,7 @@ export default {
 }
 
 .portfolio-info {
-  padding: 18px 20px 20px;
+  padding: 15px 18px 16px;
   border-top: 1px solid rgba(212, 175, 55, 0.35);
 }
 
@@ -579,10 +590,10 @@ export default {
 
 .portfolio-cta {
   text-align: center;
-  padding: 50px 35px;
+  padding: 38px 30px;
   background: linear-gradient(135deg, #3a0f1d 0%, #6d1220 100%); border: 1px solid rgba(212, 175, 55, 0.5);
   border-radius: 20px;
-  margin-top: 40px;
+  margin-top: 28px;
 }
 
 .cta-content h2 {
@@ -817,17 +828,17 @@ export default {
 
   .section-subtitle {
     font-size: 15px;
-    margin-bottom: 40px;
+    margin-bottom: 28px;
   }
 
   .portfolio-section {
-    padding: 60px 20px 56px;
+    padding: 48px 20px 44px;
   }
 
   .portfolio-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 22px;
-    margin-bottom: 40px;
+    gap: 18px;
+    margin-bottom: 28px;
   }
 
   .portfolio-card,
@@ -837,12 +848,12 @@ export default {
   }
 
   .portfolio-image {
-    aspect-ratio: 4 / 4.3;
+    aspect-ratio: 4 / 3.5;
   }
 
   .portfolio-cta {
-    padding: 32px 20px;
-    margin-top: 30px;
+    padding: 26px 20px;
+    margin-top: 22px;
   }
 
   .cta-content h2 {
@@ -973,14 +984,14 @@ export default {
   font-style: italic;
   font-size: clamp(16px, 2.2vw, 19px);
   color: #f0d48a;
-  margin: 0 auto 30px;
+  margin: 0 auto 24px;
   max-width: 560px;
   line-height: 1.5;
   text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
 }
 .hero-badges li { display: inline-flex; align-items: center; }
 @media (max-width: 768px) {
-  .hero .hero-content { padding-bottom: 108px; }
+  .hero .hero-content { padding-bottom: 48px; }
   .hero .hero-badges {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -1020,13 +1031,13 @@ export default {
 /* AI-era hook (before pricing) */
 .ai-hook-section {
   background: linear-gradient(180deg, #faf5ee 0%, #fdf6ec 100%);
-  padding: 8px 0 84px;
+  padding: 4px 0 60px;
 }
 .ai-hook-card {
   background: linear-gradient(160deg, #2b0d16 0%, #431426 60%, #2b0d16 100%);
   border: 1px solid rgba(212, 175, 55, 0.55);
   border-radius: 24px;
-  padding: clamp(36px, 6vw, 60px) clamp(22px, 5vw, 56px);
+  padding: clamp(30px, 5vw, 48px) clamp(22px, 5vw, 48px);
   text-align: center;
   box-shadow: 0 24px 56px rgba(74, 13, 24, 0.28);
 }
@@ -1044,7 +1055,7 @@ export default {
   font-weight: 600;
   line-height: 1.28;
   color: #fdf6ec;
-  margin: 0 auto 40px;
+  margin: 0 auto 30px;
   max-width: 820px;
   overflow-wrap: break-word;
 }
@@ -1075,8 +1086,47 @@ export default {
   margin: 0;
 }
 @media (max-width: 768px) {
-  .ai-hook-section { padding-bottom: 64px; }
-  .ai-hook-points { grid-template-columns: 1fr; gap: 30px; max-width: 420px; margin: 0 auto; }
-  .ai-hook-title { margin-bottom: 34px; }
+  .ai-hook-section { padding-bottom: 48px; }
+  .ai-hook-points { grid-template-columns: 1fr; gap: 22px; max-width: 420px; margin: 0 auto; }
+  .ai-hook-title { margin-bottom: 26px; }
+}
+
+/* Jump chips under hero badges */
+.jump-chips {
+  display: flex;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 8px;
+  margin: 26px auto 0;
+  max-width: 100%;
+}
+.jump-chips a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: rgba(43, 13, 22, 0.55);
+  border: 1px solid rgba(212, 175, 55, 0.65);
+  color: #f0d48a;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  white-space: nowrap;
+  backdrop-filter: blur(4px);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.jump-chips a:hover, .jump-chips a:focus-visible {
+  background: rgba(212, 175, 55, 0.22);
+  color: #fdf6ec;
+}
+@media (max-width: 768px) {
+  .jump-chips { gap: 7px; margin-top: 22px; }
+  .jump-chips a { padding: 9px 14px; font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .jump-chips a { transition: none; }
 }
 </style>

@@ -101,7 +101,7 @@ export default {
 
 <style scoped>
 .why-webcard-section {
-  padding: 84px 0 76px;
+  padding: 64px 0 58px;
   background: radial-gradient(ellipse 55% 45% at 50% 0%, rgba(156, 58, 74, 0.30), transparent 70%), linear-gradient(180deg, #3a0f1d 0%, #2b0d16 100%);
   color: #fdf6ec;
   overflow-x: clip;
@@ -138,7 +138,7 @@ export default {
   text-align: center;
   font-size: 16.5px;
   color: rgba(253, 246, 236, 0.82);
-  margin-bottom: 48px;
+  margin-bottom: 36px;
   line-height: 1.55;
 }
 
@@ -146,12 +146,12 @@ export default {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
-  margin-bottom: 44px;
+  margin-bottom: 34px;
 }
 
 .benefit-card {
   background: rgba(253, 246, 236, 0.05);
-  padding: 28px 24px;
+  padding: 24px 22px;
   border-radius: 18px;
   border: 1px solid rgba(212, 175, 55, 0.32);
   min-width: 0;
@@ -200,9 +200,9 @@ export default {
 .highlight-section {
   background: linear-gradient(135deg, rgba(109, 18, 32, 0.65), rgba(74, 13, 24, 0.65));
   border: 1px solid rgba(212, 175, 55, 0.45);
-  padding: 40px 36px;
+  padding: 32px 30px;
   border-radius: 18px;
-  margin-bottom: 44px;
+  margin-bottom: 34px;
 }
 
 .highlight-content {
@@ -273,9 +273,9 @@ export default {
 }
 
 @media only screen and (max-width: 640px) {
-  .why-webcard-section { padding: 60px 0 56px; }
+  .why-webcard-section { padding: 48px 0 46px; }
   .container { padding: 0 20px; }
-  .section-subtitle { margin-bottom: 36px; font-size: 15.5px; }
+  .section-subtitle { margin-bottom: 28px; font-size: 15.5px; }
   .benefits-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-bottom: 36px; }
   .benefit-card {
     display: grid;
@@ -286,7 +286,7 @@ export default {
   .benefit-icon { grid-row: 1 / span 2; width: 52px; height: 52px; margin: 0; }
   .benefit-card h3 { font-size: 18px; margin-bottom: 4px; }
   .benefit-card p { font-size: 13.5px; }
-  .highlight-section { padding: 30px 22px; margin-bottom: 36px; }
+  .highlight-section { padding: 26px 20px; margin-bottom: 28px; }
   .highlight-content h3 { font-size: 21px; }
   .highlight-content p { font-size: 14.5px; }
   .btn-faq { width: 100%; max-width: 320px; }

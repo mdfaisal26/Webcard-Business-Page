@@ -121,14 +121,15 @@ export default {
 .showcase {
   background: radial-gradient(ellipse 60% 50% at 78% 45%, rgba(156, 58, 74, 0.35), transparent 70%), linear-gradient(165deg, #3a0f1d 0%, #2b0d16 55%, #1d0a1c 100%);
   color: #fdf6ec;
-  padding: 88px 0;
+  padding: 68px 0;
   overflow: clip;
+  scroll-margin-top: 76px;
 }
 
 .showcase-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: 56px;
+  gap: 44px;
   align-items: center;
   max-width: 1140px;
   margin: 0 auto;
@@ -148,17 +149,17 @@ export default {
   font-size: 17.5px;
   line-height: 1.65;
   color: rgba(253, 246, 236, 0.85);
-  margin: 0 0 36px;
+  margin: 0 0 28px;
   max-width: 520px;
 }
 
 .feature-list {
   list-style: none;
   padding: 0;
-  margin: 0 0 40px;
+  margin: 0 0 32px;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px 28px;
+  gap: 18px 26px;
 }
 
 .feature-list li {
@@ -378,12 +379,12 @@ export default {
 
 @media (max-width: 900px) {
   .showcase {
-    padding: 64px 0 72px;
+    padding: 48px 0 52px;
   }
 
   .showcase-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 44px;
+    gap: 32px;
   }
 
   .phone-wrap {
@@ -392,7 +393,7 @@ export default {
 
   .phone {
   position: relative;
-  width: min(310px, 82vw);
+  width: min(262px, 74vw);
   margin: 0;
   background: linear-gradient(160deg, #2b0d16, #12060f);
   border: 1px solid rgba(212, 175, 55, 0.65);
@@ -406,7 +407,7 @@ export default {
 @media (max-width: 560px) {
   .feature-list {
     grid-template-columns: minmax(0, 1fr);
-    gap: 18px;
+    gap: 15px;
   }
 
   .showcase-ctas a {

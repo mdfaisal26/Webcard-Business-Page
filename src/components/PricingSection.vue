@@ -132,7 +132,8 @@ export default {
 .pricing-section {
   background: linear-gradient(180deg, #2b0d16 0%, #431426 55%, #2b0d16 100%);
   color: #fdf6ec;
-  padding: 88px 0 80px;
+  padding: 68px 0 60px;
+  scroll-margin-top: 76px;
 }
 
 .pricing-section .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
@@ -151,7 +152,7 @@ export default {
   color: rgba(253, 246, 236, 0.82);
   font-size: 17px;
   max-width: 560px;
-  margin: 0 auto 48px;
+  margin: 0 auto 36px;
   line-height: 1.6;
 }
 
@@ -171,7 +172,7 @@ export default {
   background: rgba(255, 251, 243, 0.06);
   border: 1px solid rgba(212, 175, 55, 0.35);
   border-radius: 20px;
-  padding: 36px 28px 28px;
+  padding: 30px 26px 24px;
 }
 
 .plan-featured {
@@ -240,9 +241,9 @@ export default {
 .plan-features {
   list-style: none;
   padding: 0;
-  margin: 24px 0 28px;
+  margin: 20px 0 24px;
   display: grid;
-  gap: 11px;
+  gap: 9px;
   font-size: 15px;
   line-height: 1.45;
 }
@@ -305,12 +306,12 @@ export default {
 
 .domain-addon {
   max-width: 640px;
-  margin: 44px auto 0;
+  margin: 34px auto 0;
   text-align: center;
   background: rgba(255, 251, 243, 0.06);
   border: 1px solid rgba(212, 175, 55, 0.55);
   border-radius: 20px;
-  padding: 28px 24px 24px;
+  padding: 24px 22px 20px;
   box-shadow: 0 18px 44px rgba(0, 0, 0, 0.35);
 }
 
@@ -395,7 +396,7 @@ export default {
   }
 
   .pricing-section {
-    padding: 64px 0 72px;
+    padding: 50px 0 54px;
   }
 }
 

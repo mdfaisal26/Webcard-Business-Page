@@ -99,7 +99,7 @@ export default {
 
 <style scoped>
 .testimonials-section {
-  padding: 64px 0;
+  padding: 52px 0;
   background: linear-gradient(180deg, #fdf6ec 0%, #faf5ee 100%);
 }
 
@@ -132,7 +132,7 @@ export default {
   text-align: center;
   font-size: 17px;
   color: #6f5a52;
-  margin-bottom: 36px;
+  margin-bottom: 28px;
   font-weight: 300;
   line-height: 1.5;
 }
@@ -323,7 +323,7 @@ export default {
 
 @media only screen and (max-width: 768px) {
   .testimonials-section {
-    padding: 52px 0 112px;
+    padding: 44px 0 88px;
   }
 
   .section-title {
