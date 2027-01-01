@@ -40,6 +40,13 @@
     </div>
   </div>
 
+  <nav :class="['section-bar', { visible: barVisible }]" aria-label="Jump to section">
+    <a href="#designs" :class="{ active: activeSection === 'designs' }" @click.prevent="jumpTo('designs')">Designs</a>
+    <a href="#features" :class="{ active: activeSection === 'features' }" @click.prevent="jumpTo('features')">Features</a>
+    <a href="#pricing" :class="{ active: activeSection === 'pricing' }" @click.prevent="jumpTo('pricing')">Pricing</a>
+    <router-link to="/FAQ">FAQ</router-link>
+  </nav>
+
   <FeatureShowcase />
 
   <section id="designs" class="samples-section">
@@ -147,6 +154,8 @@ export default {
     return {
       portfolioSamples,
       revealedSample: null,
+      barVisible: false,
+      activeSection: null,
     };
   },
   computed: {
@@ -154,7 +163,35 @@ export default {
       return this.portfolioSamples;
     }
   },
+  mounted() {
+    const hero = document.querySelector(".hero");
+    if (hero && "IntersectionObserver" in window) {
+      this._heroObserver = new IntersectionObserver(
+        (entries) => { this.barVisible = !entries[0].isIntersecting; },
+        { rootMargin: "-120px 0px 0px 0px" }
+      );
+      this._heroObserver.observe(hero);
+      this._sectionObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => { if (e.isIntersecting) this.activeSection = e.target.id; });
+        },
+        { rootMargin: "-35% 0px -55% 0px" }
+      );
+      ["features", "designs", "pricing"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) this._sectionObserver.observe(el);
+      });
+    }
+  },
+  beforeUnmount() {
+    if (this._heroObserver) this._heroObserver.disconnect();
+    if (this._sectionObserver) this._sectionObserver.disconnect();
+  },
   methods: {
+    jumpTo(id) {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    },
     toggleReveal(name) {
       this.revealedSample = this.revealedSample === name ? null : name;
     },
@@ -1094,4 +1131,70 @@ export default {
   .ai-hook-title { margin-bottom: 18px; }
 }
 
+/* Sticky section strip (home only, appears after hero).
+   Full-width strip attached directly under the fixed 64px header —
+   it slides down from behind the header, so it can never half-hide
+   or float over content like the earlier capsule did. */
+.section-bar {
+  position: fixed;
+  top: 64px;
+  left: 0;
+  right: 0;
+  height: 40px;
+  transform: translateY(-100%);
+  z-index: 998;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 2px;
+  background:
+    linear-gradient(180deg, rgba(255, 244, 214, 0.10) 0%, rgba(255, 255, 255, 0) 55%),
+    linear-gradient(90deg, #2b0d16 0%, #4a0d18 50%, #2b0d16 100%);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.45);
+  box-shadow: 0 8px 20px rgba(29, 10, 28, 0.28);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+}
+.section-bar.visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.section-bar a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 16px;
+  color: rgba(253, 246, 236, 0.85);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+.section-bar a:hover, .section-bar a:focus-visible {
+  color: #fdf6ec;
+  background: rgba(212, 175, 55, 0.14);
+}
+.section-bar a.active {
+  color: #f0d48a;
+  background: rgba(212, 175, 55, 0.16);
+  box-shadow: inset 0 -2px 0 #d4af37;
+}
+/* Desktop already has the full header nav — strip would duplicate it */
+@media (min-width: 1025px) {
+  .section-bar { display: none; }
+}
+@media (max-width: 768px) {
+  .section-bar a { padding: 0 13px; font-size: 12.5px; }
+  .samples-section { scroll-margin-top: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .section-bar, .section-bar a { transition: none; }
+}
 </style>
