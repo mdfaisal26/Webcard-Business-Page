@@ -384,7 +384,7 @@ export default {
 .portfolio-image {
   position: relative;
   overflow: hidden;
-  aspect-ratio: 4 / 4.4;
+  aspect-ratio: 4 / 4.6;
   background: #2b0d16;
 }
 
@@ -745,7 +745,7 @@ export default {
   }
 
   .portfolio-image {
-    aspect-ratio: 4 / 3.6;
+    aspect-ratio: 4 / 4.3;
   }
 
   .portfolio-cta {

@@ -210,7 +210,7 @@ export default {
 .portfolio-image-full {
   position: relative;
   overflow: hidden;
-  aspect-ratio: 4 / 4.4;
+  aspect-ratio: 4 / 4.6;
   background: #2b0d16;
 }
 
@@ -475,7 +475,7 @@ export default {
   }
 
   .portfolio-image-full {
-    aspect-ratio: 4 / 3.6; height: auto;
+    aspect-ratio: 4 / 4.3; height: auto;
   }
 
   .overlay-content-full h3 {

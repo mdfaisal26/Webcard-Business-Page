@@ -19,7 +19,7 @@ const portfolioSamples = [
     tag: "Cinematic",
     blurb: "Tap-to-open cover, music, three languages and WhatsApp RSVP",
     thumbnail: "https://aliya-weds-ranbir.netlify.app/images/aliaranbir/hero-828.webp",
-    focal: "center 18%",
+    focal: "center 0%",
     link: "https://aliya-weds-ranbir.netlify.app/"
   },
   {
@@ -29,7 +29,7 @@ const portfolioSamples = [
     tag: "Classic",
     blurb: "Our original full-feature invitation, coded line by line",
     thumbnail: require("../assets/CarousalPics/2.jpg"),
-    focal: "center 12%",
+    focal: "center 0%",
     link: "https://ranbir-weds-aliya.netlify.app/"
   },
   {
