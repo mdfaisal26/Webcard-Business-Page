@@ -44,7 +44,7 @@ export default {
       faqItems: [
         {
           question: "How much does a Web Card invitation cost?",
-          answer: "Essential is ₹1,499, Signature is ₹2,999 (launch price, regularly ₹4,999) and Royal is ₹5,999. One payment, no per-guest charges. Add-ons if you need them: urgent 24-hour delivery ₹799, an extra function ₹299, and a matching video invite ₹999."
+          answer: "Essential is ₹1,499, Signature is ₹2,999 (launch price, regularly ₹4,999) and Royal is ₹5,999. One payment, no per-guest charges. Add-ons if you need them: your own .com domain with your names (like aaravwedsmeera.com) ₹1,299 for the first year, subject to availability, urgent 24-hour delivery ₹799, an extra function ₹299, and a matching video invite ₹999."
         },
         {
           question: "When and how do I pay?",

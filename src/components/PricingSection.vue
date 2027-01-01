@@ -39,7 +39,9 @@
       </div>
 
       <p class="pricing-addons">
-        Add-ons: urgent 24-hour delivery ₹799 · extra function ₹299 · matching video invite ₹999<br />
+        <strong>Your names, your .com — ₹1,299</strong> (first year · subject to availability)<br />
+        Want your own website address? Add a custom domain like aaravwedsmeera.com — guests type your names and land straight on your invitation.<br />
+        More add-ons: urgent 24-hour delivery ₹799 · extra function ₹299 · matching video invite ₹999<br />
         Need your invitation live longer? Extend anytime for a small fee.
       </p>
       <p class="pricing-payment">
@@ -298,6 +300,8 @@ export default {
   font-size: 15px;
   color: rgba(253, 246, 236, 0.85);
 }
+
+.pricing-addons strong { color: #f0d48a; font-size: 16px; }
 
 .pricing-payment {
   text-align: center;
