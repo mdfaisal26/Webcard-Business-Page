@@ -7,6 +7,12 @@ const portfolioSamples = [
     link: "https://aliya-weds-ranbir.netlify.app/"
   },
   {
+    name: "Royal Maroon Cinematic",
+    category: "Wedding",
+    thumbnail: "https://aarav-and-meera.netlify.app/og-image.jpg",
+    link: "https://aarav-and-meera.netlify.app/"
+  },
+  {
     name: "Royal Elegance",
     category: "Wedding",
     thumbnail: require("../assets/CarousalPics/2.jpg"),
