@@ -2,7 +2,7 @@
   <section class="how-it-works-section">
     <div class="container">
       <h2 class="section-title">How It Works</h2>
-      <p class="section-subtitle">Get your stunning digital invitation in just 3 simple steps</p>
+      <p class="section-subtitle">Three steps, and most of it happens in one WhatsApp chat</p>
 
       <div class="steps-grid">
         <div class="step-card">
@@ -13,7 +13,7 @@
             </svg>
           </div>
           <h3>Choose Your Design</h3>
-          <p>Browse our beautiful collection and pick a template that matches your style and celebration</p>
+          <p>Open the live demos above and pick the design that feels like you</p>
         </div>
 
         <div class="step-card">
@@ -24,7 +24,7 @@
             </svg>
           </div>
           <h3>Share Your Details</h3>
-          <p>Tell us about your special day - event details, photos, and personal touches that make it yours</p>
+          <p>Send names, dates, venues and 8–15 favourite photos on WhatsApp</p>
         </div>
 
         <div class="step-card">
@@ -33,18 +33,18 @@
             <i class="fa-solid fa-qrcode fa-4x" style="color: #8b4789;"></i>
           </div>
           <h3>Receive & Share</h3>
-          <p>Get your beautiful invitation with QR code in 24-48 hours. Share digitally or print with QR!</p>
+          <p>Approve your preview, pay by UPI, and share your link and QR code within 24–48 hours</p>
         </div>
       </div>
 
       <div class="cta-section">
-        <p class="cta-text">Ready to create your perfect invitation?</p>
+        <p class="cta-text">Your preview is free. See your invitation before you pay.</p>
         <div class="cta-actions">
           <a href="https://wa.me/917411242726?text=Hi!%20I'm%20ready%20to%20start%20my%20digital%20wedding%20invitation%20journey.%20Can%20you%20guide%20me%20through%20the%20process?" target="_blank" rel="noopener noreferrer" class="btn-get-started">
             <i class="fa-brands fa-whatsapp"></i> Start Your Journey Today
           </a>
           <p class="trust-text">
-            <i class="fa-solid fa-check-circle"></i> No commitment required • Free consultation
+            <i class="fa-solid fa-check-circle"></i> Preview before payment · UPI accepted
           </p>
         </div>
       </div>

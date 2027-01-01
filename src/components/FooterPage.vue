@@ -7,7 +7,7 @@
             <span>Web Card</span>
             <i class="fa-solid fa-heart"></i>
           </h2>
-          <p class="footer-tagline">Creating beautiful digital memories for your special celebrations</p>
+          <p class="footer-tagline">Digital wedding invitations from ₹1,499 — designed in Bengaluru, delivered in 24–48 hours</p>
           <div class="footer-quick-contact">
             <a href="tel:+917411242726" class="quick-contact-btn">
               <i class="fa-solid fa-phone"></i> Call Us
@@ -23,14 +23,13 @@
           <div class="team-members">
             <div class="team-member">
               <div class="member-avatar">
-                <img src="../assets/Faisal img.jpeg" alt="Faisal" />
+                <img src="../assets/Faisal img.jpeg" alt="Mohammed Faisal, co-founder of Web Card" loading="lazy" />
               </div>
               <div class="member-details">
                 <h4>Mohammed Faisal</h4>
-                <p class="member-role">Co-founder & CEO</p>
+                <p class="member-role">Co-founder & Creative Director</p>
                 <div class="member-links">
                   <a href="tel:+917411242726" aria-label="Call Faisal"><i class="fa-solid fa-phone"></i></a>
-                  <a href="mailto:mdfaisal2699@gmail.com" aria-label="Email Faisal"><i class="fa-regular fa-envelope"></i></a>
                   <a href="https://wa.me/917411242726" target="_blank" aria-label="WhatsApp Faisal"><i class="fa-brands fa-whatsapp"></i></a>
                 </div>
               </div>
@@ -38,14 +37,13 @@
 
             <div class="team-member">
               <div class="member-avatar">
-                <img src="../assets/Hassan img.jpeg" alt="Hassan" />
+                <img src="../assets/Hassan img.jpeg" alt="Hassan Mohammed Nabeel, co-founder of Web Card" loading="lazy" />
               </div>
               <div class="member-details">
                 <h4>Hassan Mohammed Nabeel</h4>
-                <p class="member-role">Co-founder & CTO</p>
+                <p class="member-role">Co-founder & Lead Developer</p>
                 <div class="member-links">
                   <a href="tel:+917795077266" aria-label="Call Hassan"><i class="fa-solid fa-phone"></i></a>
-                  <a href="mailto:hassaninbox17@gmail.com" aria-label="Email Hassan"><i class="fa-regular fa-envelope"></i></a>
                   <a href="https://wa.me/917795077266" target="_blank" aria-label="WhatsApp Hassan"><i class="fa-brands fa-whatsapp"></i></a>
                 </div>
               </div>

@@ -42,10 +42,15 @@ export default {
 </script>
 
 <style>
-@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
 
 :root {
   --primary-color: #8b4789;
+  --plum-deep: #2a1028;
+  --maroon-deep: #4a1020;
+  --cream: #fffbf3;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Montserrat", sans-serif;
   --primary-light: #a876aa;
   --accent-gold: #d4af37;
   --accent-gold-light: #f4d03f;
@@ -79,7 +84,7 @@ body {
   font-family: "Montserrat", sans-serif;
   color: var(--text-dark);
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -143,5 +148,11 @@ a {
 
 #mainPage {
   animation: fadeInPage 0.5s ease-in;
+}
+html, body { overflow-x: clip; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent-gold); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
 </style>

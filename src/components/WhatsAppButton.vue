@@ -2,7 +2,7 @@
   <div class="whatsapp-container">
     <a
       href="https://wa.me/917411242726?text=Hi!%20I'm%20interested%20in%20creating%20a%20digital%20invitation%20for%20my%20special%20event.%20Can%20you%20help%20me?"
-      class="whatsapp-button"
+      class="whatsapp-button" aria-label="Chat with Web Card on WhatsApp"
       target="_blank"
       rel="noopener noreferrer"
     >
@@ -21,8 +21,8 @@ export default {
 <style scoped>
 .whatsapp-container {
   position: fixed;
-  bottom: 30px;
-  left: 30px;
+  bottom: calc(18px + env(safe-area-inset-bottom));
+  left: 18px;
   z-index: 1000;
 }
 
@@ -31,15 +31,14 @@ export default {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 65px;
-  height: 65px;
+  width: 54px;
+  height: 54px;
   background: linear-gradient(135deg, #25d366 0%, #20c75a 100%);
   color: #fff;
   border-radius: 50%;
   box-shadow: 0 5px 25px rgba(37, 211, 102, 0.4);
   text-decoration: none;
   transition: all 0.3s ease;
-  animation: pulse-whatsapp 2s infinite;
 }
 
 .whatsapp-button:hover {
@@ -48,13 +47,13 @@ export default {
 }
 
 .whatsapp-button i {
-  font-size: 32px;
+  font-size: 27px;
   margin: 0;
 }
 
 .tooltip-text {
   position: absolute;
-  left: 75px;
+  left: 64px;
   background: #2c2c2c;
   color: #fff;
   padding: 10px 16px;
@@ -81,7 +80,7 @@ export default {
 .whatsapp-button:hover .tooltip-text {
   opacity: 1;
   visibility: visible;
-  left: 80px;
+  left: 68px;
 }
 
 @keyframes pulse-whatsapp {
@@ -99,13 +98,13 @@ export default {
 /* Mobile Responsive */
 @media only screen and (max-width: 768px) {
   .whatsapp-container {
-    bottom: 20px;
-    left: 20px;
+    bottom: calc(14px + env(safe-area-inset-bottom));
+    left: 14px;
   }
 
   .whatsapp-button {
-    width: 55px;
-    height: 55px;
+    width: 50px;
+    height: 50px;
   }
 
   .whatsapp-button i {

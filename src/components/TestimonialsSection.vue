@@ -1,8 +1,8 @@
 <template>
   <section class="testimonials-section">
     <div class="container">
-      <h2 class="section-title">Loved by Couples Across India</h2>
-      <p class="section-subtitle">Don't just take our word for it - hear from our happy clients</p>
+      <h2 class="section-title">What couples tell us</h2>
+      <p class="section-subtitle">Real words from couples who shared their day with a Web Card invitation</p>
 
       <div class="testimonials-grid">
         <div class="testimonial-card" v-for="(testimonial, index) in displayedTestimonials" :key="index">
@@ -31,32 +31,24 @@
 
       <div class="stats-section">
         <div class="stat-item">
-          <div class="stat-icon">
-            <i class="fa-solid fa-heart"></i>
-          </div>
-          <h3>100+</h3>
-          <p>Happy Couples</p>
+          <div class="stat-icon"><i class="fa-solid fa-bolt"></i></div>
+          <h3>24–48 hrs</h3>
+          <p>From details to ready invitation</p>
         </div>
         <div class="stat-item">
-          <div class="stat-icon">
-            <i class="fa-solid fa-paper-plane"></i>
-          </div>
-          <h3>500+</h3>
-          <p>Invitations Sent</p>
+          <div class="stat-icon"><i class="fa-solid fa-language"></i></div>
+          <h3>3 languages</h3>
+          <p>English, ಕನ್ನಡ and हिंदी in one switch</p>
         </div>
         <div class="stat-item">
-          <div class="stat-icon">
-            <i class="fa-solid fa-star"></i>
-          </div>
-          <h3>4.9/5</h3>
-          <p>Average Rating</p>
+          <div class="stat-icon"><i class="fa-solid fa-eye"></i></div>
+          <h3>Preview first</h3>
+          <p>Approve your design before you pay</p>
         </div>
         <div class="stat-item">
-          <div class="stat-icon">
-            <i class="fa-solid fa-bolt"></i>
-          </div>
-          <h3>24-48hrs</h3>
-          <p>Delivery Time</p>
+          <div class="stat-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <h3>Bengaluru</h3>
+          <p>Real people on WhatsApp, not a call centre</p>
         </div>
       </div>
     </div>

@@ -41,16 +41,16 @@
           <div class="benefit-icon">
             <i class="fa-solid fa-indian-rupee-sign"></i>
           </div>
-          <h3>Pocket-Friendly</h3>
-          <p>Premium quality doesn't mean premium prices. Get stunning invitations that fit your budget perfectly</p>
+          <h3>Honest Pricing</h3>
+          <p>Plans from ₹1,499 with everything listed upfront. You approve the design preview before you pay a rupee</p>
         </div>
 
         <div class="benefit-card">
           <div class="benefit-icon">
             <i class="fa-solid fa-chart-line"></i>
           </div>
-          <h3>RSVP & Analytics</h3>
-          <p>Track RSVPs in real-time, manage guest lists effortlessly, and see who viewed your invitation with detailed analytics</p>
+          <h3>RSVP to Your WhatsApp</h3>
+          <p>Guests confirm in two taps and their reply lands directly in your WhatsApp — no dashboard, no app to check</p>
         </div>
       </div>
 

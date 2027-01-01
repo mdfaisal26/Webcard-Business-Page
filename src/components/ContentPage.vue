@@ -1,63 +1,59 @@
 <template>
-  <!-- Modern Hero Section -->
+  <!-- Cinematic Hero -->
   <div class="hero">
     <div class="hero-overlay"></div>
     <div class="hero-content">
-      <h1 class="hero-title animate-fade-in">
-        Your Story,<br class="mobile-break"> Beautifully Told
+      <p class="hero-kicker">Web Card · Bengaluru</p>
+      <h1 class="hero-title">
+        Digital wedding invitations<br />from <span class="hero-price">₹1,499</span>
       </h1>
-      <p class="hero-subtitle animate-fade-in-delay">
-        Create stunning digital wedding invitations that your guests will cherish forever
+      <p class="hero-subtitle">
+        A tap-to-open invitation with your photo, soft music, English / ಕನ್ನಡ / हिंदी,
+        countdown, venue maps and RSVP straight to your WhatsApp.
       </p>
-      <div class="hero-features animate-slide-up">
-        <div class="feature-badge">
-          <i class="fa-solid fa-qrcode"></i>
-          <span>QR Code Ready</span>
-        </div>
-        <div class="feature-badge">
-          <i class="fa-solid fa-clock"></i>
-          <span>24-48 Hours</span>
-        </div>
-        <div class="feature-badge">
-          <i class="fa-solid fa-palette"></i>
-          <span>Fully Custom</span>
-        </div>
-        <div class="feature-badge">
-          <i class="fa-solid fa-leaf"></i>
-          <span>Eco-Friendly</span>
-        </div>
-      </div>
-      <div class="hero-cta animate-slide-up-delay">
-        <a @click="scrollToPortfolio" class="btn-primary-large pulse">
-          <i class="fa-solid fa-images"></i> View Sample Invitation
+      <div class="hero-cta">
+        <a
+          href="https://aliya-weds-ranbir.netlify.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary-large"
+        >
+          <i class="fa-solid fa-play" aria-hidden="true"></i> View live demo
         </a>
-        <a href="https://wa.me/917411242726?text=Hi!%20I'm%20interested%20in%20creating%20a%20digital%20wedding%20invitation.%20Can%20you%20help%20me%20get%20started?" target="_blank" rel="noopener noreferrer" class="btn-secondary-large">
-          <i class="fa-brands fa-whatsapp"></i> Get Started Now
+        <a
+          href="https://wa.me/917411242726?text=Hi!%20I%27m%20interested%20in%20a%20digital%20wedding%20invitation.%20Please%20share%20the%20designs%20and%20prices."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-secondary-large"
+        >
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
         </a>
       </div>
-      <p class="trust-line animate-fade-in-late">
-        <i class="fa-solid fa-check-circle"></i> Trusted by 100+ happy couples across India
-      </p>
-    </div>
-    <div class="scroll-indicator">
-      <i class="fa-solid fa-chevron-down"></i>
+      <ul class="hero-badges">
+        <li><i class="fa-solid fa-bolt" aria-hidden="true"></i> Ready in 24–48 hours</li>
+        <li><i class="fa-solid fa-language" aria-hidden="true"></i> 3 languages</li>
+        <li><i class="fa-solid fa-qrcode" aria-hidden="true"></i> QR for printed cards</li>
+        <li><i class="fa-solid fa-eye" aria-hidden="true"></i> Preview before you pay</li>
+      </ul>
     </div>
   </div>
+
+  <FeatureShowcase />
 
   <section class="container content">
     <!-- Portfolio Section with Multiple Samples -->
     <div id="portfolio" class="portfolio-section">
-      <h2 class="section-title">Our Stunning Designs</h2>
-      <p class="section-subtitle">Every invitation tells a unique love story</p>
+      <h2 class="section-title">Real invitations, live right now</h2>
+      <p class="section-subtitle">Five real designs — tap any card and open exactly what your guests would see</p>
 
       <div :class="['portfolio-grid', { 'showAllSamples': showAllSamples }]">
         <div class="portfolio-card" v-for="(sample, index) in displayedSamples" :key="index">
           <div class="portfolio-image">
-            <img :src="sample.thumbnail" :alt="sample.name" />
+            <img :src="sample.thumbnail" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" />
             <div class="portfolio-overlay">
               <div class="overlay-content">
                 <h3>{{ sample.name }}</h3>
-                <p>{{ sample.category }}</p>
+                <p>{{ sample.couple }}</p>
                 <a :href="sample.link" target="_blank" class="btn-view-sample">
                   <i class="fa-solid fa-external-link-alt"></i> View Live Demo
                 </a>
@@ -66,25 +62,18 @@
           </div>
           <div class="portfolio-info">
             <h4>{{ sample.name }}</h4>
-            <span class="category-tag">{{ sample.category }}</span>
+            <p class="sample-blurb">{{ sample.blurb }}</p>
           </div>
         </div>
-      </div>
-
-      <div class="view-more-section" v-if="portfolioSamples.length > 4">
-        <button @click="showAllSamples = !showAllSamples" class="btn-view-more">
-          <i :class="showAllSamples ? 'fa-solid fa-chevron-up' : 'fa-solid fa-images'"></i>
-          {{ showAllSamples ? 'Show Less' : 'View More Samples' }}
-        </button>
       </div>
 
       <div class="portfolio-cta">
         <div class="cta-content">
           <h2>
             <i class="fa-solid fa-rocket"></i>
-            <span>Ready to Create Your Perfect Invitation?</span>
+            <span>Your date is coming. Your invitation can be ready in 48 hours.</span>
           </h2>
-          <p>Join hundreds of happy couples who chose digital</p>
+          <p>Engagement, birthday, housewarming or baby shower? We design for every celebration — ask us on WhatsApp</p>
           <a @click="scrollToContact" class="btn-secondary">
             <i class="fa-solid fa-paper-plane"></i>
             Start Your Journey
@@ -93,6 +82,8 @@
       </div>
     </div>
   </section>
+
+  <PricingSection />
 
   <!-- Testimonials Section -->
   <TestimonialsSection />
@@ -109,27 +100,26 @@ import EasySteps from "./EasySteps.vue";
 import WhyWedCard from "./WhyWedCard.vue";
 import TestimonialsSection from "./TestimonialsSection.vue";
 import portfolioSamples from "../data/portfolioSamples";
+import PricingSection from "./PricingSection.vue";
+import FeatureShowcase from "./FeatureShowcase.vue";
 
 export default {
   name: "ContentPage",
   components: {
     EasySteps,
     WhyWedCard,
-    TestimonialsSection
+    TestimonialsSection,
+    PricingSection,
+    FeatureShowcase
   },
   data() {
     return {
-      showAllSamples: false,
       portfolioSamples,
     };
   },
   computed: {
     displayedSamples() {
-      if (this.showAllSamples) {
-        return this.portfolioSamples;
-      }
-      // Show 4 on mobile, 6 on desktop - controlled by CSS grid
-      return this.portfolioSamples.slice(0, 6);
+      return this.portfolioSamples;
     }
   },
   methods: {
@@ -152,383 +142,175 @@ export default {
 </script>
 
 <style scoped>
-/* ========== Modern Hero Section ========== */
+/* ========== Cinematic Hero ========== */
 .hero {
   position: relative;
   background-image: url("../assets/Wed-bg.jpg");
   background-repeat: no-repeat;
   background-size: cover;
-  background-position: center center;
-  background-attachment: fixed;
-  min-height: 100vh;
-  height: 100vh;
+  background-position: center 30%;
+  min-height: min(92vh, 860px);
   display: flex;
   justify-content: center;
   align-items: center;
   text-align: center;
-  overflow: hidden;
+  overflow: clip;
 }
 
 .hero-overlay {
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(
-    135deg,
-    rgba(90, 45, 95, 0.62) 0%,
-    rgba(100, 45, 100, 0.68) 50%,
-    rgba(120, 85, 25, 0.55) 100%
-  );
+  inset: 0;
+  background:
+    radial-gradient(ellipse 70% 55% at 50% 42%, rgba(212, 175, 55, 0.16), transparent 70%),
+    linear-gradient(180deg, rgba(29, 10, 28, 0.72) 0%, rgba(42, 16, 40, 0.66) 45%, rgba(29, 10, 28, 0.92) 100%);
   z-index: 1;
 }
 
 .hero-content {
   position: relative;
   z-index: 2;
-  max-width: 1000px;
-  padding: 0 40px 100px;
+  max-width: 920px;
+  padding: 120px 24px 72px;
+}
+
+.hero-kicker {
+  color: #f0d48a;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin: 0 0 20px;
 }
 
 .hero-title {
-  font-size: 72px;
-  font-weight: 900;
-  color: #fff;
-  margin-bottom: 28px;
-  line-height: 1.1;
-  text-shadow:
-    0 5px 25px rgba(0, 0, 0, 0.6),
-    0 3px 12px rgba(0, 0, 0, 0.5),
-    0 1px 5px rgba(0, 0, 0, 0.4);
-  letter-spacing: -1px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(42px, 7.2vw, 76px);
+  font-weight: 600;
+  color: #fdf6ec;
+  margin: 0 0 22px;
+  line-height: 1.12;
+  text-shadow: 0 4px 28px rgba(0, 0, 0, 0.55);
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+.hero-price {
+  color: #f0d48a;
   white-space: nowrap;
 }
 
-.mobile-break {
-  display: none;
-}
-
 .hero-subtitle {
-  font-size: 23px;
-  color: #fff;
-  margin-bottom: 50px;
+  font-size: clamp(16.5px, 2.4vw, 20px);
+  color: rgba(253, 246, 236, 0.92);
+  margin: 0 auto 38px;
   font-weight: 500;
-  line-height: 1.55;
-  opacity: 1;
-  text-shadow:
-    0 4px 16px rgba(0, 0, 0, 0.6),
-    0 2px 10px rgba(0, 0, 0, 0.5),
-    0 1px 4px rgba(0, 0, 0, 0.4);
-  max-width: 780px;
-  margin-left: auto;
-  margin-right: auto;
-  background: linear-gradient(90deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.2));
-  padding: 12px 28px;
-  border-radius: 12px;
-  backdrop-filter: blur(8px);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  display: inline-block;
-}
-
-.hero-features {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-  max-width: 800px;
-  margin: 0 auto 55px;
-}
-
-.feature-badge {
-  background: linear-gradient(145deg, rgba(70, 30, 75, 0.55), rgba(70, 30, 75, 0.42));
-  backdrop-filter: blur(16px);
-  border: 1.5px solid rgba(255, 255, 255, 0.65);
-  padding: 14px 18px;
-  border-radius: 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  color: #fff;
-  font-size: 13px;
-  font-weight: 700;
-  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-  text-align: center;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
-  box-shadow:
-    0 6px 20px rgba(0, 0, 0, 0.25),
-    0 2px 6px rgba(0, 0, 0, 0.18),
-    inset 0 2px 4px rgba(255, 255, 255, 0.2);
-  letter-spacing: 0.3px;
-  position: relative;
-  overflow: hidden;
-}
-
-.feature-badge::before {
-  content: '';
-  position: absolute;
-  top: -50%;
-  left: -50%;
-  width: 200%;
-  height: 200%;
-  background: linear-gradient(
-    45deg,
-    transparent,
-    rgba(255, 255, 255, 0.1),
-    transparent
-  );
-  transform: rotate(45deg);
-  transition: all 0.6s ease;
-}
-
-.feature-badge:hover::before {
-  left: 100%;
-}
-
-.feature-badge:hover {
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.5));
-  transform: translateY(-5px) scale(1.02);
-  box-shadow:
-    0 12px 35px rgba(0, 0, 0, 0.4),
-    0 5px 12px rgba(0, 0, 0, 0.3),
-    inset 0 2px 6px rgba(255, 255, 255, 0.25);
-  border-color: rgba(255, 255, 255, 0.9);
-}
-
-.feature-badge i {
-  font-size: 26px;
-  margin: 0;
-  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.35));
-  animation: icon-float 3s ease-in-out infinite;
-}
-
-.feature-badge:hover i {
-  transform: scale(1.08);
-  filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.45));
-}
-
-@keyframes icon-float {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-3px);
-  }
+  line-height: 1.65;
+  max-width: 680px;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
 }
 
 .hero-cta {
   display: flex;
   justify-content: center;
-  gap: 20px;
+  gap: 14px;
   flex-wrap: wrap;
-  margin-bottom: 38px;
+  margin-bottom: 34px;
 }
 
 .btn-primary-large,
 .btn-secondary-large {
-  padding: 21px 48px;
-  font-size: 17px;
+  min-height: 54px;
+  padding: 15px 32px;
+  font-size: 16.5px;
   font-weight: 700;
-  border-radius: 50px;
+  border-radius: 999px;
   text-decoration: none;
   display: inline-flex;
   align-items: center;
-  gap: 11px;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  justify-content: center;
+  gap: 10px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
   cursor: pointer;
-  border: none;
-  font-family: "Montserrat", sans-serif;
-  white-space: nowrap;
-  letter-spacing: 0.4px;
 }
 
 .btn-primary-large {
-  background: linear-gradient(135deg, #b888ba 0%, #a876aa 50%, #8b4789 100%);
-  color: #fff;
-  box-shadow:
-    0 14px 45px rgba(168, 118, 170, 0.6),
-    0 5px 16px rgba(0, 0, 0, 0.3),
-    inset 0 1px 2px rgba(255, 255, 255, 0.15);
-  border: 2px solid rgba(255, 255, 255, 0.3);
+  background: #d4af37;
+  color: #33122f;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.4);
 }
 
-.btn-primary-large:hover {
-  transform: translateY(-4px);
-  box-shadow:
-    0 18px 60px rgba(168, 118, 170, 0.75),
-    0 7px 22px rgba(0, 0, 0, 0.35),
-    inset 0 1px 3px rgba(255, 255, 255, 0.2);
-  background: linear-gradient(135deg, #c898ca 0%, #b888ba 50%, #9b5799 100%);
-}
-
-.btn-primary-large i {
-  font-size: 18px;
-  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
-}
-
-.btn-secondary-large i {
-  font-size: 19px;
-  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.2));
+.btn-primary-large:hover,
+.btn-primary-large:focus-visible {
+  background: #e3c25c;
+  color: #33122f;
 }
 
 .btn-secondary-large {
-  background: rgba(255, 255, 255, 0.18);
-  backdrop-filter: blur(14px);
+  background: #25a35a;
   color: #fff;
-  border: 2.5px solid rgba(255, 255, 255, 0.65);
-  box-shadow:
-    0 8px 28px rgba(0, 0, 0, 0.2),
-    0 3px 10px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.4);
 }
 
-.btn-secondary-large:hover {
-  background: rgba(255, 255, 255, 1);
-  color: #8b4789;
-  transform: translateY(-4px);
-  border-color: rgba(255, 255, 255, 1);
-  box-shadow:
-    0 12px 40px rgba(255, 255, 255, 0.5),
-    0 5px 15px rgba(0, 0, 0, 0.2);
+.btn-secondary-large:hover,
+.btn-secondary-large:focus-visible {
+  background: #1e8c4c;
+  color: #fff;
 }
 
-.trust-line {
-  color: #fff;
-  font-size: 16px;
-  opacity: 1;
+.btn-primary-large:active,
+.btn-secondary-large:active {
+  transform: scale(0.98);
+}
+
+.hero-badges {
+  list-style: none;
   display: flex;
-  align-items: center;
+  flex-wrap: wrap;
   justify-content: center;
-  gap: 12px;
-  text-shadow:
-    0 3px 10px rgba(0, 0, 0, 0.5),
-    0 2px 6px rgba(0, 0, 0, 0.4);
-  font-weight: 600;
-  letter-spacing: 0.3px;
-  background: rgba(0, 0, 0, 0.15);
-  padding: 10px 24px;
-  border-radius: 30px;
-  display: inline-flex;
-  backdrop-filter: blur(8px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.trust-line i {
-  color: #f4d03f;
+  gap: 10px 26px;
+  padding: 0;
   margin: 0;
-  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.5));
-  font-size: 20px;
-  animation: pulse-subtle 2s ease-in-out infinite;
+  color: rgba(253, 246, 236, 0.9);
+  font-size: 14.5px;
+  font-weight: 500;
 }
 
-@keyframes pulse-subtle {
-  0%, 100% {
-    transform: scale(1);
+.hero-badges i {
+  color: #f0d48a;
+  margin-right: 7px;
+}
+
+.sample-blurb {
+  font-size: 13.5px;
+  color: #666;
+  margin: 4px 0 0;
+  line-height: 1.45;
+}
+
+@media (max-width: 560px) {
+  .hero {
+    min-height: auto;
   }
-  50% {
-    transform: scale(1.15);
+
+  .hero-content {
+    padding: 104px 20px 56px;
   }
-}
 
-.scroll-indicator {
-  position: absolute;
-  bottom: 40px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 2;
-  animation: bounce 2s infinite;
-  background: rgba(255, 255, 255, 0.12);
-  padding: 12px 18px;
-  border-radius: 50px;
-  backdrop-filter: blur(8px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.scroll-indicator i {
-  color: #fff;
-  font-size: 28px;
-  opacity: 0.9;
-  margin: 0;
-  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.5));
-}
-
-/* ========== Animations ========== */
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(15px);
+  .hero-cta a {
+    flex: 1 1 100%;
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
+
+  .hero-badges {
+    gap: 8px 18px;
+    font-size: 13.5px;
   }
 }
 
-@keyframes slideUp {
-  from {
-    opacity: 0;
-    transform: translateY(25px);
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary-large,
+  .btn-secondary-large {
+    transition: none;
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes bounce {
-  0%,
-  20%,
-  50%,
-  80%,
-  100% {
-    transform: translateX(-50%) translateY(0);
-  }
-  40% {
-    transform: translateX(-50%) translateY(-15px);
-  }
-  60% {
-    transform: translateX(-50%) translateY(-10px);
-  }
-}
-
-@keyframes pulse {
-  0% {
-    box-shadow: 0 14px 45px rgba(168, 118, 170, 0.6);
-  }
-  50% {
-    box-shadow: 0 18px 60px rgba(168, 118, 170, 0.8);
-  }
-  100% {
-    box-shadow: 0 14px 45px rgba(168, 118, 170, 0.6);
-  }
-}
-
-.animate-fade-in {
-  animation: fadeIn 0.6s ease-out forwards;
-}
-
-.animate-fade-in-delay {
-  animation: fadeIn 0.6s ease-out 0.2s forwards;
-  opacity: 0;
-}
-
-.animate-slide-up {
-  animation: slideUp 0.6s ease-out 0.4s forwards;
-  opacity: 0;
-}
-
-.animate-slide-up-delay {
-  animation: slideUp 0.6s ease-out 0.6s forwards;
-  opacity: 0;
-}
-
-.animate-fade-in-late {
-  animation: fadeIn 0.6s ease-out 0.8s forwards;
-  opacity: 0;
-}
-
-.pulse {
-  animation: pulse 2s infinite;
 }
 
 /* ========== Portfolio Section ========== */
@@ -543,6 +325,7 @@ export default {
 }
 
 .section-title {
+  font-family: "Playfair Display", Georgia, serif;
   font-size: 48px;
   font-weight: 700;
   text-align: center;
@@ -1093,5 +876,15 @@ export default {
   .portfolio-grid {
     grid-template-columns: repeat(3, 1fr);
   }
+}
+
+/* Hero final overrides (win over legacy responsive rules above) */
+.hero .btn-primary-large { background: #d4af37 !important; color: #33122f !important; border: none !important; max-width: 340px; font-size: 16px; }
+.hero .btn-secondary-large { background: #25a35a !important; color: #fff !important; border: none !important; max-width: 340px; font-size: 16px; }
+.hero .hero-subtitle { background: none; border: none; backdrop-filter: none; padding: 0; }
+@media (max-width: 768px) {
+  .hero-overlay { background: linear-gradient(180deg, rgba(29,10,28,0.78) 0%, rgba(42,16,40,0.72) 45%, rgba(29,10,28,0.94) 100%); }
+  .hero .hero-title { font-size: clamp(38px, 11vw, 48px); white-space: normal; margin-bottom: 18px; }
+  .hero .hero-subtitle { font-size: 16.5px; margin-bottom: 30px; }
 }
 </style>

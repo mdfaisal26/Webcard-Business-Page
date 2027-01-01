@@ -15,6 +15,7 @@
         <ul :class="['nav-menu', { open: menuOpen }]">
           <li><a v-on:click="handleNavClick('mainPage')" class="nav-link">Home</a></li>
           <li><router-link @click="closeMenu" to="/portfolio" class="nav-link">Our Work</router-link></li>
+          <li><a v-on:click="handleNavClick('pricing')" class="nav-link">Pricing</a></li>
           <li><router-link v-on:click="handleNavClick('aboutUsContainer')" to="/about" class="nav-link">About</router-link></li>
           <li><router-link @click="closeMenu" to="/FAQ" class="nav-link">FAQ</router-link></li>
           <li class="cta-nav">
@@ -73,6 +74,7 @@ export default {
 <style scoped>
 .emptyHeader {
   height: 80px;
+  background: #2a1028;
 }
 
 /* ========== Modern Navigation ========== */
@@ -88,7 +90,7 @@ export default {
 }
 
 .nav.bg-dark {
-  background: linear-gradient(135deg, rgba(139, 71, 137, 0.9) 0%, rgba(212, 175, 55, 0.8) 100%);
+  background: linear-gradient(135deg, rgba(42, 16, 40, 0.96) 0%, rgba(74, 16, 32, 0.94) 100%); border-bottom: 1px solid rgba(212, 175, 55, 0.45);
   backdrop-filter: blur(10px);
 }
 

@@ -43,28 +43,44 @@ export default {
       activeFaq: 0,
       faqItems: [
         {
-          question: "What kind of invites can I create at Web Card?",
-          answer: "We offer digital invitations for wedding, anniversary, engagement, birthday, housewarming, and baby shower, as well as baby birth announcements."
+          question: "How much does a Web Card invitation cost?",
+          answer: "Essential is ₹1,499, Signature is ₹2,999 (launch price, regularly ₹4,999) and Royal is ₹5,999. One payment, no per-guest charges. Add-ons if you need them: urgent 24-hour delivery ₹799, an extra function ₹299, and a matching video invite ₹999."
         },
         {
-          question: "Can I change the default pictures on the theme?",
-          answer: "Absolutely! It's your website, so you can put as many photos on it as you want."
+          question: "When and how do I pay?",
+          answer: "You pay only after you approve your design preview — no advance needed to see it. We accept UPI, so paying takes a minute from any UPI app."
         },
         {
-          question: "Can I customize my invite?",
-          answer: "Yes. If you are creating an e-invitation, you can choose from one of our many templates and customize it by adding your details and information."
+          question: "What do you need from me to start?",
+          answer: "Just message us on WhatsApp with your names, event dates and venues, and 8–15 favourite photos. We will guide you step by step — most couples finish sharing details in one chat."
         },
         {
-          question: "How can I share my e-invitation with my friends?",
-          answer: "Once you have created your invite, you will get an option of sharing it with your friends and family via a QR code, which will redirect to your wedding card website. You can also use this option to share the invite on WhatsApp."
+          question: "How long does it take?",
+          answer: "24–48 hours from when we receive your details and photos. Need it faster? Urgent 24-hour delivery is available as an add-on, and the Royal plan includes priority delivery."
         },
         {
-          question: "Is this service charged?",
-          answer: "Yes, our service does have a charge, but we make sure it's pocket-friendly. We offer personalized invitations that fit your budget without compromising on quality."
+          question: "Can I make changes after seeing the preview?",
+          answer: "Yes — two free revision rounds are included in every plan, so names, dates, photos and colours can be corrected before anything goes to your guests."
         },
         {
-          question: "For how long can I keep my website live?",
-          answer: "Your website will remain live for 2 weeks post your event date. If you wish to extend this duration, you can purchase the post-event website option for affordable price, providing an additional 6 months of access post the event. "
+          question: "Which languages can my invitation be in?",
+          answer: "Signature and Royal invitations switch between English, ಕನ್ನಡ and हिंदी with one tap — every word changes, so elders can read it comfortably in their language."
+        },
+        {
+          question: "How do guests RSVP?",
+          answer: "Guests tap the RSVP button, fill in their name and who is coming, and the reply lands directly in your WhatsApp. No app, no dashboard to check."
+        },
+        {
+          question: "How do I share it with guests?",
+          answer: "You get one clean link to forward on WhatsApp, plus a QR code you can print on your traditional card. Guests scan or tap — nothing to install."
+        },
+        {
+          question: "How long does my invitation stay live?",
+          answer: "Essential stays live till 1 month after your event, Signature for 6 months, and Royal for a full year — so family can revisit your photos and story long after the day."
+        },
+        {
+          question: "Can you design for engagement, birthday or housewarming?",
+          answer: "Yes. Along with weddings, we design custom invitations for engagements, birthdays, housewarmings, baby showers and anniversaries. Message us on WhatsApp with your celebration and we will share ideas and pricing."
         }
       ]
     };

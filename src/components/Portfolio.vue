@@ -2,8 +2,8 @@
   <div id="portfolioContainer">
     <section class="portfolio-hero">
       <div class="portfolio-hero-content">
-        <h1 class="animate-fade-in">Our Work Gallery</h1>
-        <p class="animate-fade-in-delay">Beautiful invitations crafted with love for celebrations across India</p>
+        <h1>Real invitations, live right now</h1>
+        <p>Five live designs. Open any of them — that is exactly what your guests will see</p>
       </div>
     </section>
 
@@ -22,11 +22,11 @@
       <div class="portfolio-grid-full">
         <div class="portfolio-card-full" v-for="(sample, index) in filteredSamples" :key="index">
           <div class="portfolio-image-full">
-            <img :src="sample.thumbnail" :alt="sample.name" />
+            <img :src="sample.thumbnail" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" />
             <div class="portfolio-overlay-full">
               <div class="overlay-content-full">
                 <h3>{{ sample.name }}</h3>
-                <p>{{ sample.category }}</p>
+                <p>{{ sample.couple }}</p>
                 <a :href="sample.link" target="_blank" class="btn-view-live">
                   <i class="fa-solid fa-eye"></i> View Live Demo
                 </a>
@@ -35,25 +35,18 @@
           </div>
           <div class="portfolio-info-full">
             <h4>{{ sample.name }}</h4>
-            <span class="category-tag-full">{{ sample.category }}</span>
+            <p class="sample-blurb-full">{{ sample.blurb }}</p>
           </div>
         </div>
-      </div>
-
-      <div class="view-more-portfolio" v-if="portfolioSamples.length > 6">
-        <button @click="showAllSamples = !showAllSamples" class="btn-view-more-portfolio">
-          <i :class="showAllSamples ? 'fa-solid fa-chevron-up' : 'fa-solid fa-images'"></i>
-          {{ showAllSamples ? 'Show Less' : 'View More Samples' }}
-        </button>
       </div>
 
       <div class="cta-section-portfolio">
         <div class="cta-content-portfolio">
           <h2>
             <i class="fa-solid fa-heart"></i>
-            <span>Love What You See?</span>
+            <span>Engagement, birthday or housewarming?</span>
           </h2>
-          <p>Let's create something beautiful for your special day</p>
+          <p>We design custom invitations for every celebration — tell us yours on WhatsApp</p>
           <a href="https://wa.me/917411242726?text=Hi!%20I%20loved%20your%20portfolio%20designs.%20I'd%20like%20to%20discuss%20creating%20a%20custom%20invitation%20for%20my%20event." target="_blank" rel="noopener noreferrer" class="btn-contact-portfolio">
             <i class="fa-brands fa-whatsapp"></i> Get In Touch
           </a>
@@ -70,9 +63,8 @@ export default {
   name: "PortfolioPage",
   data() {
     return {
-      showAllSamples: false,
       selectedCategory: "All",
-      categories: ["All", "Wedding", "Engagement", "Anniversary"],
+      categories: ["All", ...new Set(portfolioSamples.map(s => s.category))],
       portfolioSamples,
     };
   },
@@ -82,7 +74,7 @@ export default {
       if (this.selectedCategory !== "All") {
         filtered = this.portfolioSamples.filter(sample => sample.category === this.selectedCategory);
       }
-      return this.showAllSamples ? filtered : filtered.slice(0, 6);
+      return filtered;
     }
   },
   methods: {
@@ -521,4 +513,5 @@ export default {
     padding: 12px 25px;
   }
 }
+.sample-blurb-full { font-size: 13.5px; color: #666; margin: 4px 0 0; line-height: 1.45; }
 </style>

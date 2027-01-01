@@ -1,58 +1,45 @@
 // Single source of truth for design samples shown on Home and Our Work.
+// Only real, live demos — every card opens exactly what its name and cover show.
 const portfolioSamples = [
   {
     name: "Royal Plum Cinematic",
+    couple: "Aliya & Ranbir",
     category: "Wedding",
-    thumbnail: require("../assets/CarousalPics/1.jpg"),
+    blurb: "Tap-to-open cover, music, three languages and WhatsApp RSVP",
+    thumbnail: "https://aliya-weds-ranbir.netlify.app/og-image.jpg",
     link: "https://aliya-weds-ranbir.netlify.app/"
   },
   {
     name: "Royal Maroon Cinematic",
+    couple: "Aarav & Meera",
     category: "Wedding",
+    blurb: "Maroon and gold cinematic cover with scratch reveal and countdown",
     thumbnail: "https://aarav-and-meera.netlify.app/og-image.jpg",
     link: "https://aarav-and-meera.netlify.app/"
   },
   {
-    name: "Royal Elegance",
+    name: "Classic Royal",
+    couple: "Ranbir & Aliya",
     category: "Wedding",
+    blurb: "Our original full-feature invitation, coded line by line",
     thumbnail: require("../assets/CarousalPics/2.jpg"),
     link: "https://ranbir-weds-aliya.netlify.app/"
   },
   {
-    name: "Modern Romance",
+    name: "Cream & Brown Classic",
+    couple: "Web Card sample",
     category: "Wedding",
+    blurb: "A clean, photo-led card design for a traditional celebration",
     thumbnail: require("../assets/CarousalPics/3.jpg"),
     link: "https://webcard-2.netlify.app/"
   },
   {
     name: "Traditional Charm",
+    couple: "Meenaz & Nabeela",
     category: "Wedding",
+    blurb: "A warm traditional design with events, gallery and maps",
     thumbnail: require("../assets/CarousalPics/4.jpg"),
     link: "https://meenaz-weds-nabeela.netlify.app/"
-  },
-  {
-    name: "Floral Dreams",
-    category: "Wedding",
-    thumbnail: require("../assets/CarousalPics/5.jpg"),
-    link: "https://ranbir-weds-aliya.netlify.app/"
-  },
-  {
-    name: "Golden Celebration",
-    category: "Engagement",
-    thumbnail: require("../assets/CarousalPics/6.webp"),
-    link: "https://webcard-2.netlify.app/"
-  },
-  {
-    name: "Vintage Love",
-    category: "Anniversary",
-    thumbnail: require("../assets/CarousalPics/7.webp"),
-    link: "https://meenaz-weds-nabeela.netlify.app/"
-  },
-  {
-    name: "Eternal Bond",
-    category: "Wedding",
-    thumbnail: require("../assets/CarousalPics/8.webp"),
-    link: "https://aliya-weds-ranbir.netlify.app/"
   }
 ];
 

@@ -1,0 +1,333 @@
+<template>
+  <section id="pricing" class="pricing-section">
+    <div class="container">
+      <h2 class="pricing-title">Simple, honest pricing</h2>
+      <p class="pricing-subtitle">
+        One payment, no per-guest charges. You approve the design preview before you pay.
+      </p>
+
+      <div class="pricing-grid">
+        <article
+          v-for="plan in plans"
+          :key="plan.name"
+          :class="['plan-card', { 'plan-featured': plan.featured }]"
+        >
+          <p v-if="plan.featured" class="plan-badge">Most loved</p>
+          <h3 class="plan-name">{{ plan.name }}</h3>
+          <p class="plan-for">{{ plan.forWhom }}</p>
+          <p class="plan-price">
+            <span v-if="plan.was" class="plan-was">₹{{ plan.was }}</span>
+            <span class="plan-amount">₹{{ plan.price }}</span>
+          </p>
+          <p v-if="plan.note" class="plan-note">{{ plan.note }}</p>
+          <ul class="plan-features">
+            <li v-for="feature in plan.features" :key="feature">
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+              <span>{{ feature }}</span>
+            </li>
+          </ul>
+          <a
+            :href="plan.whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+            :class="['plan-cta', { 'plan-cta-featured': plan.featured }]"
+          >
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            Start with {{ plan.name }}
+          </a>
+        </article>
+      </div>
+
+      <p class="pricing-addons">
+        Add-ons: urgent 24-hour delivery ₹799 · extra function ₹299 · matching video invite ₹999
+      </p>
+      <p class="pricing-payment">
+        <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>
+        UPI accepted. Pay only after you approve your design preview — no advance needed to see it.
+      </p>
+    </div>
+  </section>
+</template>
+
+<script>
+const WA = "https://wa.me/917411242726?text=";
+const planLink = (plan, price) =>
+  WA +
+  encodeURIComponent(
+    `Hi! I'm interested in the ${plan} plan (₹${price}) for my digital invitation. Can you share the next steps?`
+  );
+
+export default {
+  name: "PricingSection",
+  data() {
+    return {
+      plans: [
+        {
+          name: "Essential",
+          price: "1,499",
+          forWhom: "A beautiful invitation, ready to share",
+          whatsapp: planLink("Essential", "1,499"),
+          features: [
+            "Choose from our live designs",
+            "All your events with venue maps",
+            "Photo gallery of your story",
+            "Live countdown to the big day",
+            "QR code for printed cards",
+            "Share on WhatsApp in one tap",
+            "Live till 1 month after your event"
+          ]
+        },
+        {
+          name: "Signature",
+          price: "2,999",
+          was: "4,999",
+          note: "Launch price",
+          featured: true,
+          forWhom: "The full Web Card experience guests remember",
+          whatsapp: planLink("Signature", "2,999"),
+          features: [
+            "Everything in Essential",
+            "Soft wedding music on open",
+            "English, ಕನ್ನಡ and हिंदी switch",
+            "RSVP straight to your WhatsApp",
+            "Scratch-to-reveal date",
+            "Add-to-calendar for guests",
+            "Call-the-family button for lost guests",
+            "Live for 6 months after your event"
+          ]
+        },
+        {
+          name: "Royal",
+          price: "5,999",
+          forWhom: "A cinematic design made only for you",
+          whatsapp: planLink("Royal", "5,999"),
+          features: [
+            "Everything in Signature",
+            "Custom cinematic design in your colours",
+            "Priority delivery within 24 hours",
+            "Matching video invitation included",
+            "Extra revision rounds till it feels right",
+            "Live for 1 full year after your event"
+          ]
+        }
+      ]
+    };
+  }
+};
+</script>
+
+<style scoped>
+.pricing-section {
+  background: linear-gradient(180deg, #2a1028 0%, #3d1638 55%, #2a1028 100%);
+  color: #fdf6ec;
+  padding: 88px 0 80px;
+}
+
+.pricing-section .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+
+.pricing-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 600;
+  text-align: center;
+  margin: 0 0 12px;
+  overflow-wrap: break-word;
+}
+
+.pricing-subtitle {
+  text-align: center;
+  color: rgba(253, 246, 236, 0.82);
+  font-size: 17px;
+  max-width: 560px;
+  margin: 0 auto 48px;
+  line-height: 1.6;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.plan-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 251, 243, 0.06);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 20px;
+  padding: 36px 28px 28px;
+}
+
+.plan-featured {
+  background: #fffbf3;
+  color: #33122f;
+  border-color: #d4af37;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.plan-badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #d4af37;
+  color: #33122f;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 5px 16px;
+  border-radius: 999px;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.plan-name {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 26px;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+
+.plan-for {
+  font-size: 14.5px;
+  opacity: 0.85;
+  margin: 0 0 20px;
+  line-height: 1.5;
+}
+
+.plan-price {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0;
+}
+
+.plan-was {
+  font-size: 18px;
+  text-decoration: line-through;
+  opacity: 0.55;
+}
+
+.plan-amount {
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.plan-note {
+  color: #a97b12;
+  font-weight: 600;
+  font-size: 13.5px;
+  margin: 2px 0 0;
+}
+
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 28px;
+  display: grid;
+  gap: 11px;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.plan-features li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.plan-features i {
+  color: #d4af37;
+  font-size: 13px;
+  margin-top: 4px;
+  flex: none;
+}
+
+.plan-featured .plan-features i {
+  color: #8b4789;
+}
+
+.plan-cta {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 50px;
+  padding: 13px 20px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(212, 175, 55, 0.8);
+  color: #fdf6ec;
+  font-weight: 600;
+  font-size: 15.5px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.plan-cta:hover,
+.plan-cta:focus-visible {
+  background: rgba(212, 175, 55, 0.18);
+  color: #fff;
+}
+
+.plan-cta-featured {
+  background: #25a35a;
+  border-color: #25a35a;
+  color: #fff;
+}
+
+.plan-cta-featured:hover,
+.plan-cta-featured:focus-visible {
+  background: #1e8c4c;
+  color: #fff;
+}
+
+.plan-cta:active {
+  transform: scale(0.98);
+}
+
+.pricing-addons {
+  text-align: center;
+  margin: 40px auto 0;
+  font-size: 15px;
+  color: rgba(253, 246, 236, 0.85);
+}
+
+.pricing-payment {
+  text-align: center;
+  margin: 12px auto 0;
+  font-size: 15px;
+  color: #f0d48a;
+  font-weight: 500;
+}
+
+.pricing-payment i {
+  margin-right: 7px;
+}
+
+@media (max-width: 900px) {
+  .pricing-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 440px;
+  }
+
+  .plan-featured {
+    order: -1;
+  }
+
+  .pricing-section {
+    padding: 64px 0 72px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plan-cta {
+    transition: none;
+  }
+}
+</style>

@@ -12,13 +12,13 @@
         <div class="team-card animate-slide-in-left">
           <div class="team-image-wrapper">
             <div class="team-image">
-              <img src="../assets/Faisal img.jpeg" alt="Faisal - Co-founder & CEO" />
+              <img src="../assets/Faisal img.jpeg" alt="Mohammed Faisal, co-founder of Web Card" loading="lazy" />
             </div>
           </div>
           <div class="team-content">
             <h2>Mohammed Faisal</h2>
-            <p class="role">Co-founder & CEO</p>
-            <p class="bio">Weekday coder, weekend entrepreneur. Passionate about building digital solutions that make celebrations memorable. Leading Web Card with a vision to transform how India celebrates special moments.</p>
+            <p class="role">Co-founder & Creative Director</p>
+            <p class="bio">Faisal designs and hand-codes every Web Card invitation himself — the covers, the music, the little details guests remember. When you message us, you talk to the person building your invitation.</p>
             <div class="social-links">
               <a href="https://instagram.com/md_faisal_26?igshid=NzZlODBkYWE4Ng==" target="_blank" aria-label="Instagram">
                 <i class="fa-brands fa-instagram"></i>
@@ -36,13 +36,13 @@
         <div class="team-card animate-slide-in-right">
           <div class="team-image-wrapper">
             <div class="team-image">
-              <img src="../assets/Hassan img.jpeg" alt="Hassan - Co-founder & CTO" />
+              <img src="../assets/Hassan img.jpeg" alt="Hassan Mohammed Nabeel, co-founder of Web Card" loading="lazy" />
             </div>
           </div>
           <div class="team-content">
             <h2>Hassan Mohammed Nabeel</h2>
-            <p class="role">Co-founder & CTO</p>
-            <p class="bio">Tech enthusiast and food lover (Zomato's best customer!). Architecting the technical excellence behind Web Card's beautiful invitations. Ensuring every invitation is pixel-perfect and lightning-fast.</p>
+            <p class="role">Co-founder & Lead Developer</p>
+            <p class="bio">Hassan builds the technology behind Web Card, making sure every invitation loads fast on any phone and every button, map and RSVP works exactly as your guests expect.</p>
             <div class="social-links">
               <a href="https://instagram.com/hassan.hmn?igshid=NzZlODBkYWE4Ng==" target="_blank" aria-label="Instagram">
                 <i class="fa-brands fa-instagram"></i>
