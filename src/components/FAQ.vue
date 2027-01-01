@@ -47,8 +47,8 @@ export default {
           answer: "Essential is ₹1,499, Signature is ₹2,999 (launch price, regularly ₹4,999) and Royal is ₹5,999. One payment, no per-guest charges. Add-ons if you need them: your own .com domain ₹1,299, urgent 24-hour delivery ₹799, an extra function ₹299, and a matching video invite ₹999."
         },
         {
-          question: "Which design comes in which plan?",
-          answer: "Essential (₹1,499) includes Traditional Charm and Cream & Brown Classic. Signature (₹2,999 launch) includes Royal Plum Cinematic and Classic Royal — the full cinematic experience with music, three languages and scratch reveal. Royal (₹5,999) includes our flagship Royal Maroon Cinematic or a fully custom design made only for you. Love the Royal Maroon look but prefer the Signature price? Royal Plum gives you the same cinematic tap-to-open feel in Signature."
+          question: "Which design comes in which plan — and what’s the difference?",
+          answer: "Every plan includes tap-to-open with soft music, English, ಕನ್ನಡ and हिंदी, countdown with scratch-to-reveal date, events with maps, gallery, WhatsApp RSVP and a QR code for your printed card. Essential (₹1,499) gives you our elegant Traditional Charm and Cream & Brown Classic designs, live till 2 months after your event. Signature (₹2,999 launch) adds our cinematic Royal Plum and Classic Royal designs with an Our Story section and premium storytelling layout, live for 6 months. Royal (₹5,999) adds our flagship Royal Maroon Cinematic or a fully bespoke design in your colours, with priority delivery, a matching video invitation included, and a full year live. Love the Royal Maroon look but prefer the Signature price? Royal Plum gives you the same cinematic feel in Signature."
         },
         {
           question: "When and how do I pay?",
@@ -72,7 +72,7 @@ export default {
         },
         {
           question: "Which languages can our invitation be in?",
-          answer: "Signature and Royal invitations switch between English, ಕನ್ನಡ and हिंदी with one tap — every word changes, so elders can read it comfortably in their own language."
+          answer: "Every plan — Essential, Signature and Royal — switches between English, ಕನ್ನಡ and हिंदी with one tap. Every word changes, so elders can read it comfortably in their own language."
         },
         {
           question: "We don't want to show our photos. Is that okay?",

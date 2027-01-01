@@ -78,15 +78,18 @@ export default {
         {
           name: "Essential",
           price: "1,499",
-          forWhom: "A beautiful invitation, ready to share",
+          forWhom: "Elegant designs with every essential feature",
           designs: "Traditional Charm · Cream & Brown Classic",
           whatsapp: planLink("Essential", "1,499"),
           features: [
-            "Choose from our live designs",
+            "Elegant, timeless designs",
+            "Tap-to-open cover with soft music",
+            "English, ಕನ್ನಡ & हिंदी — one tap",
+            "Countdown + scratch-to-reveal date",
             "All your events with venue maps",
-            "Photo gallery of your story",
-            "Live countdown to the big day",
-            "QR code for printed cards",
+            "Photo gallery",
+            "RSVP straight to your WhatsApp",
+            "QR code for your printed card",
             "Share on WhatsApp in one tap",
             "Live till 2 months after your event"
           ]
@@ -97,18 +100,16 @@ export default {
           was: "4,999",
           note: "Launch price",
           featured: true,
-          forWhom: "The full Web Card experience guests remember",
+          forWhom: "Cinematic designs with your story told beautifully",
           designs: "Royal Plum Cinematic · Classic Royal",
           whatsapp: planLink("Signature", "2,999"),
           features: [
-            "Everything in Essential",
-            "Soft wedding music on open",
-            "English, ಕನ್ನಡ and हिंदी switch",
-            "RSVP straight to your WhatsApp",
-            "Scratch-to-reveal date",
-            "Add-to-calendar for guests",
-            "Call-the-family button for lost guests",
-            "Live for 6 months after your event"
+            "Everything in Essential, plus:",
+            "Cinematic cover & scrolling experience",
+            "Our Story section for your journey",
+            "Premium gallery & storytelling layout",
+            "Richer, photo-led sections throughout",
+            "Live for 6 months after your event — 3× Essential"
           ]
         },
         {
@@ -118,11 +119,13 @@ export default {
           designs: "Royal Maroon Cinematic or fully custom",
           whatsapp: planLink("Royal", "5,999"),
           features: [
-            "Everything in Signature",
-            "Custom cinematic design in your colours",
-            "Priority delivery within 24 hours",
+            "Everything in Signature, plus:",
+            "Flagship Royal Maroon or fully bespoke design",
+            "Custom colours & styling, made only for you",
+            "Priority delivery",
             "Matching video invitation included",
             "Extra revision rounds till it feels right",
+            "Best with your own .com add-on — ₹1,299 first year",
             "Live for 1 full year after your event"
           ]
         }
