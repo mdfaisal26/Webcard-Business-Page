@@ -18,7 +18,7 @@
         </ul>
         <div class="showcase-ctas">
           <a
-            href="https://aarav-and-meera.netlify.app/"
+            href="https://vihaan-weds-naina.netlify.app/"
             target="_blank"
             rel="noopener noreferrer"
             class="btn-demo"
@@ -38,11 +38,11 @@
 
       <div class="phone-wrap" aria-hidden="false">
         <div class="phone-glow"></div>
-        <a class="phone phone-link" href="https://aarav-and-meera.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Royal Maroon Cinematic live demo in a new tab">
+        <a class="phone phone-link" href="https://vihaan-weds-naina.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Royal Maroon Cinematic live demo in a new tab">
           <div class="phone-screen">
             <img
-              src="https://aarav-and-meera.netlify.app/assets/hero-web.webp"
-              alt="Royal Maroon Cinematic invitation cover photo of Aarav and Meera in maroon and gold, shown as guests see it on their phone"
+              src="https://vihaan-weds-naina.netlify.app/assets/hero-web.webp"
+              alt="Royal Maroon Cinematic invitation cover photo of Vihaan and Naina in maroon and gold, shown as guests see it on their phone"
               loading="lazy"
               width="720"
               height="1260"
@@ -51,7 +51,7 @@
             <span class="phone-screen-shade" aria-hidden="true"></span>
             <span class="phone-screen-text">
               <span class="phone-screen-kicker">The wedding of</span>
-              <span class="phone-screen-names">Aarav &amp; Meera</span>
+              <span class="phone-screen-names">Vihaan &amp; Naina</span>
               <span class="phone-screen-date">14 · 02 · 2027</span>
               <span class="phone-screen-tap"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> Tap to open</span>
             </span>

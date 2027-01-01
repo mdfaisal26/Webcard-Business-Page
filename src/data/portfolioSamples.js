@@ -5,13 +5,13 @@ const portfolioSamples = [
   {
     name: "Royal Maroon Cinematic",
     plan: "Royal",
-    couple: "Aarav & Meera",
+    couple: "Vihaan & Naina",
     category: "Wedding",
     tag: "Most loved",
     blurb: "Maroon and gold cinematic cover with scratch reveal and countdown",
-    thumbnail: "https://aarav-and-meera.netlify.app/assets/hero-web.webp",
+    thumbnail: "https://vihaan-weds-naina.netlify.app/assets/hero-web.webp",
     focal: "center 32%",
-    link: "https://aarav-and-meera.netlify.app/"
+    link: "https://vihaan-weds-naina.netlify.app/"
   },
   {
     name: "Royal Plum Cinematic",
