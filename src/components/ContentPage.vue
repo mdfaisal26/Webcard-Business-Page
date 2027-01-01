@@ -45,19 +45,16 @@
   <section class="samples-section">
     <div id="portfolio" class="portfolio-section container">
       <h2 class="section-title">Real invitations, live right now</h2>
-      <p class="section-subtitle">Five real designs — tap any card and open exactly what your guests would see</p>
+      <p class="section-subtitle">Five real designs — open a live demo and see exactly what your guests would see</p>
 
       <div :class="['portfolio-grid', { 'showAllSamples': showAllSamples }]">
-        <a class="portfolio-card" v-for="(sample, index) in displayedSamples" :key="index" :href="sample.link" target="_blank" rel="noopener noreferrer" :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
+        <article class="portfolio-card" v-for="(sample, index) in displayedSamples" :key="index">
           <div class="portfolio-image">
             <img :src="sample.thumbnail" :style="{ objectPosition: sample.focal || 'center' }" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" decoding="async" width="640" height="736" />
             <div class="portfolio-overlay">
               <div class="overlay-content">
                 <h3>{{ sample.name }}</h3>
                 <p>{{ sample.couple }}</p>
-                <span class="btn-view-sample">
-                  <i class="fa-solid fa-external-link-alt"></i> View Live Demo
-                </span>
               </div>
             </div>
           </div>
@@ -66,8 +63,11 @@
             <h4>{{ sample.name }}</h4>
             <p class="sample-couple">{{ sample.couple }}</p>
             <p class="sample-blurb">{{ sample.blurb }}</p>
+            <a class="btn-view-sample" :href="sample.link" target="_blank" rel="noopener noreferrer" :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
+              <i class="fa-solid fa-external-link-alt" aria-hidden="true"></i> View Live Demo
+            </a>
           </div>
-        </a>
+        </article>
       </div>
 
       <div class="portfolio-cta">
@@ -440,8 +440,13 @@ export default {
 }
 
 .btn-view-sample {
-  display: inline-block;
-  padding: 11px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  margin-top: 14px;
+  padding: 12px 26px;
   background: #d4af37;
   color: #3a0f1d;
   text-decoration: none;

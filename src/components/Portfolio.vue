@@ -3,7 +3,7 @@
     <section class="portfolio-hero">
       <div class="portfolio-hero-content">
         <h1>Real invitations, live right now</h1>
-        <p>Five live designs. Open any of them — that is exactly what your guests will see</p>
+        <p>Five live designs. Open a live demo — that is exactly what your guests will see</p>
       </div>
     </section>
 
@@ -20,16 +20,13 @@
       </div>
 
       <div class="portfolio-grid-full">
-        <a class="portfolio-card-full" v-for="(sample, index) in filteredSamples" :key="index" :href="sample.link" target="_blank" rel="noopener noreferrer" :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
+        <article class="portfolio-card-full" v-for="(sample, index) in filteredSamples" :key="index">
           <div class="portfolio-image-full">
             <img :src="sample.thumbnail" :style="{ objectPosition: sample.focal || 'center' }" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" decoding="async" width="640" height="736" />
             <div class="portfolio-overlay-full">
               <div class="overlay-content-full">
                 <h3>{{ sample.name }}</h3>
                 <p>{{ sample.couple }}</p>
-                <span class="btn-view-live">
-                  <i class="fa-solid fa-eye"></i> View Live Demo
-                </span>
               </div>
             </div>
           </div>
@@ -38,8 +35,11 @@
             <h4>{{ sample.name }}</h4>
             <p class="sample-couple-full">{{ sample.couple }}</p>
             <p class="sample-blurb-full">{{ sample.blurb }}</p>
+            <a class="btn-view-live" :href="sample.link" target="_blank" rel="noopener noreferrer" :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
+              <i class="fa-solid fa-eye" aria-hidden="true"></i> View Live Demo
+            </a>
           </div>
-        </a>
+        </article>
       </div>
 
       <div class="cta-section-portfolio">
@@ -272,8 +272,13 @@ export default {
 }
 
 .btn-view-live {
-  display: inline-block;
-  padding: 11px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  margin-top: 14px;
+  padding: 12px 26px;
   background: #d4af37;
   color: #3a0f1d;
   text-decoration: none;
@@ -288,9 +293,6 @@ export default {
   color: #3a0f1d;
 }
 
-.btn-view-live i {
-  margin-right: 8px;
-}
 
 .portfolio-info-full {
   padding: 18px 20px 20px;
