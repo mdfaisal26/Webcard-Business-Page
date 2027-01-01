@@ -46,6 +46,13 @@
     </div>
   </div>
 
+  <nav :class="['section-bar', { visible: barVisible }]" aria-label="Jump to section">
+    <a href="#designs" :class="{ active: activeSection === 'designs' }" @click.prevent="jumpTo('designs')">Designs</a>
+    <a href="#features" :class="{ active: activeSection === 'features' }" @click.prevent="jumpTo('features')">Features</a>
+    <a href="#pricing" :class="{ active: activeSection === 'pricing' }" @click.prevent="jumpTo('pricing')">Pricing</a>
+    <router-link to="/FAQ">FAQ</router-link>
+  </nav>
+
   <FeatureShowcase />
 
   <section id="designs" class="samples-section">
@@ -152,12 +159,38 @@ export default {
     return {
       portfolioSamples,
       revealedSample: null,
+      barVisible: false,
+      activeSection: null,
     };
   },
   computed: {
     displayedSamples() {
       return this.portfolioSamples;
     }
+  },
+  mounted() {
+    const hero = document.querySelector(".hero");
+    if (hero && "IntersectionObserver" in window) {
+      this._heroObserver = new IntersectionObserver(
+        (entries) => { this.barVisible = !entries[0].isIntersecting; },
+        { rootMargin: "-120px 0px 0px 0px" }
+      );
+      this._heroObserver.observe(hero);
+      this._sectionObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => { if (e.isIntersecting) this.activeSection = e.target.id; });
+        },
+        { rootMargin: "-35% 0px -55% 0px" }
+      );
+      ["features", "designs", "pricing"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) this._sectionObserver.observe(el);
+      });
+    }
+  },
+  beforeUnmount() {
+    if (this._heroObserver) this._heroObserver.disconnect();
+    if (this._sectionObserver) this._sectionObserver.disconnect();
   },
   methods: {
     jumpTo(id) {
@@ -366,11 +399,11 @@ export default {
 
 .samples-section {
   background: linear-gradient(180deg, #fdf6ec 0%, #faf5ee 100%);
-  scroll-margin-top: 76px;
+  scroll-margin-top: 138px;
 }
 
 .portfolio-section {
-  padding: 64px 24px 52px;
+  padding: 54px 24px 42px;
 }
 
 .section-title {
@@ -398,15 +431,15 @@ export default {
   text-align: center;
   font-size: 16.5px;
   color: #6f5a52;
-  margin-bottom: 34px;
+  margin-bottom: 24px;
   line-height: 1.55;
 }
 
 .portfolio-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 22px;
-  margin-bottom: 34px;
+  gap: 18px;
+  margin-bottom: 24px;
 }
 
 .portfolio-card {
@@ -832,13 +865,13 @@ export default {
   }
 
   .portfolio-section {
-    padding: 48px 20px 44px;
+    padding: 38px 20px 34px;
   }
 
   .portfolio-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 18px;
-    margin-bottom: 28px;
+    gap: 14px;
+    margin-bottom: 20px;
   }
 
   .portfolio-card,
@@ -852,8 +885,8 @@ export default {
   }
 
   .portfolio-cta {
-    padding: 26px 20px;
-    margin-top: 22px;
+    padding: 22px 18px;
+    margin-top: 16px;
   }
 
   .cta-content h2 {
@@ -1031,13 +1064,13 @@ export default {
 /* AI-era hook (before pricing) */
 .ai-hook-section {
   background: linear-gradient(180deg, #faf5ee 0%, #fdf6ec 100%);
-  padding: 4px 0 60px;
+  padding: 2px 0 46px;
 }
 .ai-hook-card {
   background: linear-gradient(160deg, #2b0d16 0%, #431426 60%, #2b0d16 100%);
   border: 1px solid rgba(212, 175, 55, 0.55);
   border-radius: 24px;
-  padding: clamp(30px, 5vw, 48px) clamp(22px, 5vw, 48px);
+  padding: clamp(24px, 4vw, 38px) clamp(20px, 4vw, 40px);
   text-align: center;
   box-shadow: 0 24px 56px rgba(74, 13, 24, 0.28);
 }
@@ -1047,7 +1080,7 @@ export default {
   font-weight: 700;
   letter-spacing: 0.32em;
   text-transform: uppercase;
-  margin: 0 0 18px;
+  margin: 0 0 12px;
 }
 .ai-hook-title {
   font-family: "Playfair Display", Georgia, serif;
@@ -1055,7 +1088,7 @@ export default {
   font-weight: 600;
   line-height: 1.28;
   color: #fdf6ec;
-  margin: 0 auto 30px;
+  margin: 0 auto 22px;
   max-width: 820px;
   overflow-wrap: break-word;
 }
@@ -1063,7 +1096,7 @@ export default {
 .ai-hook-points {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 28px;
+  gap: 20px;
   text-align: center;
 }
 .ai-hook-point i {
@@ -1086,9 +1119,9 @@ export default {
   margin: 0;
 }
 @media (max-width: 768px) {
-  .ai-hook-section { padding-bottom: 48px; }
-  .ai-hook-points { grid-template-columns: 1fr; gap: 22px; max-width: 420px; margin: 0 auto; }
-  .ai-hook-title { margin-bottom: 26px; }
+  .ai-hook-section { padding-bottom: 36px; }
+  .ai-hook-points { grid-template-columns: 1fr; gap: 15px; max-width: 420px; margin: 0 auto; }
+  .ai-hook-title { margin-bottom: 18px; }
 }
 
 /* Jump chips under hero badges */
@@ -1128,5 +1161,74 @@ export default {
 }
 @media (prefers-reduced-motion: reduce) {
   .jump-chips a { transition: none; }
+}
+
+/* Glossy sticky section bar (home only, appears after hero) */
+.section-bar {
+  position: fixed;
+  top: 86px;
+  left: 50%;
+  transform: translate(-50%, -14px);
+  z-index: 998;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 5px;
+  border-radius: 999px;
+  background:
+    linear-gradient(180deg, rgba(255, 240, 210, 0.16) 0%, rgba(255, 255, 255, 0.04) 45%, rgba(0, 0, 0, 0.12) 100%),
+    rgba(43, 13, 22, 0.72);
+  -webkit-backdrop-filter: blur(16px) saturate(1.5);
+  backdrop-filter: blur(16px) saturate(1.5);
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 244, 214, 0.35),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.25),
+    0 14px 34px rgba(29, 10, 28, 0.38);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.32s ease, transform 0.32s ease, visibility 0.32s;
+}
+.section-bar.visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+}
+.section-bar a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 8px 17px;
+  border-radius: 999px;
+  color: rgba(253, 246, 236, 0.88);
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.section-bar a:hover, .section-bar a:focus-visible {
+  color: #fdf6ec;
+  background: rgba(212, 175, 55, 0.18);
+}
+.section-bar a.active {
+  color: #3a0f1d;
+  background: linear-gradient(180deg, #f0d48a 0%, #d4af37 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 4px 14px rgba(212, 175, 55, 0.4);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .section-bar { background: rgba(43, 13, 22, 0.94); }
+}
+@media (max-width: 768px) {
+  .section-bar { top: 68px; padding: 4px; max-width: calc(100vw - 24px); }
+  .section-bar a { padding: 8px 13px; font-size: 13px; }
+  .samples-section { scroll-margin-top: 124px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .section-bar, .section-bar a { transition: none; }
 }
 </style>

@@ -132,8 +132,8 @@ export default {
 .pricing-section {
   background: linear-gradient(180deg, #2b0d16 0%, #431426 55%, #2b0d16 100%);
   color: #fdf6ec;
-  padding: 68px 0 60px;
-  scroll-margin-top: 76px;
+  padding: 56px 0 48px;
+  scroll-margin-top: 138px;
 }
 
 .pricing-section .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
@@ -152,14 +152,14 @@ export default {
   color: rgba(253, 246, 236, 0.82);
   font-size: 17px;
   max-width: 560px;
-  margin: 0 auto 36px;
+  margin: 0 auto 26px;
   line-height: 1.6;
 }
 
 .pricing-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  gap: 18px;
   align-items: stretch;
   max-width: 1080px;
   margin: 0 auto;
@@ -172,7 +172,7 @@ export default {
   background: rgba(255, 251, 243, 0.06);
   border: 1px solid rgba(212, 175, 55, 0.35);
   border-radius: 20px;
-  padding: 30px 26px 24px;
+  padding: 20px 20px 16px;
 }
 
 .plan-featured {
@@ -241,9 +241,9 @@ export default {
 .plan-features {
   list-style: none;
   padding: 0;
-  margin: 20px 0 24px;
+  margin: 14px 0 18px;
   display: grid;
-  gap: 9px;
+  gap: 7px;
   font-size: 15px;
   line-height: 1.45;
 }
@@ -306,7 +306,7 @@ export default {
 
 .domain-addon {
   max-width: 640px;
-  margin: 34px auto 0;
+  margin: 24px auto 0;
   text-align: center;
   background: rgba(255, 251, 243, 0.06);
   border: 1px solid rgba(212, 175, 55, 0.55);
@@ -367,7 +367,7 @@ export default {
 
 .pricing-addons {
   text-align: center;
-  margin: 26px auto 0;
+  margin: 18px auto 0;
   font-size: 15px;
   line-height: 1.65;
   color: rgba(253, 246, 236, 0.85);
@@ -375,7 +375,7 @@ export default {
 
 .pricing-payment {
   text-align: center;
-  margin: 22px auto 0;
+  margin: 16px auto 0;
   font-size: 15px;
   color: #f0d48a;
   font-weight: 500;
@@ -396,7 +396,7 @@ export default {
   }
 
   .pricing-section {
-    padding: 50px 0 54px;
+    padding: 40px 0 42px;
   }
 }
 
@@ -405,4 +405,5 @@ export default {
     transition: none;
   }
 }
+@media (max-width: 768px) { .pricing-section { scroll-margin-top: 124px; } }
 </style>

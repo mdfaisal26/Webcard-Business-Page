@@ -147,7 +147,7 @@ export default {
 
 <style scoped>
 .how-it-works-section {
-  padding: 64px 0 58px;
+  padding: 52px 0 46px;
   background: linear-gradient(180deg, #faf5ee 0%, #fdf6ec 100%);
   overflow-x: clip;
 }
@@ -183,21 +183,21 @@ export default {
   text-align: center;
   font-size: 16.5px;
   color: #6f5a52;
-  margin-bottom: 36px;
+  margin-bottom: 26px;
   line-height: 1.55;
 }
 
 .steps-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 26px;
-  margin-bottom: 34px;
+  gap: 20px;
+  margin-bottom: 24px;
 }
 
 .step-card {
   position: relative;
   background: #fffdf8;
-  padding: 28px 24px 24px;
+  padding: 22px 20px 20px;
   border-radius: 18px;
   border: 1px solid rgba(212, 175, 55, 0.45);
   box-shadow: 0 10px 32px rgba(74, 13, 24, 0.08);
@@ -270,7 +270,7 @@ export default {
 
 .cta-section {
   text-align: center;
-  padding: 32px 26px;
+  padding: 26px 22px;
   background: linear-gradient(135deg, #3a0f1d 0%, #6d1220 100%);
   border: 1px solid rgba(212, 175, 55, 0.5);
   border-radius: 18px;
@@ -333,8 +333,8 @@ export default {
 @media only screen and (max-width: 860px) {
   .steps-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 18px;
-    margin-bottom: 36px;
+    gap: 13px;
+    margin-bottom: 22px;
   }
 
   .step-card {
@@ -343,7 +343,7 @@ export default {
     column-gap: 18px;
     align-items: center;
     text-align: left;
-    padding: 22px 20px;
+    padding: 17px 16px;
   }
 
   .step-icon {
@@ -361,10 +361,10 @@ export default {
 }
 
 @media only screen and (max-width: 560px) {
-  .how-it-works-section { padding: 48px 0 46px; }
+  .how-it-works-section { padding: 38px 0 36px; }
   .container { padding: 0 20px; }
-  .section-subtitle { margin-bottom: 28px; font-size: 15.5px; }
-  .cta-section { padding: 26px 20px; }
+  .section-subtitle { margin-bottom: 20px; font-size: 15.5px; }
+  .cta-section { padding: 22px 18px; }
   .cta-text { font-size: 20px; }
   .btn-get-started { width: 100%; font-size: 15.5px; padding: 15px 20px; }
 }

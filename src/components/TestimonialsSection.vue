@@ -99,7 +99,7 @@ export default {
 
 <style scoped>
 .testimonials-section {
-  padding: 52px 0;
+  padding: 42px 0;
   background: linear-gradient(180deg, #fdf6ec 0%, #faf5ee 100%);
 }
 
@@ -132,7 +132,7 @@ export default {
   text-align: center;
   font-size: 17px;
   color: #6f5a52;
-  margin-bottom: 28px;
+  margin-bottom: 20px;
   font-weight: 300;
   line-height: 1.5;
 }
@@ -142,7 +142,7 @@ export default {
   grid-template-columns: repeat(4, 1fr);
   gap: 16px;
   max-width: 1060px;
-  margin: 0 auto 36px;
+  margin: 0 auto 24px;
 }
 
 .testimonial-card {
@@ -250,7 +250,7 @@ export default {
   gap: 0;
   max-width: 1060px;
   margin: 0 auto;
-  padding: 30px 18px;
+  padding: 22px 16px;
   background: linear-gradient(160deg, #2b0d16 0%, #431426 100%);
   border: 1px solid rgba(212, 175, 55, 0.45);
   border-radius: 20px;
@@ -323,7 +323,7 @@ export default {
 
 @media only screen and (max-width: 768px) {
   .testimonials-section {
-    padding: 44px 0 88px;
+    padding: 36px 0 88px;
   }
 
   .section-title {

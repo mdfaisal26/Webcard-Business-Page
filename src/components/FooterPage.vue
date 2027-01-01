@@ -103,8 +103,8 @@ export default {
 .footer-content {
   display: grid;
   grid-template-columns: 1fr 1.5fr;
-  gap: 60px;
-  padding: 60px 20px 40px;
+  gap: 44px;
+  padding: 46px 20px 32px;
   align-items: start;
 }
 
@@ -304,8 +304,8 @@ export default {
 @media only screen and (max-width: 1024px) {
   .footer-content {
     grid-template-columns: 1fr;
-    gap: 40px;
-    padding: 50px 20px 35px;
+    gap: 30px;
+    padding: 40px 20px 28px;
   }
 
   .team-members {
@@ -315,8 +315,8 @@ export default {
 
 @media only screen and (max-width: 768px) {
   .footer-content {
-    padding: 40px 15px 30px;
-    gap: 35px;
+    padding: 32px 15px 24px;
+    gap: 26px;
   }
 
   .footer-logo {

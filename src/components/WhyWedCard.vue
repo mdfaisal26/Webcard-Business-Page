@@ -101,7 +101,7 @@ export default {
 
 <style scoped>
 .why-webcard-section {
-  padding: 64px 0 58px;
+  padding: 52px 0 46px;
   background: radial-gradient(ellipse 55% 45% at 50% 0%, rgba(156, 58, 74, 0.30), transparent 70%), linear-gradient(180deg, #3a0f1d 0%, #2b0d16 100%);
   color: #fdf6ec;
   overflow-x: clip;
@@ -138,20 +138,20 @@ export default {
   text-align: center;
   font-size: 16.5px;
   color: rgba(253, 246, 236, 0.82);
-  margin-bottom: 36px;
+  margin-bottom: 26px;
   line-height: 1.55;
 }
 
 .benefits-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-  margin-bottom: 34px;
+  gap: 18px;
+  margin-bottom: 24px;
 }
 
 .benefit-card {
   background: rgba(253, 246, 236, 0.05);
-  padding: 24px 22px;
+  padding: 20px 18px;
   border-radius: 18px;
   border: 1px solid rgba(212, 175, 55, 0.32);
   min-width: 0;
@@ -173,7 +173,7 @@ export default {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 18px;
+  margin-bottom: 13px;
 }
 
 .benefit-icon i {
@@ -200,9 +200,9 @@ export default {
 .highlight-section {
   background: linear-gradient(135deg, rgba(109, 18, 32, 0.65), rgba(74, 13, 24, 0.65));
   border: 1px solid rgba(212, 175, 55, 0.45);
-  padding: 32px 30px;
+  padding: 26px 24px;
   border-radius: 18px;
-  margin-bottom: 34px;
+  margin-bottom: 24px;
 }
 
 .highlight-content {
@@ -273,20 +273,20 @@ export default {
 }
 
 @media only screen and (max-width: 640px) {
-  .why-webcard-section { padding: 48px 0 46px; }
+  .why-webcard-section { padding: 38px 0 36px; }
   .container { padding: 0 20px; }
-  .section-subtitle { margin-bottom: 28px; font-size: 15.5px; }
-  .benefits-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-bottom: 36px; }
+  .section-subtitle { margin-bottom: 20px; font-size: 15.5px; }
+  .benefits-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-bottom: 22px; }
   .benefit-card {
     display: grid;
     grid-template-columns: 52px minmax(0, 1fr);
     column-gap: 16px;
-    padding: 20px;
+    padding: 16px;
   }
   .benefit-icon { grid-row: 1 / span 2; width: 52px; height: 52px; margin: 0; }
   .benefit-card h3 { font-size: 18px; margin-bottom: 4px; }
   .benefit-card p { font-size: 13.5px; }
-  .highlight-section { padding: 26px 20px; margin-bottom: 28px; }
+  .highlight-section { padding: 22px 18px; margin-bottom: 20px; }
   .highlight-content h3 { font-size: 21px; }
   .highlight-content p { font-size: 14.5px; }
   .btn-faq { width: 100%; max-width: 320px; }
