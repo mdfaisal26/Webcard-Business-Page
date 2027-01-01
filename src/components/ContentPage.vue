@@ -87,6 +87,35 @@
     </div>
   </section>
 
+  <section class="ai-hook-section">
+    <div class="container">
+      <div class="ai-hook-card">
+        <p class="ai-hook-kicker">In the era of AI</p>
+        <h2 class="ai-hook-title">
+          AI can make a template in minutes.<br />
+          It cannot make your family <span class="ai-hook-gold">feel this.</span>
+        </h2>
+        <div class="ai-hook-points">
+          <div class="ai-hook-point">
+            <i class="fa-solid fa-pen-nib" aria-hidden="true"></i>
+            <h3>Hand-crafted since 2023</h3>
+            <p>Web Card began line by line, no AI — just two friends building for real families. Now modernised with AI, never automated.</p>
+          </div>
+          <div class="ai-hook-point">
+            <i class="fa-solid fa-heart" aria-hidden="true"></i>
+            <h3>Made by the founders, for your family</h3>
+            <p>Your functions, your language, your elders, your tradition. Preview before full payment.</p>
+          </div>
+          <div class="ai-hook-point">
+            <i class="fa-solid fa-qrcode" aria-hidden="true"></i>
+            <h3>Your names, a website</h3>
+            <p>Anyone can generate a page. We make your names a website — one QR scan from your printed card.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <PricingSection />
 
   <!-- Testimonials Section -->
@@ -986,5 +1015,68 @@ export default {
     font-size: 15px;
     white-space: nowrap;
   }
+}
+
+/* AI-era hook (before pricing) */
+.ai-hook-section {
+  background: linear-gradient(180deg, #faf5ee 0%, #fdf6ec 100%);
+  padding: 8px 0 84px;
+}
+.ai-hook-card {
+  background: linear-gradient(160deg, #2b0d16 0%, #431426 60%, #2b0d16 100%);
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  border-radius: 24px;
+  padding: clamp(36px, 6vw, 60px) clamp(22px, 5vw, 56px);
+  text-align: center;
+  box-shadow: 0 24px 56px rgba(74, 13, 24, 0.28);
+}
+.ai-hook-kicker {
+  color: #d4af37;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  margin: 0 0 18px;
+}
+.ai-hook-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(27px, 4.6vw, 44px);
+  font-weight: 600;
+  line-height: 1.28;
+  color: #fdf6ec;
+  margin: 0 auto 40px;
+  max-width: 820px;
+  overflow-wrap: break-word;
+}
+.ai-hook-gold { color: #f0d48a; font-style: italic; }
+.ai-hook-points {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  text-align: center;
+}
+.ai-hook-point i {
+  color: #d4af37;
+  font-size: 24px;
+  margin-bottom: 14px;
+}
+.ai-hook-point h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  color: #fdf6ec;
+  margin: 0 0 10px;
+  line-height: 1.35;
+}
+.ai-hook-point p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: rgba(253, 246, 236, 0.82);
+  margin: 0;
+}
+@media (max-width: 768px) {
+  .ai-hook-section { padding-bottom: 64px; }
+  .ai-hook-points { grid-template-columns: 1fr; gap: 30px; max-width: 420px; margin: 0 auto; }
+  .ai-hook-title { margin-bottom: 34px; }
 }
 </style>
