@@ -94,7 +94,7 @@ export default {
         {
           icon: "fa-solid fa-hourglass-half",
           title: "Countdown & scratch reveal",
-          text: "Guests scratch to reveal the date, then count down with you"
+          text: "Every plan counts down to your day — Signature & Royal add a scratch-to-reveal date moment"
         },
         {
           icon: "fa-solid fa-location-dot",

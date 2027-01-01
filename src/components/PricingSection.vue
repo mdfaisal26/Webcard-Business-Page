@@ -85,12 +85,13 @@ export default {
             "Elegant, timeless designs",
             "Tap-to-open cover with soft music",
             "English, ಕನ್ನಡ & हिंदी — one tap",
-            "Countdown + scratch-to-reveal date",
+            "Countdown to your big day",
+            "Add to Calendar button for guests",
+            "Short Our Story section",
             "All your events with venue maps",
             "Photo gallery",
             "RSVP straight to your WhatsApp",
             "QR code for your printed card",
-            "Share on WhatsApp in one tap",
             "Live till 2 months after your event"
           ]
         },
@@ -106,6 +107,7 @@ export default {
           features: [
             "Everything in Essential, plus:",
             "Cinematic cover & scrolling experience",
+            "Scratch-to-reveal date moment",
             "Our Story section for your journey",
             "Premium gallery & storytelling layout",
             "Richer, photo-led sections throughout",
