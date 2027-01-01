@@ -72,14 +72,19 @@ export default {
     return {
       features: [
         {
-          icon: "fa-solid fa-hand-pointer",
-          title: "Tap-to-open cover",
-          text: "Your best photo fills the screen, with your names in gold"
+          icon: "fa-solid fa-qrcode",
+          title: "QR for printed cards",
+          text: "Print the QR on your traditional card — one scan opens your full wedding, not just the location"
         },
         {
-          icon: "fa-solid fa-music",
-          title: "Soft wedding music",
-          text: "A gentle piano track starts as the invitation opens"
+          icon: "fa-solid fa-globe",
+          title: "Your names, your .com",
+          text: "Guests type your names and land straight on your invitation (premium add-on)"
+        },
+        {
+          icon: "fa-solid fa-hand-pointer",
+          title: "Tap-to-open cinematic cover",
+          text: "Your best photo fills the screen with your names in gold, and soft wedding music begins"
         },
         {
           icon: "fa-solid fa-language",
@@ -100,11 +105,6 @@ export default {
           icon: "fa-solid fa-images",
           title: "Your story & gallery",
           text: "Pre-wedding photos and your journey, beautifully laid out"
-        },
-        {
-          icon: "fa-solid fa-qrcode",
-          title: "QR for printed cards",
-          text: "Print the QR on your traditional card, guests scan and open"
         },
         {
           icon: "fa-solid fa-envelope-open-text",
