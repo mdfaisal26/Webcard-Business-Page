@@ -34,7 +34,7 @@
         <li><i class="fa-solid fa-bolt" aria-hidden="true"></i> Ready in 24–48 hours</li>
         <li><i class="fa-solid fa-language" aria-hidden="true"></i> 3 languages</li>
         <li><i class="fa-solid fa-qrcode" aria-hidden="true"></i> QR for printed cards</li>
-        <li><i class="fa-solid fa-eye" aria-hidden="true"></i> Preview before you pay</li>
+        <li><i class="fa-solid fa-eye" aria-hidden="true"></i> See your preview before full payment</li>
       </ul>
     </div>
   </div>

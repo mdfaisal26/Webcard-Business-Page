@@ -43,7 +43,7 @@
         <div class="stat-item">
           <div class="stat-icon"><i class="fa-solid fa-eye"></i></div>
           <h3>Preview first</h3>
-          <p>Approve your design before you pay</p>
+          <p>See your preview before full payment</p>
         </div>
         <div class="stat-item">
           <div class="stat-icon"><i class="fa-solid fa-location-dot"></i></div>

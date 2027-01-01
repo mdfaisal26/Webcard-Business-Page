@@ -42,7 +42,7 @@
             <i class="fa-solid fa-indian-rupee-sign"></i>
           </div>
           <h3>Honest Pricing</h3>
-          <p>Plans from ₹1,499 with everything listed upfront. You approve the design preview before you pay a rupee</p>
+          <p>Plans from ₹1,499 with everything listed upfront. Start with a ₹499 booking token and see your preview before full payment</p>
         </div>
 
         <div class="benefit-card">

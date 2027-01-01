@@ -24,7 +24,7 @@
             </svg>
           </div>
           <h3>Share Your Details</h3>
-          <p>Send names, dates, venues and 8–15 favourite photos on WhatsApp</p>
+          <p>Send names, dates, venues and 8–15 favourite photos on WhatsApp, with a ₹499 booking token to start (adjusted in your final price)</p>
         </div>
 
         <div class="step-card">
@@ -33,18 +33,18 @@
             <span class="step-qr"><i class="fa-solid fa-qrcode" aria-hidden="true"></i></span>
           </div>
           <h3>Receive & Share</h3>
-          <p>Approve your preview, pay by UPI, and share your link and QR code within 24–48 hours</p>
+          <p>Approve your watermarked preview, pay the balance by UPI, and we unlock your clean live link, QR code and RSVP within 24–48 hours</p>
         </div>
       </div>
 
       <div class="cta-section">
-        <p class="cta-text">Your preview is free. See your invitation before you pay.</p>
+        <p class="cta-text">See your preview before full payment — a ₹499 booking token starts your design.</p>
         <div class="cta-actions">
           <a href="https://wa.me/917411242726?text=Hi!%20I'm%20ready%20to%20start%20my%20digital%20wedding%20invitation%20journey.%20Can%20you%20guide%20me%20through%20the%20process?" target="_blank" rel="noopener noreferrer" class="btn-get-started">
             <i class="fa-brands fa-whatsapp"></i> Start Your Journey Today
           </a>
           <p class="trust-text">
-            <i class="fa-solid fa-check-circle"></i> Preview before payment · UPI accepted
+            <i class="fa-solid fa-check-circle"></i> Preview before full payment · UPI accepted
           </p>
         </div>
       </div>

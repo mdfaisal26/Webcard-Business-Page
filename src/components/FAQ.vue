@@ -48,7 +48,7 @@ export default {
         },
         {
           question: "When and how do I pay?",
-          answer: "You pay only after you approve your design preview — no advance needed to see it. We accept UPI, so paying takes a minute from any UPI app."
+          answer: "A small booking token of ₹499 starts your design, and it is adjusted in your final price. You then see your full design as a watermarked, time-limited preview (RSVP, sharing and QR stay off in the preview). Once you approve it and pay the balance by UPI, we unlock your final clean live link, the QR code for your printed card, and RSVP. So you see your preview before full payment — and we only craft designs for serious bookings."
         },
         {
           question: "What do you need from me to start?",

@@ -3,7 +3,7 @@
     <div class="container">
       <h2 class="pricing-title">Simple, honest pricing</h2>
       <p class="pricing-subtitle">
-        One payment, no per-guest charges. You approve the design preview before you pay.
+        One payment, no per-guest charges. See your preview before full payment.
       </p>
 
       <div class="pricing-grid">
@@ -44,7 +44,7 @@
       </p>
       <p class="pricing-payment">
         <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>
-        UPI accepted. Pay only after you approve your design preview — no advance needed to see it.
+        Start with a ₹499 booking token (adjusted in your final price) and see your full design as a watermarked preview. Full payment unlocks your clean live link, QR for your printed card and RSVP. UPI accepted.
       </p>
     </div>
   </section>
