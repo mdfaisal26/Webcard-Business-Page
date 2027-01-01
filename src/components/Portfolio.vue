@@ -20,16 +20,16 @@
       </div>
 
       <div class="portfolio-grid-full">
-        <div class="portfolio-card-full" v-for="(sample, index) in filteredSamples" :key="index">
+        <a class="portfolio-card-full" v-for="(sample, index) in filteredSamples" :key="index" :href="sample.link" target="_blank" rel="noopener noreferrer" :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
           <div class="portfolio-image-full">
             <img :src="sample.thumbnail" :style="{ objectPosition: sample.focal || 'center' }" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" decoding="async" width="640" height="736" />
             <div class="portfolio-overlay-full">
               <div class="overlay-content-full">
                 <h3>{{ sample.name }}</h3>
                 <p>{{ sample.couple }}</p>
-                <a :href="sample.link" target="_blank" rel="noopener noreferrer" class="btn-view-live">
+                <span class="btn-view-live">
                   <i class="fa-solid fa-eye"></i> View Live Demo
-                </a>
+                </span>
               </div>
             </div>
           </div>
@@ -39,7 +39,7 @@
             <p class="sample-couple-full">{{ sample.couple }}</p>
             <p class="sample-blurb-full">{{ sample.blurb }}</p>
           </div>
-        </div>
+        </a>
       </div>
 
       <div class="cta-section-portfolio">
@@ -194,6 +194,9 @@ export default {
 }
 
 .portfolio-card-full {
+  display: block;
+  text-decoration: none;
+  color: inherit;
   border-radius: 18px;
   overflow: hidden;
   background: #fffdf8;

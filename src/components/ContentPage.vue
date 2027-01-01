@@ -48,16 +48,16 @@
       <p class="section-subtitle">Five real designs — tap any card and open exactly what your guests would see</p>
 
       <div :class="['portfolio-grid', { 'showAllSamples': showAllSamples }]">
-        <div class="portfolio-card" v-for="(sample, index) in displayedSamples" :key="index">
+        <a class="portfolio-card" v-for="(sample, index) in displayedSamples" :key="index" :href="sample.link" target="_blank" rel="noopener noreferrer" :aria-label="'Open ' + sample.name + ' live demo in a new tab'">
           <div class="portfolio-image">
             <img :src="sample.thumbnail" :style="{ objectPosition: sample.focal || 'center' }" :alt="sample.name + ' digital wedding invitation cover for ' + sample.couple" loading="lazy" decoding="async" width="640" height="736" />
             <div class="portfolio-overlay">
               <div class="overlay-content">
                 <h3>{{ sample.name }}</h3>
                 <p>{{ sample.couple }}</p>
-                <a :href="sample.link" target="_blank" rel="noopener noreferrer" class="btn-view-sample">
+                <span class="btn-view-sample">
                   <i class="fa-solid fa-external-link-alt"></i> View Live Demo
-                </a>
+                </span>
               </div>
             </div>
           </div>
@@ -67,7 +67,7 @@
             <p class="sample-couple">{{ sample.couple }}</p>
             <p class="sample-blurb">{{ sample.blurb }}</p>
           </div>
-        </div>
+        </a>
       </div>
 
       <div class="portfolio-cta">
@@ -365,6 +365,9 @@ export default {
 }
 
 .portfolio-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
   grid-column: span 2;
   border-radius: 18px;
   overflow: hidden;

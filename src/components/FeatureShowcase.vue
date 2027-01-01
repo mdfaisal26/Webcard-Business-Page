@@ -36,7 +36,7 @@
         </div>
       </div>
 
-      <div class="phone-wrap" aria-hidden="false">
+      <a class="phone-wrap" href="https://aarav-and-meera.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the Royal Maroon Cinematic live demo in a new tab">
         <div class="phone-glow"></div>
         <figure class="phone">
           <div class="phone-screen">
@@ -60,7 +60,7 @@
             <span class="phone-caption-sub">Music · ಕನ್ನಡ · हिंदी · English · RSVP</span>
           </figcaption>
         </figure>
-      </div>
+      </a>
     </div>
   </section>
 </template>
@@ -243,6 +243,7 @@ export default {
 }
 
 .phone-wrap {
+  text-decoration: none;
   position: relative;
   display: grid;
   place-items: center;
