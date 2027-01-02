@@ -21,6 +21,11 @@ ASSETS = [
     ("public/og-image.jpg.b64", "public/og-image.jpg", b"\xff\xd8"),
     ("public/logo.png.b64", "public/logo.png", b"\x89PNG"),
     ("public/hero-aliya.webp.b64", "public/hero-aliya.webp", b"RIFF"),
+    ("public/hero-celebrity-2027.mp4.b64", "public/hero-celebrity-2027.mp4", b"ftyp"),
+    ("public/hero-celebrity-2027-poster.jpg.b64", "public/hero-celebrity-2027-poster.jpg", b"\xff\xd8"),
+    ("public/how-mandap-2027.webp.b64", "public/how-mandap-2027.webp", b"RIFF"),
+    ("public/how-qr-vihaan-2027.png.b64", "public/how-qr-vihaan-2027.png", b"\x89PNG"),
+    ("public/how-cover-vihaan-2027.jpg.b64", "public/how-cover-vihaan-2027.jpg", b"\xff\xd8"),
     ("src/assets/Wed-bg.webp.b64", "src/assets/Wed-bg.webp", b"RIFF"),
     ("src/assets/Wed-bg-mobile.webp.b64", "src/assets/Wed-bg-mobile.webp", b"RIFF"),
     ("src/assets/Faisal img.jpeg.b64", "src/assets/Faisal img.jpeg", b"\xff\xd8"),
@@ -33,7 +38,8 @@ for src_rel, dst_rel, magic in ASSETS:
     if not src.exists():
         sys.exit(f"missing {src}")
     data = base64.b64decode(src.read_text())
-    if not data.startswith(magic):
+    ok = data[4:8] == magic if dst_rel.endswith(".mp4") else data.startswith(magic)
+    if not ok:
         sys.exit(f"decoded {dst_rel} has unexpected format")
     dst.write_bytes(data)
     print(f"restored {dst} ({len(data)} bytes)")

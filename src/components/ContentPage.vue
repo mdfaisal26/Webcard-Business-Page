@@ -1,42 +1,5 @@
 <template>
-  <!-- Cinematic Hero -->
-  <div class="hero" style="background-image: url('/hero-aliya.webp')">
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <p class="hero-kicker">Web Card · Across India</p>
-      <h1 class="hero-title">
-        Your story,<br /><span class="hero-price">beautifully told</span>
-      </h1>
-      <p class="hero-subtitle">
-        Tap-to-open invitation with your photo, music, maps &amp; RSVP — in English, ಕನ್ನಡ and हिंदी.
-      </p>
-      <p class="hero-usp">Your names, your website — one QR scan from your printed card.</p>
-      <div class="hero-cta">
-        <a
-          href="https://vihaan-weds-naina.netlify.app/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn-primary-large"
-        >
-          <i class="fa-solid fa-play" aria-hidden="true"></i><span class="cta-label-full">View live demo</span><span class="cta-label-short">Live demo</span>
-        </a>
-        <a
-          href="https://wa.me/917411242726?text=Hi!%20I%27m%20interested%20in%20a%20digital%20wedding%20invitation.%20Please%20share%20the%20designs%20and%20prices."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn-secondary-large"
-        >
-          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span class="cta-label-full">Chat on WhatsApp</span><span class="cta-label-short">WhatsApp</span>
-        </a>
-      </div>
-      <ul class="hero-badges">
-        <li><i class="fa-solid fa-bolt" aria-hidden="true"></i> Ready in 24–48 hours</li>
-        <li><i class="fa-solid fa-language" aria-hidden="true"></i> 3 languages</li>
-        <li><i class="fa-solid fa-qrcode" aria-hidden="true"></i> QR for printed cards</li>
-        <li><i class="fa-solid fa-eye" aria-hidden="true"></i> Preview before full payment</li>
-      </ul>
-    </div>
-  </div>
+  <ComboHeroHow />
 
   <nav :class="['section-bar', { visible: barVisible }]" aria-label="Jump to section">
     <a href="#designs" :class="{ active: activeSection === 'designs' }" @click.prevent="jumpTo('designs')">Designs</a>
@@ -45,7 +8,6 @@
     <router-link to="/FAQ">FAQ</router-link>
   </nav>
 
-  <FeatureShowcase />
 
   <section id="designs" class="samples-section">
     <div id="portfolio" class="portfolio-section container">
@@ -137,7 +99,7 @@ import WhyWedCard from "./WhyWedCard.vue";
 import TestimonialsSection from "./TestimonialsSection.vue";
 import portfolioSamples from "../data/portfolioSamples";
 import PricingSection from "./PricingSection.vue";
-import FeatureShowcase from "./FeatureShowcase.vue";
+import ComboHeroHow from "./ComboHeroHow.vue";
 
 export default {
   name: "ContentPage",
@@ -146,7 +108,7 @@ export default {
     WhyWedCard,
     TestimonialsSection,
     PricingSection,
-    FeatureShowcase
+    ComboHeroHow
   },
   data() {
     return {
