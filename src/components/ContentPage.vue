@@ -1,5 +1,6 @@
 <template>
   <ComboHeroHow />
+  <FeatureShowcase />
 
   <nav :class="['section-bar', { visible: barVisible }]" aria-label="Jump to section">
     <a href="#designs" :class="{ active: activeSection === 'designs' }" @click.prevent="jumpTo('designs')">Designs</a>
@@ -89,12 +90,11 @@
   <!-- Testimonials Section -->
   <TestimonialsSection />
 
-  <EasySteps />
   <WhyWedCard />
 </template>
 
 <script>
-import EasySteps from "./EasySteps.vue";
+import FeatureShowcase from "./FeatureShowcase.vue";
 import WhyWedCard from "./WhyWedCard.vue";
 import TestimonialsSection from "./TestimonialsSection.vue";
 import portfolioSamples from "../data/portfolioSamples";
@@ -104,7 +104,7 @@ import ComboHeroHow from "./ComboHeroHow.vue";
 export default {
   name: "ContentPage",
   components: {
-    EasySteps,
+    FeatureShowcase,
     WhyWedCard,
     TestimonialsSection,
     PricingSection,
@@ -1161,4 +1161,15 @@ export default {
 @media (prefers-reduced-motion: reduce) {
   .section-bar, .section-bar a { transition: none; }
 }
+
+/* AI era: compact */
+.ai-hook-section{padding:2px 0 34px}
+.ai-hook-card{padding:26px 22px 24px;border-radius:20px}
+.ai-hook-kicker{margin-bottom:9px}
+.ai-hook-title{font-size:clamp(24px,5.6vw,36px);line-height:1.22;margin-bottom:18px}
+.ai-hook-points{gap:16px}
+.ai-hook-point i{font-size:20px;margin-bottom:8px}
+.ai-hook-point h3{font-size:16.5px;margin-bottom:5px;line-height:1.3}
+.ai-hook-point p{font-size:13.5px;line-height:1.55}
+@media (max-width:768px){.ai-hook-section{padding-bottom:28px}.ai-hook-points{gap:13px}.ai-hook-card{padding:22px 18px 20px}}
 </style>

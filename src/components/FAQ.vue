@@ -48,7 +48,7 @@ export default {
         },
         {
           question: "Which design comes in which plan — and what’s the difference?",
-          answer: "Every plan includes tap-to-open with soft music, English, ಕನ್ನಡ and हिंदी, countdown, Add to Calendar, a short Our Story, events with maps, gallery, WhatsApp RSVP and a QR code for your printed card. Essential (₹1,499) gives you our elegant Traditional Charm and Cream & Brown Classic designs, live till 2 months after your event. Signature (₹2,999 launch) adds our cinematic Royal Plum and Classic Royal designs with a scratch-to-reveal date moment, a fuller Our Story section and premium storytelling layout, live for 6 months. Royal (₹5,999) adds our flagship Royal Maroon Cinematic or a fully bespoke design in your colours, with priority delivery, a matching video invitation included, and a full year live. Love the Royal Maroon look but prefer the Signature price? Royal Plum gives you the same cinematic feel in Signature."
+          answer: "Every plan includes tap-to-open with soft music, multi-language (English, ಕನ್ನಡ, हिंदी and more on request), countdown, Add to Calendar, a short Our Story, events with maps, gallery, WhatsApp RSVP and a QR code for your printed card. Essential (₹1,499) gives you our elegant Traditional Charm and Cream & Brown Classic designs, live till 2 months after your event. Signature (₹2,999 launch) adds our cinematic Royal Plum and Classic Royal designs with a scratch-to-reveal date moment, a fuller Our Story section and premium storytelling layout, live for 6 months. Royal (₹5,999) adds our flagship Royal Maroon Cinematic or a fully bespoke design in your colours, with priority delivery, a matching video invitation included, and a full year live. Love the Royal Maroon look but prefer the Signature price? Royal Plum gives you the same cinematic feel in Signature."
         },
         {
           question: "When and how do I pay?",
@@ -72,7 +72,7 @@ export default {
         },
         {
           question: "Which languages can our invitation be in?",
-          answer: "Every plan — Essential, Signature and Royal — switches between English, ಕನ್ನಡ and हिंदी with one tap. Every word changes, so elders can read it comfortably in their own language."
+          answer: "Every plan — Essential, Signature and Royal — is multi-language: English, ಕನ್ನಡ and हिंदी are built into our demos, and more languages are available on request for your family. One tap switches every word, so elders can read it comfortably in their own language."
         },
         {
           question: "We don't want to show our photos. Is that okay?",

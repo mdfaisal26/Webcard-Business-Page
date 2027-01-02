@@ -2,65 +2,56 @@
   <section class="why-webcard-section">
     <div class="container">
       <h2 class="section-title">Why Choose Web Card?</h2>
-      <p class="section-subtitle">Blending tradition with technology for your perfect celebration</p>
+      <p class="section-subtitle">Not a ₹500 template or a PDF image — a hand-crafted invitation website, made by the founders for your family</p>
 
       <div class="benefits-grid">
         <div class="benefit-card">
           <div class="benefit-icon">
             <i class="fa-solid fa-images"></i>
           </div>
-          <h3>Beautiful Photo Galleries</h3>
-          <p>Showcase your pre-wedding shoots, haldi, mehendi, and reception photos in stunning galleries that guests will love to explore</p>
+          <h3>QR Opens the Whole Wedding</h3><p>Others link only the venue location. Our QR on your printed card opens story, events, maps &amp; RSVP — the full picture.</p>
         </div>
 
         <div class="benefit-card">
           <div class="benefit-icon">
             <i class="fa-solid fa-qrcode"></i>
           </div>
-          <h3>Hybrid Experience</h3>
-          <p>Best of both worlds! Get a QR code to print on your traditional cards, seamlessly connecting paper with digital magic</p>
+          <h3>Multi-Language, Elders First</h3><p>English, ಕನ್ನಡ, हिंदी and more on request. One switch changes every word, so elders read comfortably — templates rarely do this well.</p>
         </div>
 
         <div class="benefit-card">
           <div class="benefit-icon">
             <i class="fa-solid fa-leaf"></i>
           </div>
-          <h3>Eco-Friendly Choice</h3>
-          <p>Save trees and reduce paper waste while creating a lasting digital memory that guests can cherish forever</p>
+          <h3>Preview Before Full Payment</h3><p>₹499 booking token to start, watermarked preview to approve, balance by UPI unlocks your clean link, QR &amp; RSVP. No paying blind.</p>
         </div>
 
         <div class="benefit-card">
           <div class="benefit-icon">
             <i class="fa-solid fa-bolt"></i>
           </div>
-          <h3>Lightning Fast Delivery</h3>
-          <p>Receive your beautifully crafted invitation in just 24-48 hours. Last-minute plans? We've got you covered!</p>
+          <h3>Ready in 24–48 Hours</h3><p>Made personally on WhatsApp by Faisal &amp; Hassan — your functions, colours and tradition, not a self-serve form.</p>
         </div>
 
         <div class="benefit-card">
           <div class="benefit-icon">
             <i class="fa-solid fa-indian-rupee-sign"></i>
           </div>
-          <h3>Honest Pricing</h3>
-          <p>Plans from ₹1,499 with everything listed upfront. Start with a ₹499 booking token and see your preview before full payment</p>
+          <h3>Honest, Listed Pricing</h3><p>Essential ₹1,499 · Signature ₹2,999 · Royal ₹5,999, everything listed upfront. No bargaining games, no surprise add-ons.</p>
         </div>
 
         <div class="benefit-card">
           <div class="benefit-icon">
             <i class="fa-solid fa-chart-line"></i>
           </div>
-          <h3>RSVP to Your WhatsApp</h3>
-          <p>Guests confirm in two taps and their reply lands directly in your WhatsApp — no dashboard, no app to check</p>
+          <h3>RSVP Straight to WhatsApp</h3><p>Guests confirm in two taps and replies land in your WhatsApp — no dashboard or app for your family to learn.</p>
         </div>
       </div>
 
-      <div class="highlight-section">
-        <div class="highlight-content">
-          <h3><i class="fa-solid fa-calendar-check"></i> Perfect for Every Celebration</h3>
-          <p>Whether it's a <strong>Wedding</strong>, <strong>Engagement</strong>, <strong>Birthday</strong>, <strong>Anniversary</strong>, <strong>Baby Shower</strong>, or any special event - we create stunning digital invitations for all occasions! Honor your traditions with physical cards while embracing digital convenience. Print our QR code on your traditional cards - guests scan and instantly access your beautiful invitation with all the details!</p>
-        </div>
-      </div>
-
+      <div class="highlight-section"><div class="highlight-content">
+<h3><i class="fa-solid fa-list-check"></i> Simple to Order</h3>
+<p><strong>1.</strong> Pick a design &nbsp;·&nbsp; <strong>2.</strong> Share names, dates, venues &amp; photos on WhatsApp with the ₹499 token &nbsp;·&nbsp; <strong>3.</strong> Approve your preview, pay the balance, get your live link + QR in 24–48 hours. Weddings, engagements, birthdays, housewarmings &amp; baby showers — across India, fully remote.</p>
+</div></div>
       <div class="faq-cta">
         <p>Have questions? We have answers!</p>
         <router-link @click="scrollToTop" to="/FAQ" class="btn-faq">
@@ -291,4 +282,20 @@ export default {
   .highlight-content p { font-size: 14.5px; }
   .btn-faq { width: 100%; max-width: 320px; }
 }
+
+/* compact why */
+.why-webcard-section{padding:42px 0 38px}
+.section-title{font-size:clamp(27px,6vw,38px);margin-bottom:10px}
+.section-subtitle{font-size:15px;margin-bottom:20px;line-height:1.55}
+.benefits-grid{gap:13px;margin-bottom:18px}
+.benefit-card{padding:16px 15px;border-radius:15px}
+.benefit-icon{width:44px;height:44px;margin-bottom:10px}
+.benefit-icon i{font-size:18px}
+.benefit-card h3{font-size:17.5px;margin-bottom:6px;line-height:1.3}
+.benefit-card p{font-size:13.5px;line-height:1.55}
+.highlight-section{padding:20px 20px;margin-bottom:18px}
+.highlight-content h3{font-size:21px;margin-bottom:9px}
+.highlight-content p{font-size:14px;line-height:1.6}
+.faq-cta p{font-size:19px;margin-bottom:13px}
+@media only screen and (max-width:640px){.why-webcard-section{padding:36px 0 32px}.benefit-card{grid-template-columns:44px minmax(0,1fr);column-gap:13px;padding:14px}.benefit-icon{width:44px;height:44px}}
 </style>

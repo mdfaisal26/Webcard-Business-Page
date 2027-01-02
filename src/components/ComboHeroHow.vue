@@ -7,18 +7,18 @@
 <div class="veil"></div><div class="shimmer"></div><div id="petals"></div>
 
 <div class="content">
-<p class="kicker">English · ಕನ್ನಡ · हिंदी</p>
+<p class="kicker">Multi-language · EN · ಕನ್ನಡ · हिंदी &amp; more</p>
 <h1><span class="line"><span>Be your own</span></span><span class="line"><span><em>celebrity.</em></span></span></h1>
 <div class="spacer"></div>
 <p class="sub">Your wedding, your website. One QR on your paper card opens the <b>whole wedding</b> — story, events, maps &amp; RSVP. Not just the location.</p>
-<div class="cta"><a class="btn gold" href="https://vihaan-weds-naina.netlify.app" target="_blank" rel="noopener noreferrer">▶ Live demo</a>
-<a class="btn wa" href="https://wa.me/917411242726?text=Hi!%20I%27m%20interested%20in%20a%20digital%20wedding%20invitation.%20Please%20share%20the%20designs%20and%20prices." target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
-<p class="trust">Ready in 24–48 hrs<i>✦</i>3 languages<i>✦</i>Preview before payment</p>
-<a class="cue" id="cue" href="#features" aria-label="Scroll down">⌄</a>
+<div class="cta"><a class="btn gold" href="https://vihaan-weds-naina.netlify.app" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-play" aria-hidden="true"></i>Live demo</a>
+<a class="btn wa" href="https://wa.me/917411242726?text=Hi!%20I%27m%20interested%20in%20a%20digital%20wedding%20invitation.%20Please%20share%20the%20designs%20and%20prices." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>WhatsApp</a></div>
+<p class="trust">Ready in 24–48 hrs<i>✦</i>Multi-language<i>✦</i>Preview before payment</p>
+<a class="cue" id="cue" href="#how" aria-label="Scroll down to how it works">⌄</a>
 </div></section>
 
 <!-- 2 · HOW IT WORKS (replaces the showcase phone mockup) -->
-<section class="how" id="features">
+<section class="how" id="how">
 <img class="mandap" loading="lazy" decoding="async" src="/how-mandap-2027.webp" alt="">
 <div class="veilbg"></div>
 <span class="bokeh" style="width:120px;height:120px;left:-40px;top:320px"></span>
@@ -48,14 +48,14 @@
 <div class="count">COUNTING DOWN<b>21 · 02 · 2027</b></div>
 <div class="rows"><div class="row"><span class="ic">♥</span><div><h4>Our Story</h4><p>How two hearts met</p></div><span class="go">›</span></div>
 <div class="row"><span class="ic">✦</span><div><h4>Events &amp; Maps</h4><p>Haldi to Reception</p></div><span class="go">›</span></div>
-<div class="row"><span class="ic">✓</span><div><h4>RSVP on WhatsApp</h4><p>EN · ಕನ್ನಡ · हिंदी</p></div><span class="go">›</span></div></div><p class="ifoot">◆ WEB CARD <span>· MADE WITH LOVE</span></p></div>
+<div class="row"><span class="ic">✓</span><div><h4>RSVP on WhatsApp</h4><p>Multi-language replies</p></div><span class="go">›</span></div></div><p class="ifoot">◆ WEB CARD <span>· MADE WITH LOVE</span></p></div>
 <div class="cover"><div class="face front"><img loading="lazy" decoding="async" src="/how-cover-vihaan-2027.jpg" alt="Vihaan and Naina"><div class="veil2"></div>
-<div class="pills"><span class="pill">◆ WEB CARD</span><span class="pill">EN · ಕ · हि</span></div>
+<div class="pills"><span class="pill">◆ WEB CARD</span><span class="pill">EN · ಕ · हि +</span></div>
 <div class="cap"><p class="k">THE WEDDING OF</p><p class="n">Vihaan &amp; Naina</p>
 <p class="cdate">SUNDAY · 21 FEB 2027</p><p class="cvenue">BENGALURU</p></div>
 <div class="tap">TAP TO OPEN</div><div class="spine"></div><div class="edge"></div></div>
 </div>
-<div class="status"><span>9:41</span><span class="icons">▂▄▆ ▰</span></div><div class="notch"></div><div class="glass"></div><div class="homebar"></div>
+<div class="status"><span class="stime">9:41</span><span class="icons" aria-hidden="true"><svg viewBox="0 0 18 12" class="sic"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.5" y="5" width="3" height="7" rx="1"/><rect x="9" y="2.5" width="3" height="9.5" rx="1"/><rect x="13.5" y="0" width="3" height="12" rx="1" opacity=".45"/></svg><svg viewBox="0 0 16 12" class="sic wifi" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M1.8 4.4a9.4 9.4 0 0 1 12.4 0" fill="none"/><path d="M4.2 7.2a6 6 0 0 1 7.6 0" fill="none"/><circle cx="8" cy="10.2" r="1.25" stroke="none"/></svg><svg viewBox="0 0 27 12" class="sic batt"><rect x="0.7" y="0.7" width="21" height="10.6" rx="3.2" fill="none" stroke-width="1.1" opacity=".55"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.8"/><path d="M24.2 4v4a2.2 2.2 0 0 0 0-4Z" opacity=".55"/></svg></span></div><div class="notch"></div><div class="glass"></div><div class="homebar"></div>
 </div></div>
 </div>
 <div class="steps" id="steps">
@@ -95,7 +95,7 @@ export default {
     }
     const wrap = root.querySelector("#petals");
     if (!reduced && wrap) {
-      for (let i = 0; i < 16; i++) {
+      for (let i = 0; i < 24; i++) {
         const p = document.createElement("span");
         p.className = "petal";
         const s = 7 + Math.random() * 9;
@@ -121,7 +121,7 @@ export default {
       es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); this._io.unobserve(e.target); } });
     }, { threshold: 0.25 });
     root.querySelectorAll(".reveal").forEach((el) => this._io.observe(el));
-    const how = root.querySelector("#features");
+    const how = root.querySelector("#how");
     const stage = root.querySelector("#stage");
     const steps = root.querySelector("#steps");
     const paper = root.querySelector("#paper");
@@ -414,4 +414,42 @@ video.bg::-webkit-media-controls,video.bg::-webkit-media-controls-enclosure,vide
   .combo .cta{max-width:520px;margin-left:auto;margin-right:auto;width:100%}
   .combo .how h2{font-size:46px}
 }
+
+/* live fixes 2027-01-02 round */
+.hero .kicker{letter-spacing:.22em;font-size:10.5px;line-height:1.6;padding:0 6px}
+.combo .cta{gap:14px;margin-top:22px}
+.combo .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 12px;line-height:1}
+.combo .btn i{font-size:17px;line-height:1;flex:0 0 auto}
+.combo .btn.wa i{font-size:19px}
+.combo .trust{margin-top:24px;line-height:1.7}
+.combo .content{padding-bottom:40px}
+.combo .cue{margin-top:14px}
+.how{scroll-margin-top:104px}
+/* petals: parent layer + :deep so JS-created petals get styles (scoped bug) */
+#petals{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:3}
+:deep(.petal){position:absolute;top:-4%;border-radius:80% 0 80% 0;background:linear-gradient(135deg,#f8d3dd,#e58aa5);box-shadow:0 2px 8px rgb(229 138 165/.45);pointer-events:none;animation:fall linear infinite;will-change:transform}
+@keyframes fall{0%{transform:translate3d(0,-6vh,0) rotate(0deg)}50%{transform:translate3d(calc(var(--sway)*.6),52vh,0) rotate(180deg)}100%{transform:translate3d(var(--sway),112vh,0) rotate(340deg)}}
+/* status bar: realistic icons, readable on cover + cream inner */
+.status{mix-blend-mode:difference;color:#fff;text-shadow:none;padding:9px 24px 0 26px}
+.status .stime{font-size:11px;font-weight:700;letter-spacing:.02em}
+.status .icons{display:inline-flex;align-items:center;gap:5px;letter-spacing:0}
+.status .sic{height:11px;width:auto;fill:#fff;stroke:#fff;display:block}
+.status .sic.wifi{height:10px}
+.status .sic.batt{height:11px}
+/* mockup inner: tighter, explicit line-heights so iPhone fonts cannot overflow */
+.inner{padding:36px 12px 18px}
+.inner .mono{width:28px;height:28px}
+.inner .k{line-height:1.3}
+.inner .n{font-size:18.5px;line-height:1.15}
+.inner .count{margin-top:9px;padding:7px 6px 6px;line-height:1.35}
+.inner .count b{font-size:15.5px;line-height:1.25}
+.inner .rows{margin-top:9px;gap:6px}
+.row{padding:6px 9px 6px 7px;gap:7px}
+.row .ic{width:22px;height:22px;flex-basis:22px;font-size:11px}
+.row h4{font-size:10.5px;line-height:1.25}
+.row p{font-size:7.8px;line-height:1.3}
+.cover .cap{bottom:66px}
+.cover .cap .n{font-size:21.5px;line-height:1.15}
+.tap{bottom:24px;line-height:1.3}
+.pills{top:42px}
 </style>

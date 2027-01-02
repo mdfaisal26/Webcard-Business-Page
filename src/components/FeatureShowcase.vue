@@ -5,7 +5,7 @@
         <h2 class="showcase-title">Not a PDF. An experience your guests open.</h2>
         <p class="showcase-lead">
           Your guests tap once and the invitation comes alive — your photo, your music,
-          your story, in the language your family speaks.
+          your story, in the language your family speaks — multi-language, not just English.
         </p>
         <ul class="feature-list">
           <li v-for="feature in features" :key="feature.title">
@@ -36,31 +36,6 @@
         </div>
       </div>
 
-      <div class="phone-wrap" aria-hidden="false">
-        <div class="phone-glow"></div>
-        <a class="phone phone-link" href="https://vihaan-weds-naina.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Royal Maroon Cinematic live demo in a new tab">
-          <div class="phone-screen">
-            <img
-              src="https://vihaan-weds-naina.netlify.app/assets/hero-web.webp"
-              alt="Royal Maroon Cinematic invitation cover photo of Vihaan and Naina in maroon and gold, shown as guests see it on their phone"
-              loading="lazy"
-              width="720"
-              height="1260"
-            />
-            <span class="phone-notch" aria-hidden="true"></span>
-            <span class="phone-screen-shade" aria-hidden="true"></span>
-            <span class="phone-screen-text">
-              <span class="phone-screen-kicker">The wedding of</span>
-              <span class="phone-screen-names">Vihaan &amp; Naina</span>
-              <span class="phone-screen-date">14 · 02 · 2027</span>
-              <span class="phone-screen-tap"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> Tap to open</span>
-            </span>
-          </div>
-          <figcaption class="phone-caption">
-            <span class="phone-caption-sub">Music · ಕನ್ನಡ · हिंदी · English · RSVP</span>
-          </figcaption>
-        </a>
-      </div>
     </div>
   </section>
 </template>
@@ -88,8 +63,8 @@ export default {
         },
         {
           icon: "fa-solid fa-language",
-          title: "English, ಕನ್ನಡ, हिंदी",
-          text: "One switch changes every word for elders and guests"
+          title: "Multi-language",
+          text: "English, ಕನ್ನಡ, हिंदी and more on request — one switch changes every word for elders"
         },
         {
           icon: "fa-solid fa-hourglass-half",
@@ -423,4 +398,15 @@ export default {
     transition: none;
   }
 }
+
+/* compact features list (mockup lives in How It Works above) */
+.showcase{padding:46px 0 42px;scroll-margin-top:104px}
+.showcase-grid{grid-template-columns:minmax(0,1fr);max-width:980px;gap:0}
+.showcase-title{font-size:clamp(28px,6vw,40px);margin-bottom:10px}
+.showcase-lead{font-size:15.5px;line-height:1.6;margin-bottom:20px;max-width:640px}
+.feature-list{gap:15px 26px;margin-bottom:22px}
+.feature-icon{width:40px;height:40px;border-radius:11px;font-size:15px}
+.feature-list strong{font-size:14.5px}
+.feature-text{font-size:13px;line-height:1.45}
+@media (max-width:640px){.feature-list{grid-template-columns:minmax(0,1fr);gap:13px}.showcase{padding:40px 0 36px}}
 </style>

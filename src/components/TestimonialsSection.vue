@@ -37,8 +37,8 @@
         </div>
         <div class="stat-item">
           <div class="stat-icon"><i class="fa-solid fa-language"></i></div>
-          <h3>3 languages</h3>
-          <p>English, ಕನ್ನಡ and हिंदी in one switch</p>
+          <h3>Multi-language</h3>
+          <p>English, ಕನ್ನಡ, हिंदी &amp; more in one switch</p>
         </div>
         <div class="stat-item">
           <div class="stat-icon"><i class="fa-solid fa-eye"></i></div>

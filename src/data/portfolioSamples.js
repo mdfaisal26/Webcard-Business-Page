@@ -19,7 +19,7 @@ const portfolioSamples = [
     couple: "Aliya & Ranbir",
     category: "Wedding",
     tag: "Cinematic",
-    blurb: "Tap-to-open cover, music, three languages and WhatsApp RSVP",
+    blurb: "Tap-to-open cover, music, multi-language and WhatsApp RSVP",
     thumbnail: "https://aliya-weds-ranbir.netlify.app/images/aliaranbir/hero-828.webp",
     focal: "center 0%",
     link: "https://aliya-weds-ranbir.netlify.app/"
@@ -41,7 +41,7 @@ const portfolioSamples = [
     couple: "Ishita & Aditya",
     category: "Wedding",
     tag: "Classic",
-    blurb: "Ivory and antique-gold elegance with music, three languages and QR",
+    blurb: "Ivory and antique-gold elegance with music, multi-language and QR",
     thumbnail: "https://ishita-weds-aditya.netlify.app/images/cream/hero.jpg",
     focal: "center 25%",
     link: "https://ishita-weds-aditya.netlify.app/"

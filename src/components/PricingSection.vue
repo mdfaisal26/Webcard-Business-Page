@@ -84,7 +84,7 @@ export default {
           features: [
             "Elegant, timeless designs",
             "Tap-to-open cover with soft music",
-            "English, ಕನ್ನಡ & हिंदी — one tap",
+            "Multi-language — English, ಕನ್ನಡ, हिंदी & more, one tap",
             "Countdown to your big day",
             "Add to Calendar button for guests",
             "Short Our Story section",
