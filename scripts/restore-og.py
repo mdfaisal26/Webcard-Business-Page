@@ -6,7 +6,7 @@ can be pushed through the text-only snapshot flow. Decoding before
 `npm run build` lets webpack/public copying pick up the real files:
 - public/og-image.jpg      branded WhatsApp/OG preview (1200x630)
 - public/logo.png          optimized 192px favicon (was 600px, ~247KB)
-- public/hero-couple.webp  Vihaan & Naina hero couple photo (720w)
+- public/hero-aliya.webp   Aliya & Ranbir hero couple photo (720w)
 - src/assets/Wed-bg.webp   hero background, desktop 1440w (was 1920px JPG ~557KB)
 - src/assets/Wed-bg-mobile.webp  hero background, mobile 900w
 - src/assets/Faisal img.jpeg / Hassan img.jpeg  portraits at 600px
@@ -20,7 +20,7 @@ root = pathlib.Path(__file__).resolve().parent.parent
 ASSETS = [
     ("public/og-image.jpg.b64", "public/og-image.jpg", b"\xff\xd8"),
     ("public/logo.png.b64", "public/logo.png", b"\x89PNG"),
-    ("public/hero-couple.webp.b64", "public/hero-couple.webp", b"RIFF"),
+    ("public/hero-aliya.webp.b64", "public/hero-aliya.webp", b"RIFF"),
     ("src/assets/Wed-bg.webp.b64", "src/assets/Wed-bg.webp", b"RIFF"),
     ("src/assets/Wed-bg-mobile.webp.b64", "src/assets/Wed-bg-mobile.webp", b"RIFF"),
     ("src/assets/Faisal img.jpeg.b64", "src/assets/Faisal img.jpeg", b"\xff\xd8"),

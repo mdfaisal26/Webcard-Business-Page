@@ -1,6 +1,6 @@
 <template>
   <!-- Cinematic Hero -->
-  <div class="hero" style="background-image: url('/hero-couple.webp')">
+  <div class="hero" style="background-image: url('/hero-aliya.webp')">
     <div class="hero-overlay"></div>
     <div class="hero-content">
       <p class="hero-kicker">Web Card · Across India</p>
@@ -217,7 +217,7 @@ export default {
   position: relative;
   background-repeat: no-repeat;
   background-size: cover;
-  background-position: center 20%;
+  background-position: center 12%;
   min-height: min(92vh, 860px);
   display: flex;
   justify-content: center;
@@ -231,7 +231,7 @@ export default {
   inset: 0;
   background:
     radial-gradient(ellipse 70% 55% at 50% 42%, rgba(212, 175, 55, 0.12), transparent 70%),
-    linear-gradient(180deg, rgba(29, 10, 28, 0.42) 0%, rgba(43, 13, 22, 0.68) 38%, rgba(29, 10, 28, 0.88) 68%, rgba(29, 10, 28, 0.96) 100%);
+    linear-gradient(180deg, rgba(29, 10, 28, 0.38) 0%, rgba(43, 13, 22, 0.72) 38%, rgba(29, 10, 28, 0.88) 68%, rgba(29, 10, 28, 0.96) 100%);
   z-index: 1;
 }
 
