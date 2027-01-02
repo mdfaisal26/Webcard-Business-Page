@@ -13,7 +13,7 @@
 <p class="sub">Your wedding, your website. One QR on your paper card opens the <b>whole wedding</b> — story, events, maps &amp; RSVP. Not just the location.</p>
 <div class="cta"><a class="btn gold" href="https://vihaan-weds-naina.netlify.app" target="_blank" rel="noopener noreferrer">▶ Live demo</a>
 <a class="btn wa" href="https://wa.me/917411242726?text=Hi!%20I%27m%20interested%20in%20a%20digital%20wedding%20invitation.%20Please%20share%20the%20designs%20and%20prices." target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
-<p class="trust">Ready in 24–48 hrs<i>✦</i>3 languages<i>✦</i>Preview before pay</p>
+<p class="trust">Ready in 24–48 hrs<i>✦</i>3 languages<i>✦</i>Preview before payment</p>
 <a class="cue" id="cue" href="#features" aria-label="Scroll down">⌄</a>
 </div></section>
 
@@ -178,7 +178,7 @@ export default {
 </script>
 
 <style scoped>
-:root{--maroon:#4a0d18;--deep:#170612;--gold:#d4af37;--gold2:#f0d48a;--cream:#fdf6ec;--espresso:#3b2416;--serif:'Playfair Display',Georgia,serif;--sans:Inter,system-ui,sans-serif}
+.combo{--maroon:#4a0d18;--deep:#170612;--gold:#d4af37;--gold2:#f0d48a;--cream:#fdf6ec;--espresso:#3b2416;--serif:'Playfair Display',Georgia,serif;--sans:Inter,system-ui,sans-serif}
 .combo *{box-sizing:border-box}
 
 .combo{font-family:var(--sans);background:#170612;color:#fff7ea;overflow:hidden}
@@ -401,7 +401,13 @@ video.bg::-webkit-media-controls,video.bg::-webkit-media-controls-enclosure,vide
 .combo .stage{max-width:430px;margin-left:auto;margin-right:auto}
 .combo .steps{max-width:920px;margin:0 auto}
 .combo .how .intro{max-width:760px;margin:0 auto}
-.combo h1,.combo h2,.combo h3,.combo h4,.combo p{margin-top:0}
+.combo h1,.combo h2,.combo h3,.combo h4,.combo p{margin:0}
+.combo .paper .names,.combo .paper .date,.combo .paper .scan{color:#3b2416}
+.combo .inner .n{color:#3b2416}
+.combo .tap{color:#4a0d18;background:linear-gradient(180deg,#f0d48a,#d4af37)}
+.combo .step .num{color:#4a0d18;background:linear-gradient(180deg,#f0d48a,#d4af37)}
+.combo .paper{line-height:1.25;padding-top:9px}.combo .paper .date,.combo .paper .venue{line-height:1.35}.combo .qrwrap{width:42px;height:42px}.combo .trust{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;row-gap:4px;white-space:normal;font-size:11px}
+@media (min-width:768px){.combo .hero{background:radial-gradient(80% 60% at 50% 40%,#5a1220,#170612 75%)}.combo .hero:before{content:'';position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 45%,transparent,rgba(23,6,18,.55))}video.bg{left:50%;right:auto;width:min(540px,72vw);transform:translateX(-50%) scale(1.02);object-position:center 38%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}.combo h1{font-size:72px}}
 @media (min-width:768px){
   .hero{min-height:calc(100svh - 76px)}
   .combo .sub{max-width:560px;margin-left:auto;margin-right:auto}
