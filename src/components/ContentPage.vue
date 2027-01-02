@@ -1,6 +1,6 @@
 <template>
   <!-- Cinematic Hero -->
-  <div class="hero">
+  <div class="hero" style="background-image: url('/hero-couple.webp')">
     <div class="hero-overlay"></div>
     <div class="hero-content">
       <p class="hero-kicker">Web Card · Across India</p>
@@ -8,9 +8,7 @@
         Your story,<br /><span class="hero-price">beautifully told</span>
       </h1>
       <p class="hero-subtitle">
-        A tap-to-open digital wedding invitation with your photo, soft music,
-        maps and RSVP on WhatsApp — in English, ಕನ್ನಡ and हिंदी, made for
-        couples across India.
+        Tap-to-open invitation with your photo, music, maps &amp; RSVP — in English, ಕನ್ನಡ and हिंदी.
       </p>
       <p class="hero-usp">Your names, your website — one QR scan from your printed card.</p>
       <div class="hero-cta">
@@ -35,7 +33,7 @@
         <li><i class="fa-solid fa-bolt" aria-hidden="true"></i> Ready in 24–48 hours</li>
         <li><i class="fa-solid fa-language" aria-hidden="true"></i> 3 languages</li>
         <li><i class="fa-solid fa-qrcode" aria-hidden="true"></i> QR for printed cards</li>
-        <li><i class="fa-solid fa-eye" aria-hidden="true"></i> See your preview before full payment</li>
+        <li><i class="fa-solid fa-eye" aria-hidden="true"></i> Preview before full payment</li>
       </ul>
     </div>
   </div>
@@ -217,10 +215,9 @@ export default {
 /* ========== Cinematic Hero ========== */
 .hero {
   position: relative;
-  background-image: url("../assets/Wed-bg.webp");
   background-repeat: no-repeat;
   background-size: cover;
-  background-position: center 30%;
+  background-position: center 20%;
   min-height: min(92vh, 860px);
   display: flex;
   justify-content: center;
@@ -233,8 +230,8 @@ export default {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse 70% 55% at 50% 42%, rgba(212, 175, 55, 0.16), transparent 70%),
-    linear-gradient(180deg, rgba(29, 10, 28, 0.74) 0%, rgba(74, 13, 24, 0.62) 45%, rgba(29, 10, 28, 0.94) 100%);
+    radial-gradient(ellipse 70% 55% at 50% 42%, rgba(212, 175, 55, 0.12), transparent 70%),
+    linear-gradient(180deg, rgba(29, 10, 28, 0.42) 0%, rgba(43, 13, 22, 0.68) 38%, rgba(29, 10, 28, 0.88) 68%, rgba(29, 10, 28, 0.96) 100%);
   z-index: 1;
 }
 
@@ -318,14 +315,14 @@ export default {
 }
 
 .btn-secondary-large {
-  background: #25a35a;
+  background: linear-gradient(135deg, #0e6b43 0%, #084c31 100%);
   color: #fff;
   box-shadow: 0 14px 40px rgba(0, 0, 0, 0.4);
 }
 
 .btn-secondary-large:hover,
 .btn-secondary-large:focus-visible {
-  background: #1e8c4c;
+  background: linear-gradient(135deg, #12805a 0%, #0b5d3b 100%);
   color: #fff;
 }
 
@@ -691,8 +688,7 @@ export default {
 /* ========== Responsive Design ========== */
 @media only screen and (max-width: 768px) {
   .hero {
-    background-image: url("../assets/Wed-bg-mobile.webp");
-    min-height: 100vh;
+      min-height: 100vh;
     height: auto;
     background-attachment: scroll;
     background-position: center 35%;
@@ -1010,10 +1006,10 @@ export default {
 
 /* Hero final overrides (win over legacy responsive rules above) */
 .hero .btn-primary-large { background: #d4af37 !important; color: #3a0f1d !important; border: none !important; max-width: 340px; font-size: 16px; }
-.hero .btn-secondary-large { background: #25a35a !important; color: #fff !important; border: none !important; max-width: 340px; font-size: 16px; }
+.hero .btn-secondary-large { background: linear-gradient(135deg, #0e6b43 0%, #084c31 100%) !important; box-shadow: 0 14px 40px rgba(0,0,0,0.45), inset 0 0 0 1px rgba(240,212,138,0.35) !important; color: #fff !important; border: none !important; max-width: 340px; font-size: 16px; }
 .hero .hero-subtitle { background: none; border: none; backdrop-filter: none; padding: 0; }
 @media (max-width: 768px) {
-  .hero-overlay { background: linear-gradient(180deg, rgba(29,10,28,0.78) 0%, rgba(43,13,22,0.72) 45%, rgba(29,10,28,0.94) 100%); }
+  .hero-overlay { background: linear-gradient(180deg, rgba(29,10,28,0.12) 0%, rgba(43,13,22,0.38) 30%, rgba(29,10,28,0.88) 58%, rgba(29,10,28,0.97) 100%); } .hero { background-size: auto 70%; background-position: center 0; background-color: #1d0a1c; }
   .hero .hero-title { font-size: clamp(38px, 11vw, 48px); white-space: normal; margin-bottom: 18px; }
   .hero .hero-subtitle { font-size: 16.5px; margin-bottom: 14px; }
 }
@@ -1031,17 +1027,23 @@ export default {
 }
 .hero-badges li { display: inline-flex; align-items: center; }
 @media (max-width: 768px) {
-  .hero .hero-content { padding-bottom: 48px; }
+  .hero .hero-content { padding-top: 296px; padding-bottom: 44px; }
   .hero .hero-badges {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 10px 14px;
     width: 100%;
-    max-width: 360px;
+    max-width: 340px;
     font-size: 13.5px;
-    text-align: center;
+    text-align: left;
   }
-  .hero .hero-badges li { justify-content: center; line-height: 1.35; }
+  .hero .hero-badges li { justify-content: flex-start; line-height: 1.35; white-space: nowrap; }
+}
+
+@media (min-width: 769px) {
+  .hero { background-size: auto 96%; background-position: center 0; background-color: #1d0a1c; }
+  .hero .hero-content { padding-top: 352px; }
+  .hero-overlay { background: linear-gradient(90deg, #1d0a1c 0%, #1d0a1c 28%, rgba(29,10,28,0) 42%, rgba(29,10,28,0) 58%, #1d0a1c 72%, #1d0a1c 100%), linear-gradient(180deg, rgba(29,10,28,0.10) 0%, rgba(43,13,22,0.42) 34%, rgba(29,10,28,0.90) 62%, rgba(29,10,28,0.97) 100%); }
 }
 
 /* Single-row hero CTAs (all widths); short labels on mobile */

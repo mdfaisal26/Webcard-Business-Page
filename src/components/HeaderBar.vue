@@ -6,7 +6,7 @@
         <p class="logo">
           <a class="headerTitle" href="/">
             <span class="logo-text">Web Card</span>
-            <i class="fa-solid fa-heart logo-icon"></i>
+            <i class="fa-solid fa-diamond logo-icon" aria-hidden="true"></i>
           </a>
         </p>
         <button class="hamburger" @click="toggleMenu" aria-label="Toggle menu">
@@ -135,7 +135,7 @@ export default {
 .logo-icon {
   color: #d4af37;
   font-size: 20px;
-  animation: heartbeat 1.5s ease-in-out infinite;
+  font-size: 15px; transform: rotate(0deg);
 }
 
 .nav.active .headerTitle {
